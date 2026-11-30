@@ -9,15 +9,18 @@
   "release_date": "2007-07-26",
   "releases": [
     {
-      "language": "en"
+      "language": "en",
+      "network": "Theatrical"
     },
     {
       "language": "fr-FR",
-      "country": "FR"
+      "country": "FR",
+      "network": "Theatrical"
     },
     {
       "language": "fr-CA",
-      "country": "CA"
+      "country": "CA",
+      "network": "Theatrical"
     }
   ],
   "links": {

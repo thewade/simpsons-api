@@ -7,7 +7,8 @@
   "releases": [
     {
       "language": "en",
-      "date": "2024-05-10"
+      "date": "2024-05-10",
+      "network": "Disney+"
     }
   ],
   "links": {
