@@ -3,7 +3,8 @@
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homer and Her Sisters",
-    "fr-FR": "Homer et ses sœurs"
+    "fr-FR": "Homer et ses sœurs",
+    "fr-CA": "Les belles-soeurs"
   },
   "production_code": "36ABF03",
   "releases": [
@@ -17,6 +18,12 @@
       "language": "fr-FR",
       "date": "2025-02-14",
       "country": "FR"
+    },
+    {
+      "language": "fr-CA",
+      "date": "2026-11-04",
+      "country": "CA",
+      "network": "Noovo"
     }
   ],
   "overall_number": 777,

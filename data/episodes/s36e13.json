@@ -3,7 +3,8 @@
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bottle Episode",
-    "fr-FR": "L'Épisode de la bouteille"
+    "fr-FR": "L'Épisode de la bouteille",
+    "fr-CA": "Château Ragoût"
   },
   "production_code": "36ABF04",
   "releases": [
@@ -17,6 +18,12 @@
       "language": "fr-FR",
       "date": "2025-02-28",
       "country": "FR"
+    },
+    {
+      "language": "fr-CA",
+      "date": "2026-11-18",
+      "country": "CA",
+      "network": "Noovo"
     }
   ],
   "overall_number": 781,
