@@ -23,7 +23,8 @@
       "language": "fr-CA",
       "date": "2026-09-09",
       "country": "CA",
-      "network": "Noovo"
+      "network": "Noovo",
+      "network_episode_number": 1
     }
   ],
   "overall_number": 769,

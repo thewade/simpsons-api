@@ -3,7 +3,8 @@
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Last Man Expanding",
-    "fr-FR": "Le Dernier à enfler"
+    "fr-FR": "Le Dernier à enfler",
+    "fr-CA": "Le dernier des gros tas"
   },
   "production_code": "36ABF06",
   "releases": [
@@ -17,6 +18,12 @@
       "language": "fr-FR",
       "date": "2025-07-09",
       "country": "FR"
+    },
+    {
+      "language": "fr-CA",
+      "country": "CA",
+      "network": "Noovo",
+      "network_episode_number": 13
     }
   ],
   "overall_number": 784,
