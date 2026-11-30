@@ -7,6 +7,19 @@
   },
   "production_code": "Movie1",
   "release_date": "2007-07-26",
+  "releases": [
+    {
+      "language": "en"
+    },
+    {
+      "language": "fr-FR",
+      "country": "FR"
+    },
+    {
+      "language": "fr-CA",
+      "country": "CA"
+    }
+  ],
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_Movie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson,_le_film"
