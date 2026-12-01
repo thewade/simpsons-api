@@ -4,8 +4,7 @@
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Past and the Furious",
-    "fr-FR": "Past & Furious",
-    "fr-CA": "Past & Furious"
+    "fr-FR": "Past & Furious"
   },
   "production_code": "35ABF19",
   "releases": [
@@ -18,7 +17,8 @@
     {
       "language": "fr-FR",
       "date": "2025-02-28",
-      "country": "FR"
+      "country": "FR",
+      "network": "Disney+"
     }
   ],
   "overall_number": 782,

@@ -4,7 +4,7 @@
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Yellow Mirror",
-    "fr-CA": "Yellow Mirror"
+    "fr-FR": "Yellow Mirror"
   },
   "production_code": "36ABF22",
   "releases": [
@@ -12,6 +12,12 @@
       "language": "en",
       "date": "2026-08-26",
       "country": "US",
+      "network": "Disney+"
+    },
+    {
+      "language": "fr-FR",
+      "date": "2026-08-26",
+      "country": "FR",
       "network": "Disney+"
     }
   ],

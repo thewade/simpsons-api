@@ -4,7 +4,7 @@
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Extreme Makeover: Homer Edition",
-    "fr-CA": "Les Simpson : Extreme Makeover : Homer Edition"
+    "fr-FR": "Les Simpson : Extreme Makeover : Homer Edition"
   },
   "production_codes": [
     "36ABF20",
@@ -15,6 +15,12 @@
       "language": "en",
       "date": "2026-06-17",
       "country": "US",
+      "network": "Disney+"
+    },
+    {
+      "language": "fr-FR",
+      "date": "2026-06-17",
+      "country": "FR",
       "network": "Disney+"
     }
   ],
