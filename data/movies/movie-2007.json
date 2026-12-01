@@ -1,29 +1,41 @@
 {
   "id": "movie-2007",
+  "tvdb": "355231",
   "titles": {
     "en": "The Simpsons Movie",
     "fr-FR": "Les Simpson, le film",
     "fr-CA": "Les Simpson, le film"
   },
   "production_code": "Movie1",
-  "release_date": "2007-07-26",
+  "release_date": "2007-07-27",
   "releases": [
     {
       "language": "en",
-      "network": "Theatrical"
+      "date": "2007-07-21",
+      "network": "Premiere",
+      "country": "US"
     },
     {
       "language": "fr-FR",
+      "date": "2007-07-25",
       "country": "FR",
       "network": "Theatrical"
     },
     {
+      "language": "en",
+      "date": "2007-07-27",
+      "country": "US",
+      "network": "Theatrical"
+    },
+    {
       "language": "fr-CA",
+      "date": "2007-07-27",
       "country": "CA",
       "network": "Theatrical"
     }
   ],
   "links": {
+    "tvdb_movie": "https://thetvdb.com/movies/the-simpsons-movie",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_Movie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson,_le_film"
   },
