@@ -1,12 +1,16 @@
 {
-  "id": "s36e10",
+  "id": "sdpe01",
+  "tvdb": "10854224",
   "original_aspect_ratio": "16:9",
   "titles": {
-    "en": "O C'mon All Ye Faithful - Part 1",
-    "fr-FR": "Un Noël sous hypnose (Partie 1)",
+    "en": "O C'mon All Ye Faithful",
+    "fr-FR": "Un Noël sous hypnose",
     "fr-CA": "Un Noël sous hypnose"
   },
-  "production_code": "35ABF21",
+  "production_codes": [
+    "35ABF21",
+    "35ABF22"
+  ],
   "releases": [
     {
       "language": "en",
@@ -17,14 +21,18 @@
     {
       "language": "fr-FR",
       "date": "2024-12-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "Disney+"
     }
   ],
-  "overall_number": 778,
+  "overall_numbers": [
+    778,
+    779
+  ],
   "links": {
-    "tvdb": "https://thetvdb.com/series/the-simpsons/episodes/10854224",
     "wikipedia": "https://en.wikipedia.org/wiki/O_C%27mon_All_Ye_Faithful",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_No%C3%ABl_sous_hypnose"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_No%C3%ABl_sous_hypnose",
+    "simpsonspark": "https://www.simpsonspark.com/episodes/un-nol-sous-hypnose-partie-2"
   },
   "streaming": {
     "disney_plus": {

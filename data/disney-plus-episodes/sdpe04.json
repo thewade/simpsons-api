@@ -1,11 +1,15 @@
 {
-  "id": "s37e16",
+  "id": "sdpe04",
+  "tvdb": "11849270",
   "original_aspect_ratio": "16:9",
   "titles": {
-    "en": "Extreme Makeover: Homer Edition - Part 1",
+    "en": "Extreme Makeover: Homer Edition",
     "fr-CA": "Les Simpson : Extreme Makeover : Homer Edition"
   },
-  "production_code": "36ABF20",
+  "production_codes": [
+    "36ABF20",
+    "36ABF21"
+  ],
   "releases": [
     {
       "language": "en",
@@ -14,9 +18,11 @@
       "network": "Disney+"
     }
   ],
-  "overall_number": 806,
+  "overall_numbers": [
+    806,
+    807
+  ],
   "links": {
-    "tvdb": "https://thetvdb.com/series/the-simpsons/episodes/11849270",
     "wikipedia": "https://en.wikipedia.org/wiki/Extreme_Makeover:_Homer_Edition",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Extreme_Makeover:_Homer_Edition"
   },
