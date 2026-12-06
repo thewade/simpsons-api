@@ -33,7 +33,61 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "3df27d71-b127-4dea-85e7-4c8b35b2b7fa"
+      "content_id": "3df27d71-b127-4dea-85e7-4c8b35b2b7fa",
+      "season": 17,
+      "episode": 10,
+      "titles": {
+        "en": "Homer's Paternity Coot"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   },
   "legacy": {

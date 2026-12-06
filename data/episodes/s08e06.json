@@ -34,7 +34,63 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "94c604c5-ab4e-49b9-98b8-5773f17f6b29"
+      "content_id": "94c604c5-ab4e-49b9-98b8-5773f17f6b29",
+      "season": 8,
+      "episode": 6,
+      "titles": {
+        "en": "A Milhouse Divided"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr",
+        "yue"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "yue",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   },
   "legacy": {

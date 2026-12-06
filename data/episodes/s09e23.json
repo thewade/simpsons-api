@@ -34,7 +34,64 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "0a6240b5-8062-434b-86f9-5fd4de8be93b"
+      "content_id": "0a6240b5-8062-434b-86f9-5fd4de8be93b",
+      "season": 9,
+      "episode": 23,
+      "titles": {
+        "en": "King of the Hill"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr",
+        "yue"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "yue",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   },
   "legacy": {

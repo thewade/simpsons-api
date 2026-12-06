@@ -35,7 +35,59 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "896cb99f-0f54-4f81-b6d7-1671c29a73a3"
+      "content_id": "896cb99f-0f54-4f81-b6d7-1671c29a73a3",
+      "season": 34,
+      "episode": 12,
+      "titles": {
+        "en": "My Life as a Vlog"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

@@ -35,7 +35,59 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "a7c6201c-28d6-4bcc-b0b0-caeac4d45003"
+      "content_id": "a7c6201c-28d6-4bcc-b0b0-caeac4d45003",
+      "season": 32,
+      "episode": 19,
+      "titles": {
+        "en": "Panic on the Streets of Springfield"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "pl",
+        "pt-BR"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

@@ -33,7 +33,60 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "ac7c3ba5-664b-484d-a7da-24e0cfba991f"
+      "content_id": "ac7c3ba5-664b-484d-a7da-24e0cfba991f",
+      "season": 18,
+      "episode": 15,
+      "titles": {
+        "en": "Rome-Old and Juli-Eh"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "it",
+        "pl",
+        "pt-BR"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   },
   "legacy": {

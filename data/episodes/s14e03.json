@@ -33,7 +33,61 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "d1d079aa-1d6e-4640-8ea0-ce4dc22edbe9"
+      "content_id": "d1d079aa-1d6e-4640-8ea0-ce4dc22edbe9",
+      "season": 14,
+      "episode": 3,
+      "titles": {
+        "en": "Bart vs. Lisa vs. the Third Grade"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   },
   "legacy": {

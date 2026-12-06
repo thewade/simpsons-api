@@ -27,7 +27,56 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "fa5dbf98-2be6-48b0-ac47-75276f01d556"
+      "content_id": "fa5dbf98-2be6-48b0-ac47-75276f01d556",
+      "season": 37,
+      "episode": 5,
+      "titles": {
+        "en": "Bad Boys...For Life?"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

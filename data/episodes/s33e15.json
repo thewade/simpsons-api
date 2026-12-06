@@ -35,7 +35,59 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "cda7f647-101c-4249-ab6f-42e372b862dd"
+      "content_id": "cda7f647-101c-4249-ab6f-42e372b862dd",
+      "season": 33,
+      "episode": 15,
+      "titles": {
+        "en": "Bart the Cool Kid"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

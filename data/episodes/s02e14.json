@@ -34,7 +34,64 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "7b38e358-c147-47d5-a9b1-79d9ff099088"
+      "content_id": "7b38e358-c147-47d5-a9b1-79d9ff099088",
+      "season": 2,
+      "episode": 14,
+      "titles": {
+        "en": "Principal Charming"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr",
+        "yue"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "yue",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   },
   "legacy": {

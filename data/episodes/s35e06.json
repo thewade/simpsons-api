@@ -33,7 +33,59 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "1d2ec2e5-7193-4df8-8163-a84bd0716000"
+      "content_id": "1d2ec2e5-7193-4df8-8163-a84bd0716000",
+      "season": 35,
+      "episode": 6,
+      "titles": {
+        "en": "Iron Marge"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

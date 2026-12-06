@@ -34,7 +34,63 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "50f3cee0-364f-475c-ae3c-6554bcaf9c57"
+      "content_id": "50f3cee0-364f-475c-ae3c-6554bcaf9c57",
+      "season": 5,
+      "episode": 18,
+      "titles": {
+        "en": "Burns' Heir"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "yue"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "yue",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   },
   "legacy": {

@@ -27,7 +27,56 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "88deb7db-0ac4-47a4-b576-5c2dc25f23ef"
+      "content_id": "88deb7db-0ac4-47a4-b576-5c2dc25f23ef",
+      "season": 37,
+      "episode": 3,
+      "titles": {
+        "en": "Treehouse of Horror XXXVI"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

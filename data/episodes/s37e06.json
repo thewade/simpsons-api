@@ -27,7 +27,56 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "088cdce1-721a-47b9-9b03-759f668a8a69"
+      "content_id": "088cdce1-721a-47b9-9b03-759f668a8a69",
+      "season": 37,
+      "episode": 6,
+      "titles": {
+        "en": "Bart 'n' Frink"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

@@ -34,7 +34,59 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "6a888606-e09c-460d-aa6f-f3c540ff9ecd"
+      "content_id": "6a888606-e09c-460d-aa6f-f3c540ff9ecd",
+      "season": 35,
+      "episode": 11,
+      "titles": {
+        "en": "Frinkenstein's Monster"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

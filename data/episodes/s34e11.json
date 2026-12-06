@@ -35,7 +35,59 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "0c0f5e29-78ba-4ca2-8f25-5d65c27a969f"
+      "content_id": "0c0f5e29-78ba-4ca2-8f25-5d65c27a969f",
+      "season": 34,
+      "episode": 11,
+      "titles": {
+        "en": "Top Goon"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

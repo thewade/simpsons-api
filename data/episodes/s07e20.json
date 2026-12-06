@@ -34,7 +34,63 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "0df0f959-9cc2-4bc3-b955-a245519d96ed"
+      "content_id": "0df0f959-9cc2-4bc3-b955-a245519d96ed",
+      "season": 7,
+      "episode": 20,
+      "titles": {
+        "en": "Bart On the Road"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr",
+        "yue"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "yue",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   },
   "legacy": {

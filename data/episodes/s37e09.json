@@ -22,7 +22,56 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "e109c451-f1f0-4ee9-ba91-0dfb755bfb69"
+      "content_id": "e109c451-f1f0-4ee9-ba91-0dfb755bfb69",
+      "season": 37,
+      "episode": 9,
+      "titles": {
+        "en": "Aunt Misbehavin'"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

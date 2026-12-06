@@ -35,7 +35,56 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "deb6b9b2-2bc4-4653-b1dc-dcc8fa3a57f7"
+      "content_id": "deb6b9b2-2bc4-4653-b1dc-dcc8fa3a57f7",
+      "season": 36,
+      "episode": 10,
+      "titles": {
+        "en": "The Man Who Flew Too Much"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

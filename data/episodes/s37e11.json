@@ -22,7 +22,56 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "c663f72a-e8e7-48fe-b1f3-b159b7752149"
+      "content_id": "c663f72a-e8e7-48fe-b1f3-b159b7752149",
+      "season": 37,
+      "episode": 11,
+      "titles": {
+        "en": "Parahormonal Activity"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

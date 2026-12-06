@@ -27,7 +27,56 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "23f729f3-b54c-4ae7-9ebb-d262a8c37324"
+      "content_id": "23f729f3-b54c-4ae7-9ebb-d262a8c37324",
+      "season": 36,
+      "episode": 14,
+      "titles": {
+        "en": "P.S. I Hate You"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "it",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

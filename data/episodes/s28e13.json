@@ -35,7 +35,57 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "58054258-cdb0-44b5-b01e-8c805d0aa10f"
+      "content_id": "58054258-cdb0-44b5-b01e-8c805d0aa10f",
+      "season": 28,
+      "episode": 12,
+      "titles": {
+        "en": "The Great Phatsby (Vol. I & Vol. II)"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "it",
+        "pt-BR"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

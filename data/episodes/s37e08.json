@@ -22,7 +22,55 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "51407ebe-2bb0-4d9a-b502-abc223055856"
+      "content_id": "51407ebe-2bb0-4d9a-b502-abc223055856",
+      "season": 37,
+      "episode": 8,
+      "titles": {
+        "en": "The Day of the Jack-up"
+      },
+      "audio_languages": [
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "ja",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }
