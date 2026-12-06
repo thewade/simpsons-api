@@ -1,0 +1,21 @@
+{
+  "id": "s38e05",
+  "tvdb": "12004769",
+  "original_aspect_ratio": "16:9",
+  "titles": {
+    "en": "Testing 1-2-3"
+  },
+  "production_code": "37ABF12",
+  "releases": [
+    {
+      "language": "en",
+      "date": "2026-11-01",
+      "country": "US",
+      "network": "FOX"
+    }
+  ],
+  "overall_number": 814,
+  "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Testing_1-2-3_(The_Simpsons)"
+  }
+}

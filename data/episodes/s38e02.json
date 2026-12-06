@@ -1,0 +1,21 @@
+{
+  "id": "s38e02",
+  "tvdb": "11972265",
+  "original_aspect_ratio": "16:9",
+  "titles": {
+    "en": "Diary of a Chimpy Kid"
+  },
+  "production_code": "37ABF09",
+  "releases": [
+    {
+      "language": "en",
+      "date": "2026-10-04",
+      "country": "US",
+      "network": "FOX"
+    }
+  ],
+  "overall_number": 811,
+  "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Diary_of_a_Chimpy_Kid"
+  }
+}

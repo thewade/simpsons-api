@@ -1,0 +1,21 @@
+{
+  "id": "s38e06",
+  "tvdb": "12035043",
+  "original_aspect_ratio": "16:9",
+  "titles": {
+    "en": "The Kosmic Kruiser"
+  },
+  "production_code": "37ABF11",
+  "releases": [
+    {
+      "language": "en",
+      "date": "2026-11-08",
+      "country": "US",
+      "network": "FOX"
+    }
+  ],
+  "overall_number": 815,
+  "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Kosmic_Kruiser"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "s38e01",
+  "tvdb": "11927935",
+  "original_aspect_ratio": "16:9",
+  "titles": {
+    "en": "The Children's Book Job"
+  },
+  "production_code": "37ABF10",
+  "releases": [
+    {
+      "language": "en",
+      "date": "2026-09-27",
+      "country": "US",
+      "network": "FOX"
+    }
+  ],
+  "overall_number": 810,
+  "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Children%27s_Book_Job"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "s38e08",
+  "tvdb": "12035044",
+  "original_aspect_ratio": "16:9",
+  "titles": {
+    "en": "Curb Your Expectations"
+  },
+  "production_code": "37ABF16",
+  "releases": [
+    {
+      "language": "en",
+      "date": "2026-11-22",
+      "country": "US",
+      "network": "FOX"
+    }
+  ],
+  "overall_number": 817,
+  "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Curb_Your_Expectations"
+  }
+}

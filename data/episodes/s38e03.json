@@ -1,0 +1,21 @@
+{
+  "id": "s38e03",
+  "tvdb": "12004754",
+  "original_aspect_ratio": "16:9",
+  "titles": {
+    "en": "Treehouse of Horror Presents: The Revengening"
+  },
+  "production_code": "37ABF13",
+  "releases": [
+    {
+      "language": "en",
+      "date": "2026-10-18",
+      "country": "US",
+      "network": "FOX"
+    }
+  ],
+  "overall_number": 812,
+  "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_Presents:_The_Revengening"
+  }
+}
