@@ -17,7 +17,45 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "28a4c172-5dda-460f-a7e0-98d29c5b3d7f"
+      "content_id": "28a4c172-5dda-460f-a7e0-98d29c5b3d7f",
+      "titles": {
+        "en": "May the 12th Be With You"
+      },
+      "audio_languages": [
+        "en"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

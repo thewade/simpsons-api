@@ -25,7 +25,68 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "3ffb8049-a23a-4251-b0f6-8a70386919e2"
+      "content_id": "3ffb8049-a23a-4251-b0f6-8a70386919e2",
+      "titles": {
+        "en": "The Good, The Bart, and The Loki"
+      },
+      "audio_languages": [
+        "cmn-TW",
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "pl",
+        "pt-BR",
+        "ro",
+        "sk",
+        "th",
+        "tr",
+        "yue"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cmn-TW",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "yue",
+        "zh-HK",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

@@ -17,7 +17,47 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "13c6353b-7794-420c-9a84-831b4943d271"
+      "content_id": "13c6353b-7794-420c-9a84-831b4943d271",
+      "titles": {
+        "en": "Maggie Simpson in “Rogue Not Quite One”"
+      },
+      "audio_languages": [
+        "en"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

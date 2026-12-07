@@ -25,7 +25,60 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "1d60097d-e7a1-4fe2-8fe1-038f5f46d709"
+      "content_id": "1d60097d-e7a1-4fe2-8fe1-038f5f46d709",
+      "titles": {
+        "en": "Welcome to the Club"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

@@ -17,7 +17,44 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "4d935ff3-aa17-4e11-975a-30009a09b359"
+      "content_id": "4d935ff3-aa17-4e11-975a-30009a09b359",
+      "titles": {
+        "en": "Te Deseo Lo Mejor"
+      },
+      "audio_languages": [
+        "es-419"
+      ],
+      "subtitle_languages": [
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

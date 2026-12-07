@@ -17,7 +17,47 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "1dcf7fc2-0989-44eb-992c-938c07a1c26f"
+      "content_id": "1dcf7fc2-0989-44eb-992c-938c07a1c26f",
+      "titles": {
+        "en": "The Simpsons meet the Bocellis in “Feliz Navidad”"
+      },
+      "audio_languages": [
+        "en"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-HK",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

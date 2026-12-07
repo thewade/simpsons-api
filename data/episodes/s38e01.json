@@ -17,5 +17,55 @@
   "overall_number": 810,
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Children%27s_Book_Job"
+  },
+  "streaming": {
+    "disney_plus": {
+      "content_id": "95f4ba63-c9ed-4490-8303-e29853cd2a1a",
+      "season": 38,
+      "episode": 1,
+      "titles": {
+        "en": "The Children's Book Job"
+      },
+      "audio_languages": [
+        "en",
+        "es-419",
+        "es-ES",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
+    }
   }
 }

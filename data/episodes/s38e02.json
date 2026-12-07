@@ -17,5 +17,55 @@
   "overall_number": 811,
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Diary_of_a_Chimpy_Kid"
+  },
+  "streaming": {
+    "disney_plus": {
+      "content_id": "e5a88f18-6d70-4072-bef4-c5afbddde4b6",
+      "season": 38,
+      "episode": 2,
+      "titles": {
+        "en": "Diary of a Chimpy Kid"
+      },
+      "audio_languages": [
+        "en",
+        "es-419",
+        "hu",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
+    }
   }
 }

@@ -14,5 +14,49 @@
       "network": "FOX"
     }
   ],
-  "overall_number": 818
+  "overall_number": 818,
+  "streaming": {
+    "disney_plus": {
+      "content_id": "d74b0e1c-fab7-4182-bac4-38c1cddbe977",
+      "season": 38,
+      "episode": 9,
+      "titles": {
+        "en": "Jersey Score"
+      },
+      "audio_languages": [
+        "en"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
+    }
+  }
 }

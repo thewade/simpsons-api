@@ -22,7 +22,43 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "6ea838b5-b5ac-45e0-8980-881d906a91a0"
+      "content_id": "6ea838b5-b5ac-45e0-8980-881d906a91a0",
+      "titles": {
+        "en": "Maggie Simpson in \"Playdate with Destiny\""
+      },
+      "audio_languages": [
+        "el",
+        "en",
+        "pl",
+        "ro",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-CA",
+        "fr-FR",
+        "he",
+        "hu",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sv",
+        "tr"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

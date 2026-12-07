@@ -17,5 +17,49 @@
   "overall_number": 816,
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Dream_Scenari-Moe"
+  },
+  "streaming": {
+    "disney_plus": {
+      "content_id": "099e5742-3dd6-4b5b-a393-db9bfd5adeb4",
+      "season": 38,
+      "episode": 7,
+      "titles": {
+        "en": "Dream Scenari-Moe"
+      },
+      "audio_languages": [
+        "en"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
+    }
   }
 }

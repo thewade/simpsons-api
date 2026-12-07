@@ -28,7 +28,57 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "5acb669f-c090-4b00-8dfd-36710909ee1d"
+      "content_id": "5acb669f-c090-4b00-8dfd-36710909ee1d",
+      "season": "Exclusives",
+      "episode": 6,
+      "titles": {
+        "en": "Yellow Mirror"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "it",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

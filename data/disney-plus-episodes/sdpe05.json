@@ -28,7 +28,57 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "bc7b17f1-bf0b-46f8-8654-d67354c6c268"
+      "content_id": "bc7b17f1-bf0b-46f8-8654-d67354c6c268",
+      "season": "Exclusives",
+      "episode": 5,
+      "titles": {
+        "en": "Simpsley"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "it",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

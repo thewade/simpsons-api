@@ -17,5 +17,50 @@
   "overall_number": 817,
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Curb_Your_Expectations"
+  },
+  "streaming": {
+    "disney_plus": {
+      "content_id": "738e4a91-90ac-404c-8e42-95c15352963e",
+      "season": 38,
+      "episode": 8,
+      "titles": {
+        "en": "Curb Your Expectations"
+      },
+      "audio_languages": [
+        "en"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
+    }
   }
 }

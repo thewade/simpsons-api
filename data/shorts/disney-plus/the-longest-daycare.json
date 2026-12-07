@@ -22,7 +22,45 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "066a121a-a89a-44a8-9f2d-56b21f0c7241"
+      "content_id": "066a121a-a89a-44a8-9f2d-56b21f0c7241",
+      "titles": {
+        "en": "Maggie Simpson in \"The Longest Daycare\""
+      },
+      "audio_languages": [
+        "el",
+        "en",
+        "he",
+        "ja",
+        "pl",
+        "ro",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hu",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sv",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }

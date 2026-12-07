@@ -28,7 +28,56 @@
   },
   "streaming": {
     "disney_plus": {
-      "content_id": "7624fc2b-178e-460c-ab85-9af4ced2e510"
+      "content_id": "7624fc2b-178e-460c-ab85-9af4ced2e510",
+      "season": "Exclusives",
+      "episode": 3,
+      "titles": {
+        "en": "Yellow Planet"
+      },
+      "audio_languages": [
+        "cs",
+        "de",
+        "en",
+        "es-419",
+        "es-ES",
+        "fr-FR",
+        "hu",
+        "it",
+        "pl",
+        "pt-BR",
+        "tr"
+      ],
+      "subtitle_languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es-419",
+        "es-ES",
+        "fi",
+        "fr-FR",
+        "he",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "ro",
+        "sk",
+        "sv",
+        "th",
+        "tr",
+        "zh-Hant"
+      ],
+      "observed_at": "2026-12-06"
     }
   }
 }
