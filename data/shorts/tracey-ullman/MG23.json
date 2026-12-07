@@ -8,7 +8,9 @@
   "releases": [
     {
       "language": "en",
-      "date": "1988-02-21"
+      "date": "1988-02-21",
+      "country": "US",
+      "network": "FOX"
     }
   ],
   "links": {

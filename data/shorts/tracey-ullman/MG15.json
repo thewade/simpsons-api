@@ -8,7 +8,9 @@
   "releases": [
     {
       "language": "en",
-      "date": "1987-11-01"
+      "date": "1987-11-01",
+      "country": "US",
+      "network": "FOX"
     }
   ],
   "links": {

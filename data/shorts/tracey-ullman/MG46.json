@@ -8,7 +8,9 @@
   "releases": [
     {
       "language": "en",
-      "date": "1989-04-16"
+      "date": "1989-04-16",
+      "country": "US",
+      "network": "FOX"
     }
   ],
   "links": {
