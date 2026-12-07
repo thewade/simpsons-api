@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 12,
       "titles": {
-        "en": "Pixelated & Afraid"
+        "en": "Pixelated & Afraid",
+        "fr-CA": "Pixélisés et effrayés",
+        "fr-FR": "Seuls et tout pixelisés"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

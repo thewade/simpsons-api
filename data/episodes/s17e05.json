@@ -38,7 +38,9 @@
       "season": 17,
       "episode": 5,
       "titles": {
-        "en": "Marge's Son Poisoning"
+        "en": "Marge's Son Poisoning",
+        "fr-CA": "Les Fils A Maman",
+        "fr-FR": "Les Fils A Maman"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

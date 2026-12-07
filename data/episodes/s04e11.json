@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 11,
       "titles": {
-        "en": "Homer's Triple Bypass"
+        "en": "Homer's Triple Bypass",
+        "fr-CA": "Oh.. La Crise Cardiaque",
+        "fr-FR": "Oh.. La Crise Cardiaque"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

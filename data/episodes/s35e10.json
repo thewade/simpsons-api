@@ -37,7 +37,9 @@
       "season": 35,
       "episode": 10,
       "titles": {
-        "en": "Do the Wrong Thing"
+        "en": "Do the Wrong Thing",
+        "fr-CA": "Tricher pour mieux perdre",
+        "fr-FR": "Fais ce qu'il ne faut pas faire"
       },
       "audio_languages": [
         "cs",
@@ -85,7 +87,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

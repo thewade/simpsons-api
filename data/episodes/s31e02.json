@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 2,
       "titles": {
-        "en": "Go Big or Go Homer"
+        "en": "Go Big or Go Homer",
+        "fr-CA": "Vise haut ou vise Homer",
+        "fr-FR": "Vise haut ou vise Homer"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 28,
       "episode": 19,
       "titles": {
-        "en": "The Caper Chase"
+        "en": "The Caper Chase",
+        "fr-CA": "Professeur Homer",
+        "fr-FR": "Professeur Homer"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

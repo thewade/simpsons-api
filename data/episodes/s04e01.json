@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 1,
       "titles": {
-        "en": "Kamp Krusty"
+        "en": "Kamp Krusty",
+        "fr-CA": "Les Jolies Colonies De Vacances",
+        "fr-FR": "Les Jolies Colonies De Vacances"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -31,7 +31,9 @@
       "season": 36,
       "episode": 17,
       "titles": {
-        "en": "Full Heart, Empty Pool"
+        "en": "Full Heart, Empty Pool",
+        "fr-CA": "Cœur plein, piscine vide",
+        "fr-FR": "Cœur plein, piscine vide"
       },
       "audio_languages": [
         "de",
@@ -76,7 +78,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

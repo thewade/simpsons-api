@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 20,
       "titles": {
-        "en": "The Squirt & the Whale"
+        "en": "The Squirt & the Whale",
+        "fr-CA": "Eolienne et cétacé",
+        "fr-FR": "Eolienne et cétacé"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

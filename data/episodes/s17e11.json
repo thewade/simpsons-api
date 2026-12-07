@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 11,
       "titles": {
-        "en": "We're On the Road to D'ohwhere"
+        "en": "We're On the Road to D'ohwhere",
+        "fr-CA": "L’Indomptable",
+        "fr-FR": "L’Indomptable"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

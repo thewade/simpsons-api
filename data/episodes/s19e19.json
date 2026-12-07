@@ -37,7 +37,9 @@
       "season": 19,
       "episode": 19,
       "titles": {
-        "en": "Mona Leaves-a"
+        "en": "Mona Leaves-a",
+        "fr-CA": "Mona De L’Au-Dela",
+        "fr-FR": "Mona De L’Au-Dela"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

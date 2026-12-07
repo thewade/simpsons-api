@@ -38,7 +38,9 @@
       "season": 9,
       "episode": 7,
       "titles": {
-        "en": "Bart Star"
+        "en": "Bart Star",
+        "fr-CA": "Fou De Foot",
+        "fr-FR": "Fou De Foot"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

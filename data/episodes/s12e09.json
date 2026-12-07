@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 9,
       "titles": {
-        "en": "HOMR"
+        "en": "HOMR",
+        "fr-CA": "Le Cerveau",
+        "fr-FR": "Le Cerveau"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

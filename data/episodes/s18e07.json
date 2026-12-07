@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 7,
       "titles": {
-        "en": "Ice Cream of Margie (with the Light Blue Hair)"
+        "en": "Ice Cream of Margie (with the Light Blue Hair)",
+        "fr-CA": "Marge Reste De Glace",
+        "fr-FR": "Marge Reste De Glace"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

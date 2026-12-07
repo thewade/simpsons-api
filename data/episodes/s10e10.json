@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 10,
       "titles": {
-        "en": "Viva Ned Flanders"
+        "en": "Viva Ned Flanders",
+        "fr-CA": "Fiesta A Las Vegas",
+        "fr-FR": "Fiesta A Las Vegas"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

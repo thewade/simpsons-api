@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 19,
       "titles": {
-        "en": "Kill the Alligator and Run"
+        "en": "Kill the Alligator and Run",
+        "fr-CA": "Folie Homerique",
+        "fr-FR": "Folie Homerique"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

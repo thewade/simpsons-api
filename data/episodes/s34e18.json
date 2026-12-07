@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 18,
       "titles": {
-        "en": "Fan-ily Feud"
+        "en": "Fan-ily Feud",
+        "fr-CA": "Où sont les fans?",
+        "fr-FR": "La Guerre des fans"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

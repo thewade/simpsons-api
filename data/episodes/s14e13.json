@@ -37,7 +37,9 @@
       "season": 14,
       "episode": 13,
       "titles": {
-        "en": "A Star Is Born-Again"
+        "en": "A Star Is Born-Again",
+        "fr-CA": "Le pêché de Ned",
+        "fr-FR": "Le pêché de Ned"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

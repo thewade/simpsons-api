@@ -38,7 +38,9 @@
       "season": 28,
       "episode": 6,
       "titles": {
-        "en": "There Will Be Buds"
+        "en": "There Will Be Buds",
+        "fr-CA": "Amis Mais Pas Trop",
+        "fr-FR": "Amis Mais Pas Trop"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

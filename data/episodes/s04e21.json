@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 21,
       "titles": {
-        "en": "Marge in Chains"
+        "en": "Marge in Chains",
+        "fr-CA": "Marge A L’Ombre",
+        "fr-FR": "Marge A L’Ombre"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

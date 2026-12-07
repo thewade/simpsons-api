@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 18,
       "titles": {
-        "en": "Days of Wine and D'oh'ses"
+        "en": "Days of Wine and D'oh'ses",
+        "fr-CA": "Sobre Barney “Alcooliques  Non Anonymes”",
+        "fr-FR": "Sobre Barney “Alcooliques  Non Anonymes”"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 28,
       "episode": 18,
       "titles": {
-        "en": "A Father's Watch"
+        "en": "A Father's Watch",
+        "fr-CA": "La Montre Paternelle",
+        "fr-FR": "La Montre Paternelle"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

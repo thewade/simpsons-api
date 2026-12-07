@@ -31,7 +31,9 @@
       "season": 37,
       "episode": 4,
       "titles": {
-        "en": "Men Behaving Manly"
+        "en": "Men Behaving Manly",
+        "fr-CA": "Des hommes viriles",
+        "fr-FR": "Des hommes viriles"
       },
       "audio_languages": [
         "de",
@@ -76,7 +78,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

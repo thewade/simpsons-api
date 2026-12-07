@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 7,
       "titles": {
-        "en": "Eight Misbehavin'"
+        "en": "Eight Misbehavin'",
+        "fr-CA": "Huit D’Un Coup",
+        "fr-FR": "Huit D’Un Coup"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

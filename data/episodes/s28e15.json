@@ -38,7 +38,9 @@
       "season": 28,
       "episode": 15,
       "titles": {
-        "en": "The Cad and the Hat"
+        "en": "The Cad and the Hat",
+        "fr-CA": "Le Chapeau Magique",
+        "fr-FR": "Le Chapeau Magique"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

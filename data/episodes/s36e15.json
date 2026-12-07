@@ -31,7 +31,9 @@
       "season": 36,
       "episode": 15,
       "titles": {
-        "en": "Abe League of Their Moe"
+        "en": "Abe League of Their Moe",
+        "fr-CA": "La Ligue Abe de leur Moe",
+        "fr-FR": "La Ligue Abe de leur Moe"
       },
       "audio_languages": [
         "de",
@@ -76,7 +78,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

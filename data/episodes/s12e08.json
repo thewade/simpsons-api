@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 8,
       "titles": {
-        "en": "Skinner's Sense of Snow"
+        "en": "Skinner's Sense of Snow",
+        "fr-CA": "A bas le sergent Skinner",
+        "fr-FR": "A bas le sergent Skinner"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

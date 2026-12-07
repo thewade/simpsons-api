@@ -24,7 +24,9 @@
       "season": 38,
       "episode": 4,
       "titles": {
-        "en": "Treehouse of Horror XXXVII"
+        "en": "Treehouse of Horror XXXVII",
+        "fr-CA": "La cabane de l'Horreur XXXVII",
+        "fr-FR": "La cabane de l'Horreur XXXVII"
       },
       "audio_languages": [
         "en",
@@ -65,7 +67,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 17,
       "titles": {
-        "en": "Bart to the Future"
+        "en": "Bart to the Future",
+        "fr-CA": "Les Simpsons Dans 30 Ans",
+        "fr-FR": "Les Simpsons Dans 30 Ans"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

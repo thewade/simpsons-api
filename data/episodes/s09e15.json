@@ -38,7 +38,9 @@
       "season": 9,
       "episode": 16,
       "titles": {
-        "en": "The Last Temptation of Krust"
+        "en": "The Last Temptation of Krust",
+        "fr-CA": "La Derniere Tentation De Krusty",
+        "fr-FR": "La Derniere Tentation De Krusty"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

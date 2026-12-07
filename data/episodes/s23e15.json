@@ -37,7 +37,9 @@
       "season": 23,
       "episode": 15,
       "titles": {
-        "en": "Exit Through the Kwik-E-Mart"
+        "en": "Exit Through the Kwik-E-Mart",
+        "fr-CA": "Bart pose un lapin",
+        "fr-FR": "Bart pose un lapin"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

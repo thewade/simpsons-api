@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 12,
       "titles": {
-        "en": "Team Homer"
+        "en": "Team Homer",
+        "fr-CA": "Une Partie Homerique",
+        "fr-FR": "Une Partie Homerique"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

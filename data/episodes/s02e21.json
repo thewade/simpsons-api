@@ -38,7 +38,9 @@
       "season": 2,
       "episode": 21,
       "titles": {
-        "en": "Three Men and a Comic Book"
+        "en": "Three Men and a Comic Book",
+        "fr-CA": "Un pour Tous, Tous contre Un",
+        "fr-FR": "Un pour Tous, Tous contre Un"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

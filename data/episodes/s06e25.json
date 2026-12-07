@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 25,
       "titles": {
-        "en": "Who Shot Mr. Burns? - Part I"
+        "en": "Who Shot Mr. Burns? - Part I",
+        "fr-CA": "Qui A Abattu Mr Burns  Part 1",
+        "fr-FR": "Qui A Abattu Mr Burns  Part 1"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

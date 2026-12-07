@@ -19,7 +19,9 @@
     "disney_plus": {
       "content_id": "1dcf7fc2-0989-44eb-992c-938c07a1c26f",
       "titles": {
-        "en": "The Simpsons meet the Bocellis in “Feliz Navidad”"
+        "en": "The Simpsons meet the Bocellis in “Feliz Navidad”",
+        "fr-CA": "Les Simpson rencontrent la famille Bocellis dans Feliz Navidad",
+        "fr-FR": "Les Simpson rencontrent la famille Bocelli dans Feliz Navidad"
       },
       "audio_languages": [
         "en"
@@ -57,7 +59,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 5,
       "titles": {
-        "en": "Treehouse of Horror IV"
+        "en": "Treehouse of Horror IV",
+        "fr-CA": "Simpson Horror Show IV",
+        "fr-FR": "Simpson Horror Show IV"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

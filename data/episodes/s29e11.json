@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 11,
       "titles": {
-        "en": "Frink Gets Testy"
+        "en": "Frink Gets Testy",
+        "fr-CA": "Professeur Testeur",
+        "fr-FR": "Professeur Testeur"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 1,
       "titles": {
-        "en": "Treehouse of Horror XV"
+        "en": "Treehouse of Horror XV",
+        "fr-CA": "Simpson Horror Show XV",
+        "fr-FR": "Simpson Horror Show XV"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

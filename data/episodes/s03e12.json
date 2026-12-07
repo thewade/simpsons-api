@@ -38,7 +38,9 @@
       "season": 3,
       "episode": 12,
       "titles": {
-        "en": "I Married Marge"
+        "en": "I Married Marge",
+        "fr-CA": "Vive les Mariés",
+        "fr-FR": "Vive les Mariés"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

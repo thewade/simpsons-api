@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 14,
       "titles": {
-        "en": "Lisa vs. Malibu Stacy"
+        "en": "Lisa vs. Malibu Stacy",
+        "fr-CA": "Lisa S’En Va-T-En Guerre",
+        "fr-FR": "Lisa S’En Va-T-En Guerre"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

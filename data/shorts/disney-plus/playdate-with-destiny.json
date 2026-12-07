@@ -24,7 +24,9 @@
     "disney_plus": {
       "content_id": "6ea838b5-b5ac-45e0-8980-881d906a91a0",
       "titles": {
-        "en": "Maggie Simpson in \"Playdate with Destiny\""
+        "en": "Maggie Simpson in \"Playdate with Destiny\"",
+        "fr-CA": "Maggie Simpson dans « Le Jeu du Destin »",
+        "fr-FR": "Maggie Simpson dans « Rendez-vous avec le destin »"
       },
       "audio_languages": [
         "el",
@@ -58,7 +60,7 @@
         "sv",
         "tr"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

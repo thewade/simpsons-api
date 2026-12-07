@@ -38,7 +38,9 @@
       "season": 13,
       "episode": 10,
       "titles": {
-        "en": "Half-Decent Proposal"
+        "en": "Half-Decent Proposal",
+        "fr-CA": "Proposition A Demi Indecente",
+        "fr-FR": "Proposition A Demi Indecente"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

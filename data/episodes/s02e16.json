@@ -38,7 +38,9 @@
       "season": 2,
       "episode": 16,
       "titles": {
-        "en": "Bart's Dog Gets an 'F'"
+        "en": "Bart's Dog Gets an 'F'",
+        "fr-CA": "Une Vie de Chien",
+        "fr-FR": "Une Vie de Chien"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

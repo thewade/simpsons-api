@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 12,
       "titles": {
-        "en": "Milhouse Doesn't Live Here Anymore"
+        "en": "Milhouse Doesn't Live Here Anymore",
+        "fr-CA": "Un Gros Soûl, Des Gros Sous",
+        "fr-FR": "Un Gros Soûl, Des Gros Sous"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

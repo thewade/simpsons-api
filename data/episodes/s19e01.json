@@ -38,7 +38,9 @@
       "season": 19,
       "episode": 1,
       "titles": {
-        "en": "He Loves to Fly and He D'oh's"
+        "en": "He Loves to Fly and He D'oh's",
+        "fr-CA": "Prive De Jet Prive",
+        "fr-FR": "Prive De Jet Prive"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

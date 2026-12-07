@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 22,
       "titles": {
-        "en": "Secrets of a Successful Marriage"
+        "en": "Secrets of a Successful Marriage",
+        "fr-CA": "Les Secrets D’Un Mariage Reussi",
+        "fr-FR": "Les Secrets D’Un Mariage Reussi"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

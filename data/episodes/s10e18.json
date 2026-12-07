@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 18,
       "titles": {
-        "en": "Simpsons Bible Stories"
+        "en": "Simpsons Bible Stories",
+        "fr-CA": "Les Simpson Dans La Bible",
+        "fr-FR": "Les Simpson Dans La Bible"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

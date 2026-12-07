@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 4,
       "titles": {
-        "en": "Treehouse of Horror XXX"
+        "en": "Treehouse of Horror XXX",
+        "fr-CA": "Simpson Horror Show XXX",
+        "fr-FR": "Simpson Horror Show XXX"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

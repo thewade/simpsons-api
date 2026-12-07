@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 6,
       "titles": {
-        "en": "A Milhouse Divided"
+        "en": "A Milhouse Divided",
+        "fr-CA": "Un Milhouse Pour Deux",
+        "fr-FR": "Un Milhouse Pour Deux"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

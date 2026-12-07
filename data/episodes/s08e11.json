@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 11,
       "titles": {
-        "en": "The Twisted World Of Marge Simpson"
+        "en": "The Twisted World Of Marge Simpson",
+        "fr-CA": "Pour Quelques Bretzels De Plus",
+        "fr-FR": "Pour Quelques Bretzels De Plus"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

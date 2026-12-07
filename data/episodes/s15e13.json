@@ -38,7 +38,9 @@
       "season": 15,
       "episode": 13,
       "titles": {
-        "en": "Smart & Smarter"
+        "en": "Smart & Smarter",
+        "fr-CA": "Quel Gros Q.I. !",
+        "fr-FR": "Quel Gros Q.I. !"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

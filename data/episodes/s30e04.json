@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 4,
       "titles": {
-        "en": "Treehouse of Horror XXIX"
+        "en": "Treehouse of Horror XXIX",
+        "fr-CA": "Simpson Horror Show XXIX",
+        "fr-FR": "Simpson Horror Show XXIX"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

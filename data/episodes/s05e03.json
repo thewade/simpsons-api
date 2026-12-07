@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 3,
       "titles": {
-        "en": "Homer Goes to College"
+        "en": "Homer Goes to College",
+        "fr-CA": "Homer Va A La Fac",
+        "fr-FR": "Homer Va A La Fac"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

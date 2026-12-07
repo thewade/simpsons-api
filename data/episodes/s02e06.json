@@ -38,7 +38,9 @@
       "season": 2,
       "episode": 6,
       "titles": {
-        "en": "Dead Putting Society"
+        "en": "Dead Putting Society",
+        "fr-CA": "Mini Golf, Mini Beauf",
+        "fr-FR": "Mini Golf, Mini Beauf"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

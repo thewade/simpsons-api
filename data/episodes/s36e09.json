@@ -39,7 +39,9 @@
       "season": 36,
       "episode": 9,
       "titles": {
-        "en": "Homer and Her Sisters"
+        "en": "Homer and Her Sisters",
+        "fr-CA": "Homer et ses sœurs",
+        "fr-FR": "Homer et ses sœurs"
       },
       "audio_languages": [
         "de",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 7,
       "titles": {
-        "en": "'Tis the Fifteenth Season"
+        "en": "'Tis the Fifteenth Season",
+        "fr-CA": "Père Noël Sans Frontières",
+        "fr-FR": "Père Noël Sans Frontières"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

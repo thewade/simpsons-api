@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 2,
       "titles": {
-        "en": "All's Fair in Oven War"
+        "en": "All's Fair in Oven War",
+        "fr-CA": "Tous Les Gouts Sont Permis",
+        "fr-FR": "Tous Les Gouts Sont Permis"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

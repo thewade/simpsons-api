@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 21,
       "titles": {
-        "en": "It's a Mad, Mad, Mad, Mad Marge"
+        "en": "It's a Mad, Mad, Mad, Mad Marge",
+        "fr-CA": "Marge Folies",
+        "fr-FR": "Marge Folies"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

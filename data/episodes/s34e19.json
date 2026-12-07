@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 19,
       "titles": {
-        "en": "Write Off This Episode"
+        "en": "Write Off This Episode",
+        "fr-CA": "Crédit d'impôt pour épisode",
+        "fr-FR": "Annule cet épisode"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

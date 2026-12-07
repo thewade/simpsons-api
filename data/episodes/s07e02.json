@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 2,
       "titles": {
-        "en": "Radioactive Man"
+        "en": "Radioactive Man",
+        "fr-CA": "Radioactiveman",
+        "fr-FR": "Radioactiveman"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 1,
       "episode": 11,
       "titles": {
-        "en": "Crepes of Wrath"
+        "en": "Crepes of Wrath",
+        "fr-CA": "L'espion qui venait de chez moi",
+        "fr-FR": "L'espion qui venait de chez moi"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

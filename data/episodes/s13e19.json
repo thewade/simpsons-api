@@ -37,7 +37,9 @@
       "season": 13,
       "episode": 19,
       "titles": {
-        "en": "The Sweetest Apu"
+        "en": "The Sweetest Apu",
+        "fr-CA": "Apu Puni",
+        "fr-FR": "Apu Puni"
       },
       "audio_languages": [
         "cs",
@@ -84,7 +86,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

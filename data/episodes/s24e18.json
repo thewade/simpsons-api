@@ -38,7 +38,9 @@
       "season": 24,
       "episode": 18,
       "titles": {
-        "en": "Pulpit Friction"
+        "en": "Pulpit Friction",
+        "fr-CA": "Pinaise fiction",
+        "fr-FR": "Pinaise fiction"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

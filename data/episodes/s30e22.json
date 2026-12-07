@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 22,
       "titles": {
-        "en": "Woo-Hoo Dunnit?"
+        "en": "Woo-Hoo Dunnit?",
+        "fr-CA": "Ki Ka Fé Ça",
+        "fr-FR": "Ki Ka Fé Ça"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

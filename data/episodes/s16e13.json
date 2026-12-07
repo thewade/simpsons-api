@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 13,
       "titles": {
-        "en": "Mobile Homer"
+        "en": "Mobile Homer",
+        "fr-CA": "Mobile Homer",
+        "fr-FR": "Mobile Homer"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

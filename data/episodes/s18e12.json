@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 12,
       "titles": {
-        "en": "Little Big Girl"
+        "en": "Little Big Girl",
+        "fr-CA": "Little Big Lisa",
+        "fr-FR": "Little Big Lisa"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

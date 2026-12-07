@@ -37,7 +37,9 @@
       "season": 20,
       "episode": 1,
       "titles": {
-        "en": "Sex, Pies, and Idiot Scrapes"
+        "en": "Sex, Pies, and Idiot Scrapes",
+        "fr-CA": "Sexe, mensonges et gâteaux",
+        "fr-FR": "Sexe, mensonges et gâteaux"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

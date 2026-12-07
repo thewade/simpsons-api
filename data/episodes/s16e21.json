@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 20,
       "titles": {
-        "en": "The Father, The Son And The Holy Guest Star"
+        "en": "The Father, The Son And The Holy Guest Star",
+        "fr-CA": "Le Père, Le Fils Et Le Saint D'Esprit",
+        "fr-FR": "Le Père, Le Fils Et Le Saint D'Esprit"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

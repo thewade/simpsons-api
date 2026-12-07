@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 20,
       "titles": {
-        "en": "The Old Man and the 'C' Student"
+        "en": "The Old Man and the 'C' Student",
+        "fr-CA": "Les Vieux Sont Tombes Sur La Tete",
+        "fr-FR": "Les Vieux Sont Tombes Sur La Tete"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

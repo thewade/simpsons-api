@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 4,
       "titles": {
-        "en": "Treehouse of Horror XXV"
+        "en": "Treehouse of Horror XXV",
+        "fr-CA": "Simpson Horror Show XXV",
+        "fr-FR": "Simpson Horror Show XXV"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

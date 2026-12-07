@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 13,
       "titles": {
-        "en": "Love Is in the N2-O2-Ar-Co2-Ne-He-Ch4"
+        "en": "Love Is in the N2-O2-Ar-Co2-Ne-He-Ch4",
+        "fr-CA": "L’amour est dans le Ne-He-CH4",
+        "fr-FR": "L’amour est dans le Ne-He-CH4"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

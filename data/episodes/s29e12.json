@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 12,
       "titles": {
-        "en": "Homer Is Where the Art Isn't"
+        "en": "Homer Is Where the Art Isn't",
+        "fr-CA": "Homer est là où n’est pas l’art",
+        "fr-FR": "Homer est là où n’est pas l’art"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

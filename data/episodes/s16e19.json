@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 19,
       "titles": {
-        "en": "Thank God It's Doomsday"
+        "en": "Thank God It's Doomsday",
+        "fr-CA": "Le Jugement Dernier",
+        "fr-FR": "Le Jugement Dernier"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

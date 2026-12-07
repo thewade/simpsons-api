@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 3,
       "titles": {
-        "en": "Insane Clown Poppy"
+        "en": "Insane Clown Poppy",
+        "fr-CA": "Une Fille De Clown",
+        "fr-FR": "Une Fille De Clown"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

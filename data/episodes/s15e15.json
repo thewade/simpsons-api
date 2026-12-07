@@ -39,7 +39,9 @@
       "season": 15,
       "episode": 15,
       "titles": {
-        "en": "Co-Dependents' Day"
+        "en": "Co-Dependents' Day",
+        "fr-CA": "Boire Et Deboires",
+        "fr-FR": "Boire Et Deboires"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

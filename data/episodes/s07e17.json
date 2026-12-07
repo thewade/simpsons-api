@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 17,
       "titles": {
-        "en": "Homer the Smithers"
+        "en": "Homer the Smithers",
+        "fr-CA": "Homer Fait Son Smithers",
+        "fr-FR": "Homer Fait Son Smithers"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 6,
       "titles": {
-        "en": "From Russia Without Love"
+        "en": "From Russia Without Love",
+        "fr-CA": "De Russie sans amour",
+        "fr-FR": "De Russie sans amour"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

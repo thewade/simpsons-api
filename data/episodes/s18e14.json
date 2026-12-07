@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 14,
       "titles": {
-        "en": "Yokel Chords"
+        "en": "Yokel Chords",
+        "fr-CA": "La Chorale Des Pequenots",
+        "fr-FR": "La Chorale Des Pequenots"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

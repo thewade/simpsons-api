@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 5,
       "titles": {
-        "en": "Homer vs. Dignity"
+        "en": "Homer vs. Dignity",
+        "fr-CA": "La Dignite D’Homer",
+        "fr-FR": "La Dignite D’Homer"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

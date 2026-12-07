@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 15,
       "titles": {
-        "en": "I Love Lisa"
+        "en": "I Love Lisa",
+        "fr-CA": "J’Aime Lisa",
+        "fr-FR": "J’Aime Lisa"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

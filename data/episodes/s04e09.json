@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 9,
       "titles": {
-        "en": "Mr. Plow"
+        "en": "Mr. Plow",
+        "fr-CA": "Monsieur Chasse-Neige",
+        "fr-FR": "Monsieur Chasse-Neige"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

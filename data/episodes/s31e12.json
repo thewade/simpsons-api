@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 12,
       "titles": {
-        "en": "The Miseducation of Lisa Simpson"
+        "en": "The Miseducation of Lisa Simpson",
+        "fr-CA": "La malédiction de Lisa Simpson",
+        "fr-FR": "La malédiction de Lisa Simpson"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

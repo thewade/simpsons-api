@@ -38,7 +38,9 @@
       "season": "Exclusives",
       "episode": 4,
       "titles": {
-        "en": "Extreme Makeover: Homer Edition"
+        "en": "Extreme Makeover: Homer Edition",
+        "fr-CA": "Les Simpson : Extreme Makeover : Homer Edition",
+        "fr-FR": "Les Simpson : Extreme Makeover : Homer Edition"
       },
       "audio_languages": [
         "cs",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

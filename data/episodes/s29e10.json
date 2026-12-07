@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 10,
       "titles": {
-        "en": "Haw-Haw Land"
+        "en": "Haw-Haw Land",
+        "fr-CA": "Ha-Ha Land",
+        "fr-FR": "Ha-Ha Land"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

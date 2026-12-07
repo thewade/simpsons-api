@@ -39,7 +39,9 @@
       "season": "Exclusives",
       "episode": 1,
       "titles": {
-        "en": "O C'mon All Ye Faithful"
+        "en": "O C'mon All Ye Faithful",
+        "fr-CA": "Un Noël sous hypnose",
+        "fr-FR": "Un Noël sous hypnose"
       },
       "audio_languages": [
         "cs",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

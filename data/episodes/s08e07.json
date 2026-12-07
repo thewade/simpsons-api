@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 7,
       "titles": {
-        "en": "Lisa's Date with Density"
+        "en": "Lisa's Date with Density",
+        "fr-CA": "Le Gros Petit Ami De Lisa",
+        "fr-FR": "Le Gros Petit Ami De Lisa"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

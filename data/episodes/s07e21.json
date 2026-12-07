@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 21,
       "titles": {
-        "en": "22 Short Films About Springfield"
+        "en": "22 Short Films About Springfield",
+        "fr-CA": "22 Court-Metrages Sur Springfiled",
+        "fr-FR": "22 Court-Metrages Sur Springfiled"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

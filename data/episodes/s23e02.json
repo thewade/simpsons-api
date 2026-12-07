@@ -38,7 +38,9 @@
       "season": 23,
       "episode": 2,
       "titles": {
-        "en": "Bart Stops to Smell the Roosevelts"
+        "en": "Bart Stops to Smell the Roosevelts",
+        "fr-CA": "L'important, c'est les Roosevelt",
+        "fr-FR": "L'important, c'est les Roosevelt"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

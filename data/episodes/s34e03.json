@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 3,
       "titles": {
-        "en": "Lisa the Boy Scout"
+        "en": "Lisa the Boy Scout",
+        "fr-CA": "Lisa chez les scouts",
+        "fr-FR": "Lisa la scout"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 16,
       "titles": {
-        "en": "Homer Loves Flanders"
+        "en": "Homer Loves Flanders",
+        "fr-CA": "Homer Aime Flanders",
+        "fr-FR": "Homer Aime Flanders"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

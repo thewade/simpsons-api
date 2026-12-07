@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 15,
       "titles": {
-        "en": "The War of Art"
+        "en": "The War of Art",
+        "fr-CA": "La guerre de l'art",
+        "fr-FR": "La guerre de l'art"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

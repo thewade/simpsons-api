@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 11,
       "titles": {
-        "en": "Top Goon"
+        "en": "Top Goon",
+        "fr-CA": "Top Goon",
+        "fr-FR": "Crise de hockey"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

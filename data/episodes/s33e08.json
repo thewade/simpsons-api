@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 8,
       "titles": {
-        "en": "Portrait of a Lackey On Fire"
+        "en": "Portrait of a Lackey On Fire",
+        "fr-CA": "Portrait d'un laquais en feu",
+        "fr-FR": "Portrait du jeune homme en feu"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

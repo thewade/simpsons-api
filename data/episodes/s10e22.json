@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 22,
       "titles": {
-        "en": "They Saved Lisa's Brain"
+        "en": "They Saved Lisa's Brain",
+        "fr-CA": "Les Gros Q.I.",
+        "fr-FR": "Les Gros Q.I."
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

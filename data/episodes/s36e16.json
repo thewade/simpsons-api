@@ -31,7 +31,9 @@
       "season": 36,
       "episode": 16,
       "titles": {
-        "en": "Stew Lies"
+        "en": "Stew Lies",
+        "fr-CA": "Ragoût de mensonges",
+        "fr-FR": "Ragoût de mensonges"
       },
       "audio_languages": [
         "de",
@@ -76,7 +78,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

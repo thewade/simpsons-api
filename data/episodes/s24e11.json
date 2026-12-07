@@ -38,7 +38,9 @@
       "season": 24,
       "episode": 11,
       "titles": {
-        "en": "The Changing of the Guardian"
+        "en": "The Changing of the Guardian",
+        "fr-CA": "A Tuteur-Tuteur Ennemi",
+        "fr-FR": "A Tuteur-Tuteur Ennemi"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

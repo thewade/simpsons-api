@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 21,
       "titles": {
-        "en": "The PTA Disbands"
+        "en": "The PTA Disbands",
+        "fr-CA": "Il Faut Bart Le Fer Quand Il Est Chaud",
+        "fr-FR": "Il Faut Bart Le Fer Quand Il Est Chaud"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

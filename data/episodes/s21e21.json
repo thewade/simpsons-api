@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 22,
       "titles": {
-        "en": "Moe Letter Blues"
+        "en": "Moe Letter Blues",
+        "fr-CA": "Le mot de Moe",
+        "fr-FR": "Le mot de Moe"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

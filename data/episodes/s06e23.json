@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 23,
       "titles": {
-        "en": "The Springfield Connection"
+        "en": "The Springfield Connection",
+        "fr-CA": "La Springfield Connection",
+        "fr-FR": "La Springfield Connection"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

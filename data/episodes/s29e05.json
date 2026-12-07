@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 5,
       "titles": {
-        "en": "Grampy Can Ya Hear Me"
+        "en": "Grampy Can Ya Hear Me",
+        "fr-CA": "Grand-Père, Tu M’Entends?",
+        "fr-FR": "Grand-Père, Tu M’Entends?"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

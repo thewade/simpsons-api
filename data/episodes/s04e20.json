@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 20,
       "titles": {
-        "en": "Whacking Day"
+        "en": "Whacking Day",
+        "fr-CA": "Le jour de la raclée",
+        "fr-FR": "Le jour de la raclée"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

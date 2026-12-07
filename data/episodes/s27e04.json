@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 4,
       "titles": {
-        "en": "Halloween of Horror"
+        "en": "Halloween of Horror",
+        "fr-CA": "Halloween d’horreur",
+        "fr-FR": "Halloween d’horreur"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

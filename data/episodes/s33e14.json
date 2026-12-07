@@ -38,7 +38,9 @@
       "season": 33,
       "episode": 14,
       "titles": {
-        "en": "You Won't Believe What This Episode is About - Act Three Will Shock You!"
+        "en": "You Won't Believe What This Episode is About - Act Three Will Shock You!",
+        "fr-CA": "Le secret",
+        "fr-FR": "Vous ne devinerez pas de quoi parle cet épisode - L’acte trois vous choquera !"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 18,
       "titles": {
-        "en": "Peeping Mom"
+        "en": "Peeping Mom",
+        "fr-CA": "Maman Bulldozer",
+        "fr-FR": "Maman Bulldozer"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

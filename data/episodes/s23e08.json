@@ -38,7 +38,9 @@
       "season": 23,
       "episode": 8,
       "titles": {
-        "en": "The Ten-Per-Cent Solution"
+        "en": "The Ten-Per-Cent Solution",
+        "fr-CA": "La solution à 10%",
+        "fr-FR": "La solution à 10%"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

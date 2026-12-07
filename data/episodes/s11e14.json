@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 14,
       "titles": {
-        "en": "Alone Again, Natura-Diddly"
+        "en": "Alone Again, Natura-Diddly",
+        "fr-CA": "Adieu Maude",
+        "fr-FR": "Adieu Maude"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

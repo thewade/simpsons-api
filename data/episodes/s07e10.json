@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 10,
       "titles": {
-        "en": "The Simpsons 138th Episode Spectacular"
+        "en": "The Simpsons 138th Episode Spectacular",
+        "fr-CA": "138Eme Episode  Du Jamais Vu",
+        "fr-FR": "138Eme Episode  Du Jamais Vu"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

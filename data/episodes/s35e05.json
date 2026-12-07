@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 5,
       "titles": {
-        "en": "Treehouse of Horror XXXIV"
+        "en": "Treehouse of Horror XXXIV",
+        "fr-CA": "Spécial d'Halloween XXXIV",
+        "fr-FR": "La Maison de l'horreur XXXIV"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

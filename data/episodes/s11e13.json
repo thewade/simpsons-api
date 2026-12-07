@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 13,
       "titles": {
-        "en": "Saddlesore Gallactica"
+        "en": "Saddlesore Gallactica",
+        "fr-CA": "Courses Epiques",
+        "fr-FR": "Courses Epiques"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

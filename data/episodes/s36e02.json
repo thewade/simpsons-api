@@ -39,7 +39,9 @@
       "season": 36,
       "episode": 2,
       "titles": {
-        "en": "The Yellow Lotus"
+        "en": "The Yellow Lotus",
+        "fr-CA": "Le lotus jaune",
+        "fr-FR": "Le lotus jaune"
       },
       "audio_languages": [
         "de",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

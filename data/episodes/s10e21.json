@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 21,
       "titles": {
-        "en": "Monty Can't Buy Me Love"
+        "en": "Monty Can't Buy Me Love",
+        "fr-CA": "L’Amour Ne S’Achete Pas",
+        "fr-FR": "L’Amour Ne S’Achete Pas"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

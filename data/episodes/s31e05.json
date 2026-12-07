@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 5,
       "titles": {
-        "en": "Gorillas On the Mast"
+        "en": "Gorillas On the Mast",
+        "fr-CA": "Les gorilles sur le mât",
+        "fr-FR": "Les gorilles sur le mât"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

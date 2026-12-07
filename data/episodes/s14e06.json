@@ -37,7 +37,9 @@
       "season": 14,
       "episode": 6,
       "titles": {
-        "en": "The Great Louse Detective"
+        "en": "The Great Louse Detective",
+        "fr-CA": "Qui veut tuer Homer",
+        "fr-FR": "Qui veut tuer Homer"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

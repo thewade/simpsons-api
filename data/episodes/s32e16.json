@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 16,
       "titles": {
-        "en": "Manger Things"
+        "en": "Manger Things",
+        "fr-CA": "Phénomènes paranormaux",
+        "fr-FR": "Phénomènes paranormaux"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

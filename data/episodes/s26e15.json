@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 15,
       "titles": {
-        "en": "The Princess Guide"
+        "en": "The Princess Guide",
+        "fr-CA": "Le Baby-Sitter",
+        "fr-FR": "Le Baby-Sitter"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

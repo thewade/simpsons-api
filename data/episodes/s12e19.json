@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 19,
       "titles": {
-        "en": "I'm Goin' to Praiseland"
+        "en": "I'm Goin' to Praiseland",
+        "fr-CA": "Le Miracle De Maude",
+        "fr-FR": "Le Miracle De Maude"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

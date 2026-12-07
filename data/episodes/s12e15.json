@@ -39,7 +39,9 @@
       "season": 12,
       "episode": 15,
       "titles": {
-        "en": "Hungry, Hungry Homer"
+        "en": "Hungry, Hungry Homer",
+        "fr-CA": "Homer Fait La Greve De La Faim",
+        "fr-FR": "Homer Fait La Greve De La Faim"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

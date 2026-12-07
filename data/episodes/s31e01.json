@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 1,
       "titles": {
-        "en": "The Winter of Our Monetized Content"
+        "en": "The Winter of Our Monetized Content",
+        "fr-CA": "L'hiver de nos contenus monétisés",
+        "fr-FR": "L'hiver de nos contenus monétisés"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

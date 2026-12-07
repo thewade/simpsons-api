@@ -37,7 +37,9 @@
       "season": 19,
       "episode": 16,
       "titles": {
-        "en": "Papa Don't Leech"
+        "en": "Papa Don't Leech",
+        "fr-CA": "Colonel Homer",
+        "fr-FR": "Colonel Homer"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

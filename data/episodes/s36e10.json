@@ -39,7 +39,9 @@
       "season": 36,
       "episode": 10,
       "titles": {
-        "en": "The Man Who Flew Too Much"
+        "en": "The Man Who Flew Too Much",
+        "fr-CA": "L'Homme qui volait trop",
+        "fr-FR": "L'Homme qui volait trop"
       },
       "audio_languages": [
         "de",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

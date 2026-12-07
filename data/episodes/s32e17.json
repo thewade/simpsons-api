@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 17,
       "titles": {
-        "en": "Uncut Femmes"
+        "en": "Uncut Femmes",
+        "fr-CA": "Femmes à l'état brut",
+        "fr-FR": "Femmes à l'état brut"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

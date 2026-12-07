@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 17,
       "titles": {
-        "en": "Kiss Kiss, Bang Bangalore"
+        "en": "Kiss Kiss, Bang Bangalore",
+        "fr-CA": "Notre Homer Qui Etes Un Dieu",
+        "fr-FR": "Notre Homer Qui Etes Un Dieu"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 23,
       "episode": 12,
       "titles": {
-        "en": "Moe Goes from Rags to Riches"
+        "en": "Moe Goes from Rags to Riches",
+        "fr-CA": "Ne mélangez pas les torchons et les essuie-bars",
+        "fr-FR": "Ne mélangez pas les torchons et les essuie-bars"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 1,
       "titles": {
-        "en": "Beyond Blunderdome"
+        "en": "Beyond Blunderdome",
+        "fr-CA": "Mel Gibson Les Cloches",
+        "fr-FR": "Mel Gibson Les Cloches"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

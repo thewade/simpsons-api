@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 17,
       "titles": {
-        "en": "Pin Gal"
+        "en": "Pin Gal",
+        "fr-CA": "Devoir de réserve",
+        "fr-FR": "Jeu de quilles"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

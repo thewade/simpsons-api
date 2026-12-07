@@ -39,7 +39,9 @@
       "season": 36,
       "episode": 5,
       "titles": {
-        "en": "Treehouse of Horror XXXV"
+        "en": "Treehouse of Horror XXXV",
+        "fr-CA": "Horror Show XXXV",
+        "fr-FR": "Horror Show XXXV"
       },
       "audio_languages": [
         "de",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

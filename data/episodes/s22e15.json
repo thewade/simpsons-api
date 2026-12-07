@@ -38,7 +38,9 @@
       "season": 22,
       "episode": 15,
       "titles": {
-        "en": "The Scorpion's Tale"
+        "en": "The Scorpion's Tale",
+        "fr-CA": "Les langues du scorpion",
+        "fr-FR": "Les langues du scorpion"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

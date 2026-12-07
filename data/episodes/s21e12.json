@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 13,
       "titles": {
-        "en": "Boy Meets Curl"
+        "en": "Boy Meets Curl",
+        "fr-CA": "La reine du balai",
+        "fr-FR": "La reine du balai"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

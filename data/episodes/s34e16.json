@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 16,
       "titles": {
-        "en": "Hostile Kirk Place"
+        "en": "Hostile Kirk Place",
+        "fr-CA": "Le Kirk a ses raisons",
+        "fr-FR": "Kirk la Menace"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

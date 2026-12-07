@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 11,
       "titles": {
-        "en": "On a Clear Day I Can't See My Sister"
+        "en": "On a Clear Day I Can't See My Sister",
+        "fr-CA": "Qui S’Y Frotte, S’Y Pique",
+        "fr-FR": "Qui S’Y Frotte, S’Y Pique"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

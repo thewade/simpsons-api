@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 16,
       "titles": {
-        "en": "Better Off Ned"
+        "en": "Better Off Ned",
+        "fr-CA": "Mieux sans Ned",
+        "fr-FR": "Mieux sans Ned"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

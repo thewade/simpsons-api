@@ -26,7 +26,9 @@
       "season": 37,
       "episode": 15,
       "titles": {
-        "en": "Homer? A Cracker Bro?"
+        "en": "Homer? A Cracker Bro?",
+        "fr-CA": "Les rois du cracker",
+        "fr-FR": "Les rois du cracker"
       },
       "audio_languages": [
         "de",
@@ -71,7 +73,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

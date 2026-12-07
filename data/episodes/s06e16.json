@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 16,
       "titles": {
-        "en": "Bart vs. Australia"
+        "en": "Bart vs. Australia",
+        "fr-CA": "Bart Contre L'Australie",
+        "fr-FR": "Bart Contre L'Australie"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

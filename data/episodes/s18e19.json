@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 19,
       "titles": {
-        "en": "Crook and Ladder"
+        "en": "Crook and Ladder",
+        "fr-CA": "Escroc A Grande Echelle",
+        "fr-FR": "Escroc A Grande Echelle"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

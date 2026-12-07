@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 12,
       "titles": {
-        "en": "The Man Who Grew Too Much"
+        "en": "The Man Who Grew Too Much",
+        "fr-CA": "L'homme qui en voulait trop",
+        "fr-FR": "L'homme qui en voulait trop"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

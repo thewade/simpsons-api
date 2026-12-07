@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 22,
       "titles": {
-        "en": "Mathlete's Feat"
+        "en": "Mathlete's Feat",
+        "fr-CA": "Math Elle Aime",
+        "fr-FR": "Math Elle Aime"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

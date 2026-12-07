@@ -26,7 +26,9 @@
       "season": 37,
       "episode": 9,
       "titles": {
-        "en": "Aunt Misbehavin'"
+        "en": "Aunt Misbehavin'",
+        "fr-CA": "Absolument Crapuleux",
+        "fr-FR": "Absolument Crapuleux"
       },
       "audio_languages": [
         "de",
@@ -71,7 +73,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

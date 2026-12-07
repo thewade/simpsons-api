@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 19,
       "titles": {
-        "en": "Panic on the Streets of Springfield"
+        "en": "Panic on the Streets of Springfield",
+        "fr-CA": "Panique dans les rues de Springfield",
+        "fr-FR": "Panique dans les rues de Springfield"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

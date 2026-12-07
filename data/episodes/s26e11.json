@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 11,
       "titles": {
-        "en": "Bart's New Friend"
+        "en": "Bart's New Friend",
+        "fr-CA": "Le Nouvel Ami De Bart",
+        "fr-FR": "Le Nouvel Ami De Bart"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

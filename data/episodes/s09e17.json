@@ -38,7 +38,9 @@
       "season": 9,
       "episode": 3,
       "titles": {
-        "en": "Lisa the Simpson"
+        "en": "Lisa the Simpson",
+        "fr-CA": "La Malediction Des Simpson",
+        "fr-FR": "La Malediction Des Simpson"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

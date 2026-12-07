@@ -40,7 +40,9 @@
       "season": 31,
       "episode": 20,
       "titles": {
-        "en": "Warrin' Priests Part Two"
+        "en": "Warrin' Priests Part Two",
+        "fr-CA": "Prêtres en guerre - Deuxième partie",
+        "fr-FR": "Prêtres en guerre - Deuxième partie"
       },
       "audio_languages": [
         "de",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 15,
       "titles": {
-        "en": "Homer's Phobia"
+        "en": "Homer's Phobia",
+        "fr-CA": "La Phobie D’Homer",
+        "fr-FR": "La Phobie D’Homer"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

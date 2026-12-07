@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 7,
       "titles": {
-        "en": "Bart's Inner Child"
+        "en": "Bart's Inner Child",
+        "fr-CA": "Bart Enfant Modele",
+        "fr-FR": "Bart Enfant Modele"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

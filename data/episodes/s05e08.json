@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 8,
       "titles": {
-        "en": "Boy Scoutz N the Hood"
+        "en": "Boy Scoutz N the Hood",
+        "fr-CA": "Scout Un Jour, Scout Toujours",
+        "fr-FR": "Scout Un Jour, Scout Toujours"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

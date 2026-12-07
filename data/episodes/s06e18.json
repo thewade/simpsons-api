@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 18,
       "titles": {
-        "en": "A Star Is Burns"
+        "en": "A Star Is Burns",
+        "fr-CA": "Burns Fait Son Cinema",
+        "fr-FR": "Burns Fait Son Cinema"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

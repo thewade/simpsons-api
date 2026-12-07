@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 4,
       "titles": {
-        "en": "Lisa the Beauty Queen"
+        "en": "Lisa the Beauty Queen",
+        "fr-CA": "Lisa La Reine De Beaute",
+        "fr-FR": "Lisa La Reine De Beaute"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

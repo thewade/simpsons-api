@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 4,
       "titles": {
-        "en": "Thirst Trap: A Corporate Love Story"
+        "en": "Thirst Trap: A Corporate Love Story",
+        "fr-CA": "Une histoire d'amour en entreprise",
+        "fr-FR": "Le piège de la soif : une histoire d'amour en entreprise"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

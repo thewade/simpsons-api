@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 12,
       "titles": {
-        "en": "Much Apu About Something"
+        "en": "Much Apu About Something",
+        "fr-CA": "Beaucoup d’APU pour un seul bien",
+        "fr-FR": "Beaucoup d’APU pour un seul bien"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

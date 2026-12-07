@@ -39,7 +39,9 @@
       "season": 26,
       "episode": 17,
       "titles": {
-        "en": "Waiting for Duffman"
+        "en": "Waiting for Duffman",
+        "fr-CA": "Le Nouveau Duffman",
+        "fr-FR": "Le Nouveau Duffman"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

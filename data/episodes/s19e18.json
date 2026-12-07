@@ -37,7 +37,9 @@
       "season": 19,
       "episode": 18,
       "titles": {
-        "en": "Any Given Sundance"
+        "en": "Any Given Sundance",
+        "fr-CA": "Lisa Fait Son Festival",
+        "fr-FR": "Lisa Fait Son Festival"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 12,
       "titles": {
-        "en": "The Mansion Family"
+        "en": "The Mansion Family",
+        "fr-CA": "La Grande Vie",
+        "fr-FR": "La Grande Vie"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

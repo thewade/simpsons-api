@@ -37,7 +37,9 @@
       "season": 13,
       "episode": 22,
       "titles": {
-        "en": "Poppa's Got a Brand New Badge"
+        "en": "Poppa's Got a Brand New Badge",
+        "fr-CA": "Flic De Choc",
+        "fr-FR": "Flic De Choc"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 20,
       "titles": {
-        "en": "Marge the Meanie"
+        "en": "Marge the Meanie",
+        "fr-CA": "Marge la méchante",
+        "fr-FR": "Marge la brute"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

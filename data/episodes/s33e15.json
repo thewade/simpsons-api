@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 15,
       "titles": {
-        "en": "Bart the Cool Kid"
+        "en": "Bart the Cool Kid",
+        "fr-CA": "Bart le cool",
+        "fr-FR": "Bart le gamin cool"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

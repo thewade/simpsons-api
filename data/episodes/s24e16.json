@@ -38,7 +38,9 @@
       "season": 24,
       "episode": 16,
       "titles": {
-        "en": "Dark Knight Court"
+        "en": "Dark Knight Court",
+        "fr-CA": "Super zéro",
+        "fr-FR": "Super zéro"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

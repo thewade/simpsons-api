@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 14,
       "titles": {
-        "en": "The Clown Stays in the Picture"
+        "en": "The Clown Stays in the Picture",
+        "fr-CA": "Le clown reste sur la photo",
+        "fr-FR": "Le clown reste sur la photo"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

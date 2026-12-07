@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 6,
       "titles": {
-        "en": "D'oh-In' in the Wind"
+        "en": "D'oh-In' in the Wind",
+        "fr-CA": "Hippie Hip Hourra !",
+        "fr-FR": "Hippie Hip Hourra !"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

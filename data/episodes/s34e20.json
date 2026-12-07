@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 20,
       "titles": {
-        "en": "The Very Hungry Caterpillars"
+        "en": "The Very Hungry Caterpillars",
+        "fr-CA": "Ça va bien aller",
+        "fr-FR": "Les chenilles très affamées"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

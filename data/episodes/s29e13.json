@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 13,
       "titles": {
-        "en": "3 Scenes Plus a Tag from a Marriage"
+        "en": "3 Scenes Plus a Tag from a Marriage",
+        "fr-CA": "Sans Titre",
+        "fr-FR": "Sans Titre"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

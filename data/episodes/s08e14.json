@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 14,
       "titles": {
-        "en": "The Itchy & Scratchy & Poochie Show"
+        "en": "The Itchy & Scratchy & Poochie Show",
+        "fr-CA": "Itchy & Scratchy et Poochie",
+        "fr-FR": "Itchy & Scratchy et Poochie"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

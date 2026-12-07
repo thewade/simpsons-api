@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 22,
       "titles": {
-        "en": "You Kent Always Say What You Want"
+        "en": "You Kent Always Say What You Want",
+        "fr-CA": "Info Sans Gros Mot",
+        "fr-FR": "Info Sans Gros Mot"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

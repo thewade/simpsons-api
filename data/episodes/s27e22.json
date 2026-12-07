@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 22,
       "titles": {
-        "en": "Orange Is the New Yellow"
+        "en": "Orange Is the New Yellow",
+        "fr-CA": "L’orange est le nouveau jaune",
+        "fr-FR": "L’orange est le nouveau jaune"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

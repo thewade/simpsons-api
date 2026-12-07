@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 2,
       "titles": {
-        "en": "Bart's In Jail"
+        "en": "Bart's In Jail",
+        "fr-CA": "Bart est en prison",
+        "fr-FR": "Bart est en prison"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

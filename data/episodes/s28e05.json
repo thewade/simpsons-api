@@ -38,7 +38,9 @@
       "season": 28,
       "episode": 5,
       "titles": {
-        "en": "Trust but Clarify"
+        "en": "Trust but Clarify",
+        "fr-CA": "Faites Confiance Mais Clarifiez",
+        "fr-FR": "Faites Confiance Mais Clarifiez"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

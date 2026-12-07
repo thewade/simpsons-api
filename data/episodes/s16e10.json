@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 10,
       "titles": {
-        "en": "There's Something About Marrying"
+        "en": "There's Something About Marrying",
+        "fr-CA": "Mariage A Tout Prix",
+        "fr-FR": "Mariage A Tout Prix"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

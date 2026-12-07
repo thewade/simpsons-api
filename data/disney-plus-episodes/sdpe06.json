@@ -32,7 +32,9 @@
       "season": "Exclusives",
       "episode": 6,
       "titles": {
-        "en": "Yellow Mirror"
+        "en": "Yellow Mirror",
+        "fr-CA": "Yellow Mirror",
+        "fr-FR": "Yellow Mirror"
       },
       "audio_languages": [
         "cs",
@@ -78,7 +80,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

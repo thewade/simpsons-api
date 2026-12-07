@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 5,
       "titles": {
-        "en": "Fat Man and Little Boy"
+        "en": "Fat Man and Little Boy",
+        "fr-CA": "Le Business Bart",
+        "fr-FR": "Le Business Bart"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

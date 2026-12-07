@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 8,
       "titles": {
-        "en": "Ae Bonny Romance"
+        "en": "Ae Bonny Romance",
+        "fr-CA": "Romance à l'écossaise",
+        "fr-FR": "La Romance de Bonny"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

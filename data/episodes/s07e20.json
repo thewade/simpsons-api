@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 20,
       "titles": {
-        "en": "Bart On the Road"
+        "en": "Bart On the Road",
+        "fr-CA": "Faux permis, vrais ennuis",
+        "fr-FR": "Faux permis, vrais ennuis"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

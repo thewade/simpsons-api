@@ -38,7 +38,9 @@
       "season": 20,
       "episode": 6,
       "titles": {
-        "en": "Homer and Lisa Exchange Cross Words"
+        "en": "Homer and Lisa Exchange Cross Words",
+        "fr-CA": "Echange de mots croisés",
+        "fr-FR": "Echange de mots croisés"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

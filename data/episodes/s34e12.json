@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 12,
       "titles": {
-        "en": "My Life as a Vlog"
+        "en": "My Life as a Vlog",
+        "fr-CA": "Canal Famille",
+        "fr-FR": "Ma vie en vlog"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

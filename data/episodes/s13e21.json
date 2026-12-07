@@ -37,7 +37,9 @@
       "season": 13,
       "episode": 21,
       "titles": {
-        "en": "The Frying Game"
+        "en": "The Frying Game",
+        "fr-CA": "Une Chaise Pour Deux",
+        "fr-FR": "Une Chaise Pour Deux"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

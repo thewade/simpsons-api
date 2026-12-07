@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 16,
       "titles": {
-        "en": "Stealing First Base"
+        "en": "Stealing First Base",
+        "fr-CA": "Baiser volé",
+        "fr-FR": "Baiser volé"
       },
       "audio_languages": [
         "de",
@@ -85,7 +87,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

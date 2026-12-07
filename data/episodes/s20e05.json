@@ -37,7 +37,9 @@
       "season": 20,
       "episode": 5,
       "titles": {
-        "en": "Dangerous Curves"
+        "en": "Dangerous Curves",
+        "fr-CA": "Souvenirs dangereux",
+        "fr-FR": "Souvenirs dangereux"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 7,
       "titles": {
-        "en": "The Last Of The Red Hat Mamas"
+        "en": "The Last Of The Red Hat Mamas",
+        "fr-CA": "Un Casse Sans Casse",
+        "fr-FR": "Un Casse Sans Casse"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

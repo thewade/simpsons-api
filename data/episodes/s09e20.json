@@ -38,7 +38,9 @@
       "season": 9,
       "episode": 20,
       "titles": {
-        "en": "Trouble with Trillions"
+        "en": "Trouble with Trillions",
+        "fr-CA": "Pour Quelques Milliards De Plus",
+        "fr-FR": "Pour Quelques Milliards De Plus"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

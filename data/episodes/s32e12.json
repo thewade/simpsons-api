@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 12,
       "titles": {
-        "en": "Diary Queen"
+        "en": "Diary Queen",
+        "fr-CA": "Reine du journal intime",
+        "fr-FR": "Reine du journal intime"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 1,
       "episode": 1,
       "titles": {
-        "en": "Simpsons Roasting on an Open Fire"
+        "en": "Simpsons Roasting on an Open Fire",
+        "fr-CA": "Noël mortel",
+        "fr-FR": "Noël mortel"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

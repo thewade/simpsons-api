@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 21,
       "titles": {
-        "en": "The Old Man and the Lisa"
+        "en": "The Old Man and the Lisa",
+        "fr-CA": "Le Vieil Homme Et Lisa",
+        "fr-FR": "Le Vieil Homme Et Lisa"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

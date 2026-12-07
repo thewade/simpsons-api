@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 11,
       "titles": {
-        "en": "Marge Be Not Proud"
+        "en": "Marge Be Not Proud",
+        "fr-CA": "Marge Et Son Petit  Voleur",
+        "fr-FR": "Marge Et Son Petit  Voleur"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 13,
       "episode": 4,
       "titles": {
-        "en": "A Hunka Hunka Burns in Love"
+        "en": "A Hunka Hunka Burns in Love",
+        "fr-CA": "Aphrodite Burns",
+        "fr-FR": "Aphrodite Burns"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

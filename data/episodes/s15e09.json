@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 9,
       "titles": {
-        "en": "I, (Annoyed Grunt)-Bot"
+        "en": "I, (Annoyed Grunt)-Bot",
+        "fr-CA": "Roboflop",
+        "fr-FR": "Roboflop"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

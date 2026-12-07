@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 22,
       "titles": {
-        "en": "Raging Abe Simpson and His Grumbling Grandson in \"the Curse of the Flying Hellfish\""
+        "en": "Raging Abe Simpson and His Grumbling Grandson in \"the Curse of the Flying Hellfish\"",
+        "fr-CA": "Grand Pere Simpson Et Le Tresor Maudit",
+        "fr-FR": "Grand Pere Simpson Et Le Tresor Maudit"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 15,
       "titles": {
-        "en": "Bart the Fink"
+        "en": "Bart the Fink",
+        "fr-CA": "Krusty Le Retour",
+        "fr-FR": "Krusty Le Retour"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

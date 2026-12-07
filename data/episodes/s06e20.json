@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 20,
       "titles": {
-        "en": "Two Dozen and One Greyhounds"
+        "en": "Two Dozen and One Greyhounds",
+        "fr-CA": "Une Portee Qui Rapporte",
+        "fr-FR": "Une Portee Qui Rapporte"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

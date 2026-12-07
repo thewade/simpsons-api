@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 13,
       "titles": {
-        "en": "Simpsoncalifragilisticexpiala(Annoyed Grunt)cious"
+        "en": "Simpsoncalifragilisticexpiala(Annoyed Grunt)cious",
+        "fr-CA": "Simpsoncalifragilisticexpialodocious",
+        "fr-FR": "Simpsoncalifragilisticexpialodocious"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

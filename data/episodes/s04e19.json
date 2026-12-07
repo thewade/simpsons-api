@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 19,
       "titles": {
-        "en": "The Front"
+        "en": "The Front",
+        "fr-CA": "Le Roi Du Dessin Anime",
+        "fr-FR": "Le Roi Du Dessin Anime"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

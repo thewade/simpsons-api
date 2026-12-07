@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 10,
       "titles": {
-        "en": "Diatribe of a Mad Housewife"
+        "en": "Diatribe of a Mad Housewife",
+        "fr-CA": "Tout Un Roman !",
+        "fr-FR": "Tout Un Roman !"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

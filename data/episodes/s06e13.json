@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 13,
       "titles": {
-        "en": "And Maggie Makes Three"
+        "en": "And Maggie Makes Three",
+        "fr-CA": "Et Avec Maggie Ca Fait  3",
+        "fr-FR": "Et Avec Maggie Ca Fait  3"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

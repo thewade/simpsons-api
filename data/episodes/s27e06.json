@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 6,
       "titles": {
-        "en": "Friend with Benefit"
+        "en": "Friend with Benefit",
+        "fr-CA": "Une amie précieuse",
+        "fr-FR": "Une amie précieuse"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

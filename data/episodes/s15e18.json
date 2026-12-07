@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 18,
       "titles": {
-        "en": "Catch 'em if You Can"
+        "en": "Catch 'em if You Can",
+        "fr-CA": "Attrapez-Nous Si Vous Pouvez",
+        "fr-FR": "Attrapez-Nous Si Vous Pouvez"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

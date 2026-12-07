@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 7,
       "titles": {
-        "en": "Three Dreams Denied"
+        "en": "Three Dreams Denied",
+        "fr-CA": "Trois rêves qui s’effondrent",
+        "fr-FR": "Trois rêves qui s’effondrent"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

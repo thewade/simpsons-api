@@ -37,7 +37,9 @@
       "season": 23,
       "episode": 22,
       "titles": {
-        "en": "Lisa Goes Gaga"
+        "en": "Lisa Goes Gaga",
+        "fr-CA": "Lisa devient Gaga",
+        "fr-FR": "Lisa devient Gaga"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

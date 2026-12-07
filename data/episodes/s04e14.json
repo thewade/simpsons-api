@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 14,
       "titles": {
-        "en": "Brother from the Same Planet"
+        "en": "Brother from the Same Planet",
+        "fr-CA": "Le Grand Frere",
+        "fr-FR": "Le Grand Frere"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

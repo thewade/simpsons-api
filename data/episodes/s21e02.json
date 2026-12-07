@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 2,
       "titles": {
-        "en": "Bart Gets a 'Z'"
+        "en": "Bart Gets a 'Z'",
+        "fr-CA": "La réponse de Bart",
+        "fr-FR": "La réponse de Bart"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -39,7 +39,9 @@
       "season": 28,
       "episode": 12,
       "titles": {
-        "en": "The Great Phatsby (Vol. I & Vol. II)"
+        "en": "The Great Phatsby (Vol. I & Vol. II)",
+        "fr-CA": "Phatsby Le Magnifique Partie 1 & 2",
+        "fr-FR": "Phatsby Le Magnifique Partie 1 & 2"
       },
       "audio_languages": [
         "de",
@@ -85,7 +87,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

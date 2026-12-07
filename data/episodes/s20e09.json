@@ -37,7 +37,9 @@
       "season": 20,
       "episode": 9,
       "titles": {
-        "en": "Lisa the Drama Queen"
+        "en": "Lisa the Drama Queen",
+        "fr-CA": "Lisa la reine du drame",
+        "fr-FR": "Lisa la reine du drame"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

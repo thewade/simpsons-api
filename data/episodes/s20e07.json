@@ -38,7 +38,9 @@
       "season": 20,
       "episode": 7,
       "titles": {
-        "en": "MyPods and Boomsticks"
+        "en": "MyPods and Boomsticks",
+        "fr-CA": "Les apprentis sorciers",
+        "fr-FR": "Les apprentis sorciers"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

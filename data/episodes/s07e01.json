@@ -39,7 +39,9 @@
       "season": 7,
       "episode": 1,
       "titles": {
-        "en": "Who Shot Mr. Burns? - Part II"
+        "en": "Who Shot Mr. Burns? - Part II",
+        "fr-CA": "Qui A Abattu Mr Burns – Part 2",
+        "fr-FR": "Qui A Abattu Mr Burns – Part 2"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

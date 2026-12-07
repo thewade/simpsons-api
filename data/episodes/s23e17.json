@@ -37,7 +37,9 @@
       "season": 23,
       "episode": 17,
       "titles": {
-        "en": "Them, Robot"
+        "en": "Them, Robot",
+        "fr-CA": "Aïe, robot !",
+        "fr-FR": "Aïe, robot !"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

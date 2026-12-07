@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 13,
       "titles": {
-        "en": "Diggs"
+        "en": "Diggs",
+        "fr-CA": "Diggs",
+        "fr-FR": "Diggs"
       },
       "audio_languages": [
         "cs",
@@ -85,7 +87,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

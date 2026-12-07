@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 13,
       "titles": {
-        "en": "Clan of the Cave Mom"
+        "en": "Clan of the Cave Mom",
+        "fr-CA": "Le clan de la maman des cavernes",
+        "fr-FR": "Le Clan de la Maman des cavernes"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

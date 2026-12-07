@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 1,
       "titles": {
-        "en": "Every Man's Dream"
+        "en": "Every Man's Dream",
+        "fr-CA": "Le rêve de tout homme",
+        "fr-FR": "Le rêve de tout homme"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

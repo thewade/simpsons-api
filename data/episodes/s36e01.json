@@ -39,7 +39,9 @@
       "season": 36,
       "episode": 1,
       "titles": {
-        "en": "Bart's Birthday"
+        "en": "Bart's Birthday",
+        "fr-CA": "L'anniversaire de Bart",
+        "fr-FR": "L'anniversaire de Bart"
       },
       "audio_languages": [
         "de",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

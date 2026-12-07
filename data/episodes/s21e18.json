@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 19,
       "titles": {
-        "en": "Chief of Hearts"
+        "en": "Chief of Hearts",
+        "fr-CA": "Chef de cœur",
+        "fr-FR": "Chef de cœur"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

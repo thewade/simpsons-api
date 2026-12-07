@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 4,
       "titles": {
-        "en": "Treehouse of Horror XVI"
+        "en": "Treehouse of Horror XVI",
+        "fr-CA": "Simpson Horror Show XVI",
+        "fr-FR": "Simpson Horror Show XVI"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

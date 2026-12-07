@@ -39,7 +39,9 @@
       "season": 36,
       "episode": 11,
       "titles": {
-        "en": "Bottle Episode"
+        "en": "Bottle Episode",
+        "fr-CA": "L'Épisode de la bouteille",
+        "fr-FR": "L'Épisode de la bouteille"
       },
       "audio_languages": [
         "de",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

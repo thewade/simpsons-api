@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 9,
       "titles": {
-        "en": "Todd, Todd, Why Hast Thou Forsaken Me?"
+        "en": "Todd, Todd, Why Hast Thou Forsaken Me?",
+        "fr-CA": "Todd, Todd, Pourquoi m'as-tu abandonné ?",
+        "fr-FR": "Todd, Todd, Pourquoi m'as-tu abandonné ?"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

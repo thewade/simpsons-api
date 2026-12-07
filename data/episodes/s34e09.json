@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 9,
       "titles": {
-        "en": "When Nelson Met Lisa"
+        "en": "When Nelson Met Lisa",
+        "fr-CA": "Quand Nelson rencontre Lisa",
+        "fr-FR": "Quand Nelson rencontre Lisa"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

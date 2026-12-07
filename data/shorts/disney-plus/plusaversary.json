@@ -27,7 +27,9 @@
     "disney_plus": {
       "content_id": "3c791468-6f02-4c33-bbff-ee4b54ef8feb",
       "titles": {
-        "en": "The Simpsons in Plusaversary"
+        "en": "The Simpsons in Plusaversary",
+        "fr-CA": "Le Plusanniversary des Simpson",
+        "fr-FR": "Le Plusanniversary des Simpson"
       },
       "audio_languages": [
         "cs",
@@ -80,7 +82,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

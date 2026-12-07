@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 15,
       "titles": {
-        "en": "Rome-Old and Juli-Eh"
+        "en": "Rome-Old and Juli-Eh",
+        "fr-CA": "Mariage Plus Vieux, Mariage Heu",
+        "fr-FR": "Mariage Plus Vieux, Mariage Heu"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

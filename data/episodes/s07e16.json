@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 16,
       "titles": {
-        "en": "Lisa the Iconoclast"
+        "en": "Lisa the Iconoclast",
+        "fr-CA": "Le Vrai Faux Heros",
+        "fr-FR": "Le Vrai Faux Heros"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

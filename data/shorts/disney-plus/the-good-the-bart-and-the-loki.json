@@ -27,7 +27,9 @@
     "disney_plus": {
       "content_id": "3ffb8049-a23a-4251-b0f6-8a70386919e2",
       "titles": {
-        "en": "The Good, The Bart, and The Loki"
+        "en": "The Good, The Bart, and The Loki",
+        "fr-CA": "LE BON, LE BART ET LE LOKi",
+        "fr-FR": "LE BON, LE BART ET LE LOKi"
       },
       "audio_languages": [
         "cmn-TW",
@@ -86,7 +88,7 @@
         "zh-HK",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 25,
       "titles": {
-        "en": "Summer of 4 Ft. 2"
+        "en": "Summer of 4 Ft. 2",
+        "fr-CA": "La Bande A Lisa",
+        "fr-FR": "La Bande A Lisa"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 2,
       "titles": {
-        "en": "The Girl Who Slept Too Little"
+        "en": "The Girl Who Slept Too Little",
+        "fr-CA": "Voyage Au Bout De La Peur",
+        "fr-FR": "Voyage Au Bout De La Peur"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

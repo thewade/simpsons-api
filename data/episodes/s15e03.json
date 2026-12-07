@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 3,
       "titles": {
-        "en": "The President Wore Pearls"
+        "en": "The President Wore Pearls",
+        "fr-CA": "Sois Belle Et Tais-Toi !",
+        "fr-FR": "Sois Belle Et Tais-Toi !"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

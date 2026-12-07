@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 2,
       "titles": {
-        "en": "One Angry Lisa"
+        "en": "One Angry Lisa",
+        "fr-CA": "Une lisa en colère",
+        "fr-FR": "Lisa en colère"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

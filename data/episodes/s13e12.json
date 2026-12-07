@@ -37,7 +37,9 @@
       "season": 13,
       "episode": 12,
       "titles": {
-        "en": "The Lastest Gun in the West"
+        "en": "The Lastest Gun in the West",
+        "fr-CA": "Adieu Cow-Boy",
+        "fr-FR": "Adieu Cow-Boy"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

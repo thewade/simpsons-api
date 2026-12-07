@@ -38,7 +38,9 @@
       "season": 23,
       "episode": 9,
       "titles": {
-        "en": "Holidays of Future Passed"
+        "en": "Holidays of Future Passed",
+        "fr-CA": "Le futur passé",
+        "fr-FR": "Le futur passé"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

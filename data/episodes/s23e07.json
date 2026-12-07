@@ -38,7 +38,9 @@
       "season": 23,
       "episode": 7,
       "titles": {
-        "en": "The Man in the Blue Flannel Pants"
+        "en": "The Man in the Blue Flannel Pants",
+        "fr-CA": "Homer homme d'affaires",
+        "fr-FR": "Homer homme d'affaires"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 20,
       "titles": {
-        "en": "To Courier with Love"
+        "en": "To Courier with Love",
+        "fr-CA": "Souvenirs de Paris",
+        "fr-FR": "Souvenirs de Paris"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

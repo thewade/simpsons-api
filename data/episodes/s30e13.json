@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 13,
       "titles": {
-        "en": "I'm Dancing as Fat as I Can"
+        "en": "I'm Dancing as Fat as I Can",
+        "fr-CA": "Je sais danser en gros",
+        "fr-FR": "Je sais danser en gros"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

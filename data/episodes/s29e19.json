@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 19,
       "titles": {
-        "en": "Left Behind"
+        "en": "Left Behind",
+        "fr-CA": "Un Gaucher Gauche",
+        "fr-FR": "Un Gaucher Gauche"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

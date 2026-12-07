@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 6,
       "titles": {
-        "en": "Pranks and Greens"
+        "en": "Pranks and Greens",
+        "fr-CA": "Farces et agapes",
+        "fr-FR": "Farces et agapes"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 11,
       "titles": {
-        "en": "Wild Barts Can't Be Broken"
+        "en": "Wild Barts Can't Be Broken",
+        "fr-CA": "Sbartacus",
+        "fr-FR": "Sbartacus"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

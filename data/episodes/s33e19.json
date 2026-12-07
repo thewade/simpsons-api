@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 19,
       "titles": {
-        "en": "Girls Just Shauna Have Fun"
+        "en": "Girls Just Shauna Have Fun",
+        "fr-CA": "Les filles doivent juste s'amuser",
+        "fr-FR": "Les filles veulent s’amuser"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

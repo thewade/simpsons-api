@@ -38,7 +38,9 @@
       "season": 22,
       "episode": 13,
       "titles": {
-        "en": "The Blue and the Gray"
+        "en": "The Blue and the Gray",
+        "fr-CA": "Le bleu et le gris",
+        "fr-FR": "Le bleu et le gris"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

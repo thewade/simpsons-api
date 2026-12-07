@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 14,
       "titles": {
-        "en": "Fears of a Clown"
+        "en": "Fears of a Clown",
+        "fr-CA": "La Peur Du Clown",
+        "fr-FR": "La Peur Du Clown"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

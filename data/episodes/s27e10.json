@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 10,
       "titles": {
-        "en": "The Girl Code"
+        "en": "The Girl Code",
+        "fr-CA": "Code fille",
+        "fr-FR": "Code fille"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

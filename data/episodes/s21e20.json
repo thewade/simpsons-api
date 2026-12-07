@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 21,
       "titles": {
-        "en": "To Surveil with Love"
+        "en": "To Surveil with Love",
+        "fr-CA": "L'œil sur la ville",
+        "fr-FR": "L'œil sur la ville"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

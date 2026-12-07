@@ -38,7 +38,9 @@
       "season": 17,
       "episode": 15,
       "titles": {
-        "en": "Homer Simpson, This Is Your Wife"
+        "en": "Homer Simpson, This Is Your Wife",
+        "fr-CA": "Echange d’épouses",
+        "fr-FR": "Echange d’épouses"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

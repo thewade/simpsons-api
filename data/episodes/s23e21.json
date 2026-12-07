@@ -37,7 +37,9 @@
       "season": 23,
       "episode": 21,
       "titles": {
-        "en": "Ned 'n Edna's Blend Agenda"
+        "en": "Ned 'n Edna's Blend Agenda",
+        "fr-CA": "Les Ned et Edna unis",
+        "fr-FR": "Les Ned et Edna unis"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

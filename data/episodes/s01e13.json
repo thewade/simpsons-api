@@ -39,7 +39,9 @@
       "season": 1,
       "episode": 13,
       "titles": {
-        "en": "Some Enchanted Evening"
+        "en": "Some Enchanted Evening",
+        "fr-CA": "Une soirée d'enfer",
+        "fr-FR": "Une soirée d'enfer"
       },
       "audio_languages": [
         "cs",
@@ -92,7 +94,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

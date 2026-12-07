@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 4,
       "titles": {
-        "en": "Treehouse of Horror XX"
+        "en": "Treehouse of Horror XX",
+        "fr-CA": "Simpson Horror Show XX",
+        "fr-FR": "Simpson Horror Show XX"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

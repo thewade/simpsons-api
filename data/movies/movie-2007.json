@@ -55,7 +55,9 @@
     "disney_plus": {
       "content_id": "21cdf36d-d3ba-49f6-9dc6-b9d4e2a8be85",
       "titles": {
-        "en": "The Simpsons Movie"
+        "en": "The Simpsons Movie",
+        "fr-CA": "Les Simpson le film",
+        "fr-FR": "Les Simpson le film"
       },
       "audio_languages": [
         "cmn-TW",
@@ -119,7 +121,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

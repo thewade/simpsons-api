@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 15,
       "titles": {
-        "en": "Cremains of the Day"
+        "en": "Cremains of the Day",
+        "fr-CA": "Les vestiges du four",
+        "fr-FR": "Jour de crémation"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

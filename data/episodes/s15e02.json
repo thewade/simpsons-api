@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 2,
       "titles": {
-        "en": "My Mother the Carjacker"
+        "en": "My Mother the Carjacker",
+        "fr-CA": "Une Mamie Hors La Loi",
+        "fr-FR": "Une Mamie Hors La Loi"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

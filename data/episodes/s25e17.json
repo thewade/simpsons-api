@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 17,
       "titles": {
-        "en": "Luca$"
+        "en": "Luca$",
+        "fr-CA": "Luca$",
+        "fr-FR": "Luca$"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

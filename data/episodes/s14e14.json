@@ -37,7 +37,9 @@
       "season": 14,
       "episode": 14,
       "titles": {
-        "en": "Mr. Spritz Goes to Washington"
+        "en": "Mr. Spritz Goes to Washington",
+        "fr-CA": "Le Député Krusty",
+        "fr-FR": "Le Député Krusty"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

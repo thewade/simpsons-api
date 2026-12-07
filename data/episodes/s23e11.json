@@ -38,7 +38,9 @@
       "season": 23,
       "episode": 11,
       "titles": {
-        "en": "The D'oh-cial Network"
+        "en": "The D'oh-cial Network",
+        "fr-CA": "Le rest'oh social",
+        "fr-FR": "Le rest'oh social"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

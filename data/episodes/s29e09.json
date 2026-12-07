@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 9,
       "titles": {
-        "en": "Gone Boy"
+        "en": "Gone Boy",
+        "fr-CA": "Porté Disparu",
+        "fr-FR": "Porté Disparu"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

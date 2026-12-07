@@ -38,7 +38,9 @@
       "season": 9,
       "episode": 25,
       "titles": {
-        "en": "Natural Born Kissers"
+        "en": "Natural Born Kissers",
+        "fr-CA": "Cheri Fais Moi  Peur",
+        "fr-FR": "Cheri Fais Moi  Peur"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 3,
       "episode": 8,
       "titles": {
-        "en": "Lisa's Pony"
+        "en": "Lisa's Pony",
+        "fr-CA": "Le Poney de Lisa",
+        "fr-FR": "Le Poney de Lisa"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

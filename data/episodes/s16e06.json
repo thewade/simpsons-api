@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 6,
       "titles": {
-        "en": "Midnight Rx"
+        "en": "Midnight Rx",
+        "fr-CA": "Papy Fait De La Resistance",
+        "fr-FR": "Papy Fait De La Resistance"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

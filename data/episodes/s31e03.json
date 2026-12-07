@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 3,
       "titles": {
-        "en": "The Fat Blue Line"
+        "en": "The Fat Blue Line",
+        "fr-CA": "La grosse ligne bleue",
+        "fr-FR": "La grosse ligne bleue"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

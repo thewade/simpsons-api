@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 20,
       "titles": {
-        "en": "Throw Grampa from the Dane"
+        "en": "Throw Grampa from the Dane",
+        "fr-CA": "À La Santé Des Danois",
+        "fr-FR": "À La Santé Des Danois"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

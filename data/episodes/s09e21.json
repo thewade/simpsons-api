@@ -38,7 +38,9 @@
       "season": 9,
       "episode": 21,
       "titles": {
-        "en": "Girly Edition"
+        "en": "Girly Edition",
+        "fr-CA": "Le Journal De Lisa Simpson",
+        "fr-FR": "Le Journal De Lisa Simpson"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

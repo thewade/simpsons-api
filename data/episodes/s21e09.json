@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 9,
       "titles": {
-        "en": "Thursdays with Abie"
+        "en": "Thursdays with Abie",
+        "fr-CA": "Une leçon de vie",
+        "fr-FR": "Une leçon de vie"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 16,
       "titles": {
-        "en": "Make Room for Lisa"
+        "en": "Make Room for Lisa",
+        "fr-CA": "C’Est Dur La Culture",
+        "fr-FR": "C’Est Dur La Culture"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

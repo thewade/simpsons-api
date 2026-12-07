@@ -19,7 +19,9 @@
     "disney_plus": {
       "content_id": "13c6353b-7794-420c-9a84-831b4943d271",
       "titles": {
-        "en": "Maggie Simpson in “Rogue Not Quite One”"
+        "en": "Maggie Simpson in “Rogue Not Quite One”",
+        "fr-CA": "Maggie Simpson dans « une histoire pas tout à fait rogue »",
+        "fr-FR": "Maggie Simpson dans une galaxie lointaine, très lointaine"
       },
       "audio_languages": [
         "en"
@@ -57,7 +59,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

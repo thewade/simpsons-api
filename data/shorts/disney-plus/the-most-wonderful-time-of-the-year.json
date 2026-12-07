@@ -19,7 +19,9 @@
     "disney_plus": {
       "content_id": "3839790c-c962-4d61-a5f8-ba2350a83f47",
       "titles": {
-        "en": "The Most Wonderful Time of the Year"
+        "en": "The Most Wonderful Time of the Year",
+        "fr-CA": "The Most Wonderful Time of the Year",
+        "fr-FR": "The Most Wonderful Time of the Year"
       },
       "audio_languages": [
         "en"
@@ -55,7 +57,7 @@
         "zh-HK",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

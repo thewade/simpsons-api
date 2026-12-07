@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 2,
       "titles": {
-        "en": "You Only Move Twice"
+        "en": "You Only Move Twice",
+        "fr-CA": "Un Monde Trop Parfait",
+        "fr-FR": "Un Monde Trop Parfait"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

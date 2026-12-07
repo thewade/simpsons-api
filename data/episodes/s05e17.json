@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 17,
       "titles": {
-        "en": "Bart Gets an Elephant"
+        "en": "Bart Gets an Elephant",
+        "fr-CA": "Mon Pote L’Elephant",
+        "fr-FR": "Mon Pote L’Elephant"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

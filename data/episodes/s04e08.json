@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 8,
       "titles": {
-        "en": "New Kid on the Block"
+        "en": "New Kid on the Block",
+        "fr-CA": "La Plus Belle Du Quartier",
+        "fr-FR": "La Plus Belle Du Quartier"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

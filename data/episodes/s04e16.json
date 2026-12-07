@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 16,
       "titles": {
-        "en": "Duffless"
+        "en": "Duffless",
+        "fr-CA": "Ne Lui Jetez Pas La Premiere Biere",
+        "fr-FR": "Ne Lui Jetez Pas La Premiere Biere"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 5,
       "titles": {
-        "en": "Bart After Dark"
+        "en": "Bart After Dark",
+        "fr-CA": "Bart Chez Les Dames",
+        "fr-FR": "Bart Chez Les Dames"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 17,
       "titles": {
-        "en": "E My Sports"
+        "en": "E My Sports",
+        "fr-CA": "Sports d'E-quipe",
+        "fr-FR": "Sports d'E-quipe"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

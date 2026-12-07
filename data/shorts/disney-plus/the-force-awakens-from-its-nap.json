@@ -27,7 +27,9 @@
     "disney_plus": {
       "content_id": "8ca133cb-d680-45f7-ba51-fc7c92c61db0",
       "titles": {
-        "en": "Maggie Simpson in \"The Force Awakens from its Nap\""
+        "en": "Maggie Simpson in \"The Force Awakens from its Nap\"",
+        "fr-CA": "Maggie Simpson dans « Le Réveil de la Force après la sieste »",
+        "fr-FR": "Maggie Simpson dans « Le Réveil de la Force après la sieste »"
       },
       "audio_languages": [
         "ar",
@@ -85,7 +87,7 @@
         "sv",
         "tr"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

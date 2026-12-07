@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 2,
       "titles": {
-        "en": "'Cue Detective"
+        "en": "'Cue Detective",
+        "fr-CA": "Enquête fumeuse",
+        "fr-FR": "Enquête fumeuse"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

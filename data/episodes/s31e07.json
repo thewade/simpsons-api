@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 7,
       "titles": {
-        "en": "Livin' la Pura Vida"
+        "en": "Livin' la Pura Vida",
+        "fr-CA": "Vivre la Pura Vida",
+        "fr-FR": "Vivre la Pura Vida"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

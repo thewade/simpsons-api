@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 22,
       "titles": {
-        "en": "Homer's Adventures Through the Windshield Glass"
+        "en": "Homer's Adventures Through the Windshield Glass",
+        "fr-CA": "Homer de l'autre côté du pare-brise",
+        "fr-FR": "Les aventures d'Homer à travers le pare-brise"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

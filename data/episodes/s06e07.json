@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 7,
       "titles": {
-        "en": "Bart's Girlfriend"
+        "en": "Bart's Girlfriend",
+        "fr-CA": "La Petite Amie De Bart",
+        "fr-FR": "La Petite Amie De Bart"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

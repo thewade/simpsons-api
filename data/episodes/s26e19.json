@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 19,
       "titles": {
-        "en": "The Kids Are All Fight"
+        "en": "The Kids Are All Fight",
+        "fr-CA": "Les Enfants Se Battent Bien",
+        "fr-FR": "Les Enfants Se Battent Bien"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

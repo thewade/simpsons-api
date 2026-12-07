@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 8,
       "titles": {
-        "en": "Covercraft"
+        "en": "Covercraft",
+        "fr-CA": "Covercraft",
+        "fr-FR": "Covercraft"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

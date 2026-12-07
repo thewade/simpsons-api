@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 19,
       "titles": {
-        "en": "What to Expect When Bart's Expecting"
+        "en": "What to Expect When Bart's Expecting",
+        "fr-CA": "Bart Fait Des Bébés",
+        "fr-FR": "Bart Fait Des Bébés"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

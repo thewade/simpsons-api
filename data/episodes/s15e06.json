@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 6,
       "titles": {
-        "en": "Today I Am a Clown"
+        "en": "Today I Am a Clown",
+        "fr-CA": "Enfin Clown",
+        "fr-FR": "Enfin Clown"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

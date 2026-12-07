@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 3,
       "titles": {
-        "en": "Guess Who's Coming to Criticize Dinner?"
+        "en": "Guess Who's Coming to Criticize Dinner?",
+        "fr-CA": "La Critique De Lard",
+        "fr-FR": "La Critique De Lard"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

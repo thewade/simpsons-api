@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 7,
       "titles": {
-        "en": "From Beer to Paternity"
+        "en": "From Beer to Paternity",
+        "fr-CA": "Bière manquante, fille manquée",
+        "fr-FR": "De la bière à la paternité"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

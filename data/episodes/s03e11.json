@@ -38,7 +38,9 @@
       "season": 3,
       "episode": 11,
       "titles": {
-        "en": "Burns Verkaufen der Kraftwerk"
+        "en": "Burns Verkaufen der Kraftwerk",
+        "fr-CA": "Burns Verkaufen Der Kraftwerk",
+        "fr-FR": "Burns Verkaufen Der Kraftwerk"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

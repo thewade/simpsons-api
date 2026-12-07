@@ -37,7 +37,9 @@
       "season": 14,
       "episode": 12,
       "titles": {
-        "en": "I'm Spelling as Fast as I Can"
+        "en": "I'm Spelling as Fast as I Can",
+        "fr-CA": "La Reine de l’orthographe",
+        "fr-FR": "La Reine de l’orthographe"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -37,7 +37,9 @@
       "season": 19,
       "episode": 14,
       "titles": {
-        "en": "Dial \"N\" for Nerder"
+        "en": "Dial \"N\" for Nerder",
+        "fr-CA": "C Comme Cretin",
+        "fr-FR": "C Comme Cretin"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

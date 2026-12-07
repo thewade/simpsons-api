@@ -38,7 +38,9 @@
       "season": 13,
       "episode": 3,
       "titles": {
-        "en": "Homer to the Moe"
+        "en": "Homer to the Moe",
+        "fr-CA": "Les Maux De Moe",
+        "fr-FR": "Les Maux De Moe"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

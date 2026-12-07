@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 8,
       "titles": {
-        "en": "Step Brother from the Same Planet"
+        "en": "Step Brother from the Same Planet",
+        "fr-CA": "Les demi-frères ennemis",
+        "fr-FR": "Demi-frère de la même planète"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

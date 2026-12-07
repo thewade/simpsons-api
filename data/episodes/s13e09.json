@@ -38,7 +38,9 @@
       "season": 13,
       "episode": 9,
       "titles": {
-        "en": "Jaws Wired Shut"
+        "en": "Jaws Wired Shut",
+        "fr-CA": "Austere Homer",
+        "fr-FR": "Austere Homer"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

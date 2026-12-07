@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 22,
       "titles": {
-        "en": "Marge and Homer Turn a Couple Play"
+        "en": "Marge and Homer Turn a Couple Play",
+        "fr-CA": "Les experts ami-ami",
+        "fr-FR": "Les experts ami-ami"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

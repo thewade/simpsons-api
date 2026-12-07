@@ -38,7 +38,9 @@
       "season": 3,
       "episode": 9,
       "titles": {
-        "en": "Saturdays of Thunder"
+        "en": "Saturdays of Thunder",
+        "fr-CA": "Un Père Dans La Course",
+        "fr-FR": "Un Père Dans La Course"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

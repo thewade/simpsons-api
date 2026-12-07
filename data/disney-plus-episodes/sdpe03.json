@@ -32,7 +32,9 @@
       "season": "Exclusives",
       "episode": 3,
       "titles": {
-        "en": "Yellow Planet"
+        "en": "Yellow Planet",
+        "fr-CA": "Yellow Planet",
+        "fr-FR": "Yellow Planet"
       },
       "audio_languages": [
         "cs",
@@ -77,7 +79,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

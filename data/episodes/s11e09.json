@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 9,
       "titles": {
-        "en": "Grift of the Magi"
+        "en": "Grift of the Magi",
+        "fr-CA": "Le Jouet Qui Tue",
+        "fr-FR": "Le Jouet Qui Tue"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

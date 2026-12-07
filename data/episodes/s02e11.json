@@ -38,7 +38,9 @@
       "season": 2,
       "episode": 11,
       "titles": {
-        "en": "One Fish, Two Fish, Blowfish, Blue Fish"
+        "en": "One Fish, Two Fish, Blowfish, Blue Fish",
+        "fr-CA": "Un Poisson Nomme Fugu",
+        "fr-FR": "Un Poisson Nomme Fugu"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 13,
       "titles": {
-        "en": "Springfield Up"
+        "en": "Springfield Up",
+        "fr-CA": "Tout Les Huit Ans",
+        "fr-FR": "Tout Les Huit Ans"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

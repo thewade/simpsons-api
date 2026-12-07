@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 12,
       "titles": {
-        "en": "Tennis the Menace"
+        "en": "Tennis the Menace",
+        "fr-CA": "Tennis Malice",
+        "fr-FR": "Tennis Malice"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

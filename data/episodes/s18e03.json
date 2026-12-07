@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 3,
       "titles": {
-        "en": "Please Homer, Don't Hammer 'Em"
+        "en": "Please Homer, Don't Hammer 'Em",
+        "fr-CA": "C’Est Moi Qui L’Ai Fait !",
+        "fr-FR": "C’Est Moi Qui L’Ai Fait !"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

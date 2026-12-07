@@ -39,7 +39,9 @@
       "season": 22,
       "episode": 9,
       "titles": {
-        "en": "Donnie Fatso"
+        "en": "Donnie Fatso",
+        "fr-CA": "Donnie Fatson",
+        "fr-FR": "Donnie Fatson"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

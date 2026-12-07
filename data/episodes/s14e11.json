@@ -37,7 +37,9 @@
       "season": 14,
       "episode": 11,
       "titles": {
-        "en": "Barting Over"
+        "en": "Barting Over",
+        "fr-CA": "Homer va le payer",
+        "fr-FR": "Homer va le payer"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

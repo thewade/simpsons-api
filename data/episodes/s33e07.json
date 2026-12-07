@@ -40,7 +40,9 @@
       "season": 33,
       "episode": 6,
       "titles": {
-        "en": "A Serious Flanders (Part I and Part II)"
+        "en": "A Serious Flanders (Part I and Part II)",
+        "fr-CA": "Un Flanders sérieux",
+        "fr-FR": "Un sérieux Flanders (Partie I et Partie II)"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

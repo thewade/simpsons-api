@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 21,
       "titles": {
-        "en": "24 Minutes"
+        "en": "24 Minutes",
+        "fr-CA": "24  Minutes",
+        "fr-FR": "24  Minutes"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

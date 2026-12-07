@@ -38,7 +38,9 @@
       "season": 28,
       "episode": 10,
       "titles": {
-        "en": "The Nightmare After Krustmas"
+        "en": "The Nightmare After Krustmas",
+        "fr-CA": "L’Étrange Noël De Krusty",
+        "fr-FR": "L’Étrange Noël De Krusty"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

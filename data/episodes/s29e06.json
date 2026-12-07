@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 6,
       "titles": {
-        "en": "The Old Blue Mayor She Ain't What She Used to Be"
+        "en": "The Old Blue Mayor She Ain't What She Used to Be",
+        "fr-CA": "La Maire Est Bleue",
+        "fr-FR": "La Maire Est Bleue"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

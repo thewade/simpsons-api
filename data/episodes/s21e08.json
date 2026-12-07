@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 8,
       "titles": {
-        "en": "Oh Brother, Where Bart Thou?"
+        "en": "Oh Brother, Where Bart Thou?",
+        "fr-CA": "Le frère de Bart",
+        "fr-FR": "Le frère de Bart"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

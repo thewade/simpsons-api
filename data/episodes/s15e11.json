@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 11,
       "titles": {
-        "en": "Margical History Tour"
+        "en": "Margical History Tour",
+        "fr-CA": "En Marge De L’Histoire",
+        "fr-FR": "En Marge De L’Histoire"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

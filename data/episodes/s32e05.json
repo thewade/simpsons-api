@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 5,
       "titles": {
-        "en": "The 7 Beer Itch"
+        "en": "The 7 Beer Itch",
+        "fr-CA": "Sept bières de réflexion",
+        "fr-FR": "Sept bières de réflexion"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

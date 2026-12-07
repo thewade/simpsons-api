@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 9,
       "titles": {
-        "en": "Mothers And Other Strangers"
+        "en": "Mothers And Other Strangers",
+        "fr-CA": "Mères et autres étrangers",
+        "fr-FR": "Les mères et autres étrangers"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

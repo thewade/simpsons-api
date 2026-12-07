@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 25,
       "titles": {
-        "en": "The Secret War of Lisa Simpson"
+        "en": "The Secret War of Lisa Simpson",
+        "fr-CA": "La Guerre Secrete De Lisa Simpson",
+        "fr-FR": "La Guerre Secrete De Lisa Simpson"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

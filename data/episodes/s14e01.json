@@ -37,7 +37,9 @@
       "season": 14,
       "episode": 1,
       "titles": {
-        "en": "Treehouse of Horror XIII"
+        "en": "Treehouse of Horror XIII",
+        "fr-CA": "Simpson Horror Show XIII",
+        "fr-FR": "Simpson Horror Show XIII"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

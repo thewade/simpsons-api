@@ -38,7 +38,9 @@
       "season": 3,
       "episode": 4,
       "titles": {
-        "en": "Bart the Murderer"
+        "en": "Bart the Murderer",
+        "fr-CA": "Le Petit Parrain",
+        "fr-FR": "Le Petit Parrain"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

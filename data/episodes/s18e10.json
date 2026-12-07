@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 10,
       "titles": {
-        "en": "The Wife Aquatic"
+        "en": "The Wife Aquatic",
+        "fr-CA": "Les Aqua-Tics Ô Mer !",
+        "fr-FR": "Les Aqua-Tics Ô Mer !"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

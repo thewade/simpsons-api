@@ -37,7 +37,9 @@
       "season": 19,
       "episode": 6,
       "titles": {
-        "en": "Little Orphan Millie"
+        "en": "Little Orphan Millie",
+        "fr-CA": "Millie Le Petit Orphelin",
+        "fr-FR": "Millie Le Petit Orphelin"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

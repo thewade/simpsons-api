@@ -38,7 +38,9 @@
       "season": 24,
       "episode": 12,
       "titles": {
-        "en": "Love Is a Many-Splintered Thing"
+        "en": "Love Is a Many-Splintered Thing",
+        "fr-CA": "Les Aleas De L'Amour",
+        "fr-FR": "Les Aleas De L'Amour"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

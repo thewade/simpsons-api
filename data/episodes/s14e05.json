@@ -37,7 +37,9 @@
       "season": 14,
       "episode": 5,
       "titles": {
-        "en": "Helter Shelter"
+        "en": "Helter Shelter",
+        "fr-CA": "Reality chaud",
+        "fr-FR": "Reality chaud"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

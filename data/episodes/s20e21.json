@@ -37,7 +37,9 @@
       "season": 20,
       "episode": 21,
       "titles": {
-        "en": "Coming to Homerica"
+        "en": "Coming to Homerica",
+        "fr-CA": "Un prince à New-Orge",
+        "fr-FR": "Un prince à New-Orge"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

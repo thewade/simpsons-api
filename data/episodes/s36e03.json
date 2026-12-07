@@ -39,7 +39,9 @@
       "season": 36,
       "episode": 3,
       "titles": {
-        "en": "Desperately Seeking Lisa"
+        "en": "Desperately Seeking Lisa",
+        "fr-CA": "Recherche Lisa désespérément",
+        "fr-FR": "Recherche Lisa désespérément"
       },
       "audio_languages": [
         "de",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

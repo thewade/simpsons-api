@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 18,
       "titles": {
-        "en": "The Wettest Stories Ever Told"
+        "en": "The Wettest Stories Ever Told",
+        "fr-CA": "Histoire d'eau",
+        "fr-FR": "Histoire d'eau"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

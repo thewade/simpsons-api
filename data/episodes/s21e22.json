@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 23,
       "titles": {
-        "en": "The Bob Next Door"
+        "en": "The Bob Next Door",
+        "fr-CA": "Mon voisin le Bob",
+        "fr-FR": "Mon voisin le Bob"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

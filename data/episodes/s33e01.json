@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 1,
       "titles": {
-        "en": "The Star of the Backstage"
+        "en": "The Star of the Backstage",
+        "fr-CA": "La star des coulisses",
+        "fr-FR": "La star des coulisses"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

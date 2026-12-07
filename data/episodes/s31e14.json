@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 14,
       "titles": {
-        "en": "Bart the Bad Guy"
+        "en": "Bart the Bad Guy",
+        "fr-CA": "Bart le méchant",
+        "fr-FR": "Bart le méchant"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

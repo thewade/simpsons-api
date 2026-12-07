@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 8,
       "titles": {
-        "en": "Mother Simpson"
+        "en": "Mother Simpson",
+        "fr-CA": "La Mere D’Homer",
+        "fr-FR": "La Mere D’Homer"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 3,
       "titles": {
-        "en": "Now Museum, Now You Don't"
+        "en": "Now Museum, Now You Don't",
+        "fr-CA": "Non, musée, ne fais pas ça",
+        "fr-FR": "Non, musée, ne fais pas ça"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

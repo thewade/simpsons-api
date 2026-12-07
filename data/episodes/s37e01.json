@@ -31,7 +31,9 @@
       "season": 37,
       "episode": 1,
       "titles": {
-        "en": "Thrifty Ways to Thieve Your Mother"
+        "en": "Thrifty Ways to Thieve Your Mother",
+        "fr-CA": "Victimes de la mode",
+        "fr-FR": "Victimes de la mode"
       },
       "audio_languages": [
         "de",
@@ -76,7 +78,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

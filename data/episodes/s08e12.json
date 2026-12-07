@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 12,
       "titles": {
-        "en": "Mountain of Madness"
+        "en": "Mountain of Madness",
+        "fr-CA": "La Montagne En Folie",
+        "fr-FR": "La Montagne En Folie"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 13,
       "titles": {
-        "en": "Selma's Choice"
+        "en": "Selma's Choice",
+        "fr-CA": "Le Choix De Selma",
+        "fr-FR": "Le Choix De Selma"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

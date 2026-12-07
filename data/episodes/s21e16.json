@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 17,
       "titles": {
-        "en": "The Greatest Story Ever D'ohed"
+        "en": "The Greatest Story Ever D'ohed",
+        "fr-CA": "La plus grande histoire jamais ratée",
+        "fr-FR": "La plus grande histoire jamais ratée"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

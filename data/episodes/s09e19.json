@@ -38,7 +38,9 @@
       "season": 9,
       "episode": 19,
       "titles": {
-        "en": "Simpson Tide"
+        "en": "Simpson Tide",
+        "fr-CA": "Un Homer A La Mer",
+        "fr-FR": "Un Homer A La Mer"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -24,7 +24,9 @@
       "season": 38,
       "episode": 2,
       "titles": {
-        "en": "Diary of a Chimpy Kid"
+        "en": "Diary of a Chimpy Kid",
+        "fr-CA": "Journal d'un chimpanzé",
+        "fr-FR": "Journal d'un chimpanzé"
       },
       "audio_languages": [
         "en",
@@ -65,7 +67,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

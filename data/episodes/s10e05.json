@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 5,
       "titles": {
-        "en": "When You Dish Upon a Star"
+        "en": "When You Dish Upon a Star",
+        "fr-CA": "Homer Fait Son Cinema",
+        "fr-FR": "Homer Fait Son Cinema"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 2,
       "titles": {
-        "en": "I, Carumbus"
+        "en": "I, Carumbus",
+        "fr-CA": "Aïe, Carumbus",
+        "fr-FR": "Aïe, Carumbus"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

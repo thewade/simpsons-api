@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 11,
       "titles": {
-        "en": "Homer the Vigilante"
+        "en": "Homer the Vigilante",
+        "fr-CA": "Erreur Sur La Ville",
+        "fr-FR": "Erreur Sur La Ville"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

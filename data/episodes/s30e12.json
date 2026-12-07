@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 12,
       "titles": {
-        "en": "The Girl on the Bus"
+        "en": "The Girl on the Bus",
+        "fr-CA": "La fille dans le bus",
+        "fr-FR": "La fille dans le bus"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 18,
       "titles": {
-        "en": "Bart vs. Itchy & Scratchy"
+        "en": "Bart vs. Itchy & Scratchy",
+        "fr-CA": "Bart contre Itchy et Scratchy",
+        "fr-FR": "Bart contre Itchy et Scratchy"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

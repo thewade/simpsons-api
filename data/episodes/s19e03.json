@@ -37,7 +37,9 @@
       "season": 19,
       "episode": 3,
       "titles": {
-        "en": "Midnight Towboy"
+        "en": "Midnight Towboy",
+        "fr-CA": "Le Cow-Boy Des Rues",
+        "fr-FR": "Le Cow-Boy Des Rues"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

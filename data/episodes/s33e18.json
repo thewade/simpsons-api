@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 18,
       "titles": {
-        "en": "My Octopus and a Teacher"
+        "en": "My Octopus and a Teacher",
+        "fr-CA": "Ma pieuvre et une enseignante",
+        "fr-FR": "Mon poulpe et un professeur"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

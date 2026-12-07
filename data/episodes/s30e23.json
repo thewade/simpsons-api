@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 23,
       "titles": {
-        "en": "Crystal Blue-Haired Persuasion"
+        "en": "Crystal Blue-Haired Persuasion",
+        "fr-CA": "Cristal Bleu Persuasion",
+        "fr-FR": "Cristal Bleu Persuasion"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

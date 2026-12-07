@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 8,
       "titles": {
-        "en": "White Christmas Blues"
+        "en": "White Christmas Blues",
+        "fr-CA": "Noël blanc",
+        "fr-FR": "Noël blanc"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

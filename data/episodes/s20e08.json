@@ -37,7 +37,9 @@
       "season": 20,
       "episode": 8,
       "titles": {
-        "en": "The Burns and the Bees"
+        "en": "The Burns and the Bees",
+        "fr-CA": "Burns est piqué",
+        "fr-FR": "Burns est piqué"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

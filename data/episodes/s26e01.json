@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 1,
       "titles": {
-        "en": "Clown in the Dumps"
+        "en": "Clown in the Dumps",
+        "fr-CA": "Le Cafard Du Clown",
+        "fr-FR": "Le Cafard Du Clown"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

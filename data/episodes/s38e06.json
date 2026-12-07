@@ -24,7 +24,9 @@
       "season": 38,
       "episode": 6,
       "titles": {
-        "en": "The Kosmic Kruiser"
+        "en": "The Kosmic Kruiser",
+        "fr-CA": "Le vaisseau de l'enfer",
+        "fr-FR": "Le vaisseau de l'enfer"
       },
       "audio_languages": [
         "en"
@@ -60,7 +62,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

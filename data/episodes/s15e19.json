@@ -38,7 +38,9 @@
       "season": 15,
       "episode": 19,
       "titles": {
-        "en": "Simple Simpson"
+        "en": "Simple Simpson",
+        "fr-CA": "Tartman, Le Vengeur Masqué",
+        "fr-FR": "Tartman, Le Vengeur Masqué"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

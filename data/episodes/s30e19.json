@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 19,
       "titles": {
-        "en": "Girl's in the Band"
+        "en": "Girl's in the Band",
+        "fr-CA": "Les filles de l'orchestre",
+        "fr-FR": "Les filles de l'orchestre"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

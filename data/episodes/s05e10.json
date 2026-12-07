@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 10,
       "titles": {
-        "en": "$pringfield"
+        "en": "$pringfield",
+        "fr-CA": "L’Enfer Du Jeu",
+        "fr-FR": "L’Enfer Du Jeu"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

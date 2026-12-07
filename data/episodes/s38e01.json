@@ -24,7 +24,9 @@
       "season": 38,
       "episode": 1,
       "titles": {
-        "en": "The Children's Book Job"
+        "en": "The Children's Book Job",
+        "fr-CA": "Enfantillages",
+        "fr-FR": "Enfantillages"
       },
       "audio_languages": [
         "en",
@@ -65,7 +67,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

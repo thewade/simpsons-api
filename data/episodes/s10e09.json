@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 9,
       "titles": {
-        "en": "Mayored to the Mob"
+        "en": "Mayored to the Mob",
+        "fr-CA": "Homer,Garde Du Corps",
+        "fr-FR": "Homer,Garde Du Corps"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

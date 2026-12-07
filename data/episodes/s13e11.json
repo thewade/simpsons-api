@@ -38,7 +38,9 @@
       "season": 13,
       "episode": 11,
       "titles": {
-        "en": "The Bart Wants What It Wants"
+        "en": "The Bart Wants What It Wants",
+        "fr-CA": "La Passion Selon Bart",
+        "fr-FR": "La Passion Selon Bart"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

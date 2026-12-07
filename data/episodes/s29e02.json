@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 2,
       "titles": {
-        "en": "Springfield Splendor"
+        "en": "Springfield Splendor",
+        "fr-CA": "Springfield Splendor",
+        "fr-FR": "Springfield Splendor"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

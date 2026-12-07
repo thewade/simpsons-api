@@ -38,7 +38,9 @@
       "season": 7,
       "episode": 19,
       "titles": {
-        "en": "A Fish Called Selma"
+        "en": "A Fish Called Selma",
+        "fr-CA": "Un Poisson Nomme Selma",
+        "fr-FR": "Un Poisson Nomme Selma"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

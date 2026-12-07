@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 16,
       "titles": {
-        "en": "Sky Police"
+        "en": "Sky Police",
+        "fr-CA": "Police Du Ciel",
+        "fr-FR": "Police Du Ciel"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

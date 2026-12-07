@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 3,
       "titles": {
-        "en": "Whistler's Father"
+        "en": "Whistler's Father",
+        "fr-CA": "Bébé Siffleur",
+        "fr-FR": "Bébé Siffleur"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

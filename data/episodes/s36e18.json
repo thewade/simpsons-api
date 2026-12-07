@@ -31,7 +31,9 @@
       "season": 36,
       "episode": 18,
       "titles": {
-        "en": "Estranger Things"
+        "en": "Estranger Things",
+        "fr-CA": "Des choses étranges",
+        "fr-FR": "Des choses étranges"
       },
       "audio_languages": [
         "de",
@@ -76,7 +78,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

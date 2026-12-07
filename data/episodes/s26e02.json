@@ -39,7 +39,9 @@
       "season": 26,
       "episode": 2,
       "titles": {
-        "en": "The Wreck of the Relationship"
+        "en": "The Wreck of the Relationship",
+        "fr-CA": "Le Naufrage Des Relations",
+        "fr-FR": "Le Naufrage Des Relations"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

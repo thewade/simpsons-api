@@ -38,7 +38,9 @@
       "season": 20,
       "episode": 18,
       "titles": {
-        "en": "Father Knows Worst"
+        "en": "Father Knows Worst",
+        "fr-CA": "Mon père avait tort",
+        "fr-FR": "Mon père avait tort"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

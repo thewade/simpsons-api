@@ -38,7 +38,9 @@
       "season": 21,
       "episode": 18,
       "titles": {
-        "en": "American History X-cellent"
+        "en": "American History X-cellent",
+        "fr-CA": "A tyran, tyran et demi",
+        "fr-FR": "A tyran, tyran et demi"
       },
       "audio_languages": [
         "de",
@@ -85,7 +87,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

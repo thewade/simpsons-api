@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 15,
       "titles": {
-        "en": "Do Pizza Bots Dream Of Electric Guitars?"
+        "en": "Do Pizza Bots Dream Of Electric Guitars?",
+        "fr-CA": "Est-ce que les bots de pizza rêvent de guitare électrique ?",
+        "fr-FR": "Est-ce que les bots de pizza rêvent de guitare électrique ?"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 2,
       "titles": {
-        "en": "Treehouse of Horror XXIV"
+        "en": "Treehouse of Horror XXIV",
+        "fr-CA": "Simpson Horror Show XXIV",
+        "fr-FR": "Simpson Horror Show XXIV"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

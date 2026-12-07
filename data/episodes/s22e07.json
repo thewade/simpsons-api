@@ -38,7 +38,9 @@
       "season": 22,
       "episode": 7,
       "titles": {
-        "en": "How Munched Is That Birdie in the Window?"
+        "en": "How Munched Is That Birdie in the Window?",
+        "fr-CA": "Combien pour cet oiseau dans la vitrine ?",
+        "fr-FR": "Combien pour cet oiseau dans la vitrine ?"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

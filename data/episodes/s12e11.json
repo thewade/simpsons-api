@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 11,
       "titles": {
-        "en": "Worst Episode Ever"
+        "en": "Worst Episode Ever",
+        "fr-CA": "Le Pire Episode",
+        "fr-FR": "Le Pire Episode"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 7,
       "titles": {
-        "en": "It's a Blunderful Life"
+        "en": "It's a Blunderful Life",
+        "fr-CA": "Une vie de gaffeur",
+        "fr-FR": "Une vie pleine de gaffes"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

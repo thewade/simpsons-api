@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 20,
       "titles": {
-        "en": "I'm Just a Girl Who Can't Say D'oh"
+        "en": "I'm Just a Girl Who Can't Say D'oh",
+        "fr-CA": "Je suis juste une fille qui peut pas dire T'oh",
+        "fr-FR": "Je suis juste une fille qui peut pas dire T'oh"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

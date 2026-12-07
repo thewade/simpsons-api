@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 14,
       "titles": {
-        "en": "Night of the Living Wage"
+        "en": "Night of the Living Wage",
+        "fr-CA": "La nuit de la cuisine fantôme",
+        "fr-FR": "La nuit du salaire minimum vital"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

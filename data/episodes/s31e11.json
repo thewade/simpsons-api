@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 11,
       "titles": {
-        "en": "Hail to the Teeth"
+        "en": "Hail to the Teeth",
+        "fr-CA": "Gloire aux dents",
+        "fr-FR": "Gloire aux dents"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

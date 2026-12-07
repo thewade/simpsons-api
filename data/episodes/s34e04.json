@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 4,
       "titles": {
-        "en": "The King of Nice"
+        "en": "The King of Nice",
+        "fr-CA": "Heille heille, bonjour!",
+        "fr-FR": "Le roi de la gentillesse"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

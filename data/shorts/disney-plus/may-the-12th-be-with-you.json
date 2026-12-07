@@ -19,7 +19,9 @@
     "disney_plus": {
       "content_id": "28a4c172-5dda-460f-a7e0-98d29c5b3d7f",
       "titles": {
-        "en": "May the 12th Be With You"
+        "en": "May the 12th Be With You",
+        "fr-CA": "Que la fête des Mères soit avec vous",
+        "fr-FR": "Que la fête des Mères soit avec vous"
       },
       "audio_languages": [
         "en"
@@ -55,7 +57,7 @@
         "zh-HK",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

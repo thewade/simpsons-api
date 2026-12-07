@@ -39,7 +39,9 @@
       "season": 32,
       "episode": 14,
       "titles": {
-        "en": "Yokel Hero"
+        "en": "Yokel Hero",
+        "fr-CA": "Yokel Hero",
+        "fr-FR": "Yokel Hero"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

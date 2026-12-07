@@ -37,7 +37,9 @@
       "season": 20,
       "episode": 2,
       "titles": {
-        "en": "Lost Verizon"
+        "en": "Lost Verizon",
+        "fr-CA": "Fiston perdu",
+        "fr-FR": "Fiston perdu"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 3,
       "episode": 19,
       "titles": {
-        "en": "Dog of Death"
+        "en": "Dog of Death",
+        "fr-CA": "Chienne de Vie",
+        "fr-FR": "Chienne de Vie"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

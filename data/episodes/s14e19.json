@@ -37,7 +37,9 @@
       "season": 14,
       "episode": 19,
       "titles": {
-        "en": "Old Yeller-Belly"
+        "en": "Old Yeller-Belly",
+        "fr-CA": "Le chien-chien à son Homer",
+        "fr-FR": "Le chien-chien à son Homer"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

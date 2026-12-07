@@ -38,7 +38,9 @@
       "season": 4,
       "episode": 22,
       "titles": {
-        "en": "Krusty Gets Kancelled"
+        "en": "Krusty Gets Kancelled",
+        "fr-CA": "Krusty, Le Retour",
+        "fr-FR": "Krusty, Le Retour"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

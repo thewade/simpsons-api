@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 6,
       "titles": {
-        "en": "Treehouse of Horror XXXIII"
+        "en": "Treehouse of Horror XXXIII",
+        "fr-CA": "Spécial Halloween 33",
+        "fr-FR": "Simpson Horror Show XXXIII"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 13,
       "titles": {
-        "en": "The Many Saints of Springfield"
+        "en": "The Many Saints of Springfield",
+        "fr-CA": "La Santa Famiglia Di Springfield",
+        "fr-FR": "Les Saints de Springfield"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

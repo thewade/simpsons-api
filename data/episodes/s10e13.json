@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 13,
       "titles": {
-        "en": "Homer to the Max"
+        "en": "Homer to the Max",
+        "fr-CA": "Les Prisonniers Du Stade",
+        "fr-FR": "Les Prisonniers Du Stade"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

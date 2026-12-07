@@ -41,7 +41,9 @@
       "season": 36,
       "episode": 6,
       "titles": {
-        "en": "Women in Shorts"
+        "en": "Women in Shorts",
+        "fr-CA": "Courts-métrages au féminin",
+        "fr-FR": "Courts-métrages au féminin"
       },
       "audio_languages": [
         "de",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

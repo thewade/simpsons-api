@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 11,
       "titles": {
-        "en": "Specs and the City"
+        "en": "Specs and the City",
+        "fr-CA": "Vu à la télé",
+        "fr-FR": "Vu à la télé"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

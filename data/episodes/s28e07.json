@@ -38,7 +38,9 @@
       "season": 28,
       "episode": 7,
       "titles": {
-        "en": "Havana Wild Weekend"
+        "en": "Havana Wild Weekend",
+        "fr-CA": "Week-End Dingue À La Havane",
+        "fr-FR": "Week-End Dingue À La Havane"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 25,
       "episode": 7,
       "titles": {
-        "en": "Yellow Subterfuge"
+        "en": "Yellow Subterfuge",
+        "fr-CA": "Bart se fait avoir",
+        "fr-FR": "Bart se fait avoir"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

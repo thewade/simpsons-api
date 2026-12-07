@@ -37,7 +37,9 @@
       "season": 23,
       "episode": 16,
       "titles": {
-        "en": "How I Wet Your Mother"
+        "en": "How I Wet Your Mother",
+        "fr-CA": "Problèmes gênants",
+        "fr-FR": "Problèmes gênants"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

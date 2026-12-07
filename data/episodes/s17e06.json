@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 6,
       "titles": {
-        "en": "See Homer Run"
+        "en": "See Homer Run",
+        "fr-CA": "Homer Maire!",
+        "fr-FR": "Homer Maire!"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

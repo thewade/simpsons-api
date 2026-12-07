@@ -38,7 +38,9 @@
       "season": 24,
       "episode": 19,
       "titles": {
-        "en": "Whiskey Business"
+        "en": "Whiskey Business",
+        "fr-CA": "wisky bizness",
+        "fr-FR": "wisky bizness"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

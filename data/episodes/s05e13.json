@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 13,
       "titles": {
-        "en": "Homer and Apu"
+        "en": "Homer and Apu",
+        "fr-CA": "Le Blues D’Apu",
+        "fr-FR": "Le Blues D’Apu"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 15,
       "titles": {
-        "en": "No Good Read Goes Unpunished"
+        "en": "No Good Read Goes Unpunished",
+        "fr-CA": "Une Bonne Lecture Ne Reste Pas Impunie",
+        "fr-FR": "Une Bonne Lecture Ne Reste Pas Impunie"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

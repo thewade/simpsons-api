@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 16,
       "titles": {
-        "en": "Homerazzi"
+        "en": "Homerazzi",
+        "fr-CA": "Homerazzi",
+        "fr-FR": "Homerazzi"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

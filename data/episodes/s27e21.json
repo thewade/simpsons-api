@@ -38,7 +38,9 @@
       "season": 27,
       "episode": 21,
       "titles": {
-        "en": "Simprovised"
+        "en": "Simprovised",
+        "fr-CA": "Simprovisé",
+        "fr-FR": "Simprovisé"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

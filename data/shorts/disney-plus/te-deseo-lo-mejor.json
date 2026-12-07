@@ -19,7 +19,9 @@
     "disney_plus": {
       "content_id": "4d935ff3-aa17-4e11-975a-30009a09b359",
       "titles": {
-        "en": "Te Deseo Lo Mejor"
+        "en": "Te Deseo Lo Mejor",
+        "fr-CA": "Te Deseo Lo Mejor",
+        "fr-FR": "Te Deseo Lo Mejor"
       },
       "audio_languages": [
         "es-419"
@@ -54,7 +56,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

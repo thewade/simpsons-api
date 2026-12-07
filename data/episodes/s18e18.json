@@ -37,7 +37,9 @@
       "season": 18,
       "episode": 18,
       "titles": {
-        "en": "The Boys of Bummer"
+        "en": "The Boys of Bummer",
+        "fr-CA": "L’Equipe Des Nuls",
+        "fr-FR": "L’Equipe Des Nuls"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

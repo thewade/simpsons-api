@@ -38,7 +38,9 @@
       "season": 29,
       "episode": 18,
       "titles": {
-        "en": "Forgive and Regret"
+        "en": "Forgive and Regret",
+        "fr-CA": "Pardon Et Regret",
+        "fr-FR": "Pardon Et Regret"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

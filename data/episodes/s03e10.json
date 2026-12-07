@@ -38,7 +38,9 @@
       "season": 3,
       "episode": 10,
       "titles": {
-        "en": "Flaming Moe's"
+        "en": "Flaming Moe's",
+        "fr-CA": "Un Cocktail d'Enfer",
+        "fr-FR": "Un Cocktail d'Enfer"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 15,
       "episode": 21,
       "titles": {
-        "en": "Bart-Mangled Banner"
+        "en": "Bart-Mangled Banner",
+        "fr-CA": "Le Drapeau… Potin De Bart",
+        "fr-FR": "Le Drapeau… Potin De Bart"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

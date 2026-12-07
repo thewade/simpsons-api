@@ -21,7 +21,9 @@
       "season": 38,
       "episode": 9,
       "titles": {
-        "en": "Jersey Score"
+        "en": "Jersey Score",
+        "fr-CA": "Jersey Score",
+        "fr-FR": "Jersey Score"
       },
       "audio_languages": [
         "en"
@@ -56,7 +58,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 21,
       "titles": {
-        "en": "Simpsons Tall Tales"
+        "en": "Simpsons Tall Tales",
+        "fr-CA": "Histoires De Clochard",
+        "fr-FR": "Histoires De Clochard"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 24,
       "episode": 2,
       "titles": {
-        "en": "Treehouse of Horror XXIII"
+        "en": "Treehouse of Horror XXIII",
+        "fr-CA": "Simpson Horror Show XXIII",
+        "fr-FR": "Simpson Horror Show XXIII"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

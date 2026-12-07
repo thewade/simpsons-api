@@ -26,7 +26,9 @@
       "season": 37,
       "episode": 10,
       "titles": {
-        "en": "Guess Who's Coming to Skinner"
+        "en": "Guess Who's Coming to Skinner",
+        "fr-CA": "Devine qui vient chez Skinner",
+        "fr-FR": "Devine qui vient chez Skinner"
       },
       "audio_languages": [
         "de",
@@ -71,7 +73,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

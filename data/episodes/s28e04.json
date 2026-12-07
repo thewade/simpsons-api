@@ -38,7 +38,9 @@
       "season": 28,
       "episode": 4,
       "titles": {
-        "en": "Treehouse of Horror XXVII"
+        "en": "Treehouse of Horror XXVII",
+        "fr-CA": "Simpson Horror Show XXVII",
+        "fr-FR": "Simpson Horror Show XXVII"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

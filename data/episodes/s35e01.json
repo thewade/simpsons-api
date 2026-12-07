@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 1,
       "titles": {
-        "en": "Homer's Crossing"
+        "en": "Homer's Crossing",
+        "fr-CA": "Homer brigadier",
+        "fr-FR": "Homer Passeur Scolaire"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

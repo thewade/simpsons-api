@@ -38,7 +38,9 @@
       "season": 1,
       "episode": 12,
       "titles": {
-        "en": "Krusty Gets Busted"
+        "en": "Krusty Gets Busted",
+        "fr-CA": "Un clown à l'ombre",
+        "fr-FR": "Un clown à l'ombre"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

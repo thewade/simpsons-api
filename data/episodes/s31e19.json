@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 19,
       "titles": {
-        "en": "Warrin' Priests"
+        "en": "Warrin' Priests",
+        "fr-CA": "Prêtres en guerre",
+        "fr-FR": "Prêtres en guerre"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

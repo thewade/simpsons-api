@@ -38,7 +38,9 @@
       "season": 20,
       "episode": 17,
       "titles": {
-        "en": "The Good, the Sad and the Drugly"
+        "en": "The Good, the Sad and the Drugly",
+        "fr-CA": "Le bon, le triste et la camée",
+        "fr-FR": "Le bon, le triste et la camée"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

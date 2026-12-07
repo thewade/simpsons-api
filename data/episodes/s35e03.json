@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 3,
       "titles": {
-        "en": "McMansion & Wife"
+        "en": "McMansion & Wife",
+        "fr-CA": "Les nouveaux voisins",
+        "fr-FR": "Maison de maître et femme"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

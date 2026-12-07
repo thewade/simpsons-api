@@ -38,7 +38,9 @@
       "season": 6,
       "episode": 12,
       "titles": {
-        "en": "Homer the Great"
+        "en": "Homer the Great",
+        "fr-CA": "Homer Le Grand",
+        "fr-FR": "Homer Le Grand"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

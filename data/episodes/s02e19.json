@@ -38,7 +38,9 @@
       "season": 2,
       "episode": 19,
       "titles": {
-        "en": "Lisa's Substitute"
+        "en": "Lisa's Substitute",
+        "fr-CA": "Mon Prof, ce Héros au Sourire Si Doux",
+        "fr-FR": "Mon Prof, ce Héros au Sourire Si Doux"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

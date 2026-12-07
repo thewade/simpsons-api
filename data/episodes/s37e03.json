@@ -31,7 +31,9 @@
       "season": 37,
       "episode": 3,
       "titles": {
-        "en": "Treehouse of Horror XXXVI"
+        "en": "Treehouse of Horror XXXVI",
+        "fr-CA": "Simpson Horror Show XXXVI",
+        "fr-FR": "Simpson Horror Show XXXVI"
       },
       "audio_languages": [
         "de",
@@ -76,7 +78,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

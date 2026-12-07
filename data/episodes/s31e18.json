@@ -39,7 +39,9 @@
       "season": 31,
       "episode": 18,
       "titles": {
-        "en": "The Incredible Lightness of Being a Baby"
+        "en": "The Incredible Lightness of Being a Baby",
+        "fr-CA": "L'incroyable légèreté d'être un bébé",
+        "fr-FR": "L'incroyable légèreté d'être un bébé"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

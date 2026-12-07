@@ -38,7 +38,9 @@
       "season": 24,
       "episode": 5,
       "titles": {
-        "en": "Penny-Wiseguys"
+        "en": "Penny-Wiseguys",
+        "fr-CA": "Dan Le Boulier",
+        "fr-FR": "Dan Le Boulier"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

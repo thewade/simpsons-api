@@ -39,7 +39,9 @@
       "season": 33,
       "episode": 22,
       "titles": {
-        "en": "Poorhouse Rock"
+        "en": "Poorhouse Rock",
+        "fr-CA": "Rock au refuge",
+        "fr-FR": "Rock à la maison des pauvres"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

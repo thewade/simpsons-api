@@ -31,7 +31,9 @@
       "season": 36,
       "episode": 14,
       "titles": {
-        "en": "P.S. I Hate You"
+        "en": "P.S. I Hate You",
+        "fr-CA": "P.S. Je te déteste",
+        "fr-FR": "P.S. Je te déteste"
       },
       "audio_languages": [
         "de",
@@ -76,7 +78,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

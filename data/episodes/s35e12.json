@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 12,
       "titles": {
-        "en": "Lisa Gets an F1"
+        "en": "Lisa Gets an F1",
+        "fr-CA": "Lisa a une F1",
+        "fr-FR": "Lisa pro de la F1"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

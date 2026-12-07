@@ -38,7 +38,9 @@
       "season": 2,
       "episode": 9,
       "titles": {
-        "en": "Itchy & Scratchy & Marge"
+        "en": "Itchy & Scratchy & Marge",
+        "fr-CA": "Tous à la Manif",
+        "fr-FR": "Tous à la Manif"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

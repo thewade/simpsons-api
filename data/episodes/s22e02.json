@@ -38,7 +38,9 @@
       "season": 22,
       "episode": 2,
       "titles": {
-        "en": "Loan-a-Lisa"
+        "en": "Loan-a-Lisa",
+        "fr-CA": "Drôle d'héritage",
+        "fr-FR": "Drôle d'héritage"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

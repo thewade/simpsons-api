@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 11,
       "titles": {
-        "en": "Frinkenstein's Monster"
+        "en": "Frinkenstein's Monster",
+        "fr-CA": "Le monstre de Frinkenstein",
+        "fr-FR": "Le monstre de Frinkenstein"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

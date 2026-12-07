@@ -37,7 +37,9 @@
       "season": 16,
       "episode": 14,
       "titles": {
-        "en": "The Seven-Beer Snitch"
+        "en": "The Seven-Beer Snitch",
+        "fr-CA": "Le Bon, Les Brutes Et La Balance",
+        "fr-FR": "Le Bon, Les Brutes Et La Balance"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

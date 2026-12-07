@@ -38,7 +38,9 @@
       "season": 1,
       "episode": 8,
       "titles": {
-        "en": "The Telltale Head"
+        "en": "The Telltale Head",
+        "fr-CA": "Bart a perdu la tête",
+        "fr-FR": "Bart a perdu la tête"
       },
       "audio_languages": [
         "cs",
@@ -89,7 +91,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

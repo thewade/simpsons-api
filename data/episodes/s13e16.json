@@ -37,7 +37,9 @@
       "season": 13,
       "episode": 16,
       "titles": {
-        "en": "Weekend at Burnsie's"
+        "en": "Weekend at Burnsie's",
+        "fr-CA": "L’Herbe Medicinale",
+        "fr-FR": "L’Herbe Medicinale"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

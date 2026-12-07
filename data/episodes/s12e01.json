@@ -38,7 +38,9 @@
       "season": 12,
       "episode": 1,
       "titles": {
-        "en": "Treehouse of Horror XI"
+        "en": "Treehouse of Horror XI",
+        "fr-CA": "Simpson Horor Show XI",
+        "fr-FR": "Simpson Horor Show XI"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

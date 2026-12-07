@@ -38,7 +38,9 @@
       "season": 5,
       "episode": 21,
       "titles": {
-        "en": "Lady Bouvier's Lover"
+        "en": "Lady Bouvier's Lover",
+        "fr-CA": "L’Amoureuse De Grand-Mere",
+        "fr-FR": "L’Amoureuse De Grand-Mere"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

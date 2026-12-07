@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 10,
       "titles": {
-        "en": "Game Done Changed"
+        "en": "Game Done Changed",
+        "fr-CA": "Le jeu doit rester un jeu",
+        "fr-FR": "Le jeu a changé"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

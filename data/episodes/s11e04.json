@@ -38,7 +38,9 @@
       "season": 11,
       "episode": 4,
       "titles": {
-        "en": "Treehouse of Horror X"
+        "en": "Treehouse of Horror X",
+        "fr-CA": "Simpson Horror Show X",
+        "fr-FR": "Simpson Horror Show X"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

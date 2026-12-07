@@ -38,7 +38,9 @@
       "season": 35,
       "episode": 2,
       "titles": {
-        "en": "A Mid-Childhood Night's Dream"
+        "en": "A Mid-Childhood Night's Dream",
+        "fr-CA": "Le songe d'une nuit d'enfance",
+        "fr-FR": "Songe d'une Nuit D'Enfance"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

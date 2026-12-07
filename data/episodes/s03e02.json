@@ -38,7 +38,9 @@
       "season": 3,
       "episode": 2,
       "titles": {
-        "en": "Mr. Lisa Goes to Washington"
+        "en": "Mr. Lisa Goes to Washington",
+        "fr-CA": "Lisa Va à Washington",
+        "fr-FR": "Lisa Va à Washington"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

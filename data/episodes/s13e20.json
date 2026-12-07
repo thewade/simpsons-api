@@ -37,7 +37,9 @@
       "season": 13,
       "episode": 20,
       "titles": {
-        "en": "Little Girl in the Big Ten"
+        "en": "Little Girl in the Big Ten",
+        "fr-CA": "La Double Vie De Lisa",
+        "fr-FR": "La Double Vie De Lisa"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

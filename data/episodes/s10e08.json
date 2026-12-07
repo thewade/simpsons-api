@@ -38,7 +38,9 @@
       "season": 10,
       "episode": 8,
       "titles": {
-        "en": "Homer Simpson in: \"Kidney Trouble\""
+        "en": "Homer Simpson in: \"Kidney Trouble\"",
+        "fr-CA": "Touche Pas A Mon Rein",
+        "fr-FR": "Touche Pas A Mon Rein"
       },
       "audio_languages": [
         "cs",
@@ -91,7 +93,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 10,
       "titles": {
-        "en": "The Man Who Came to Be Dinner"
+        "en": "The Man Who Came to Be Dinner",
+        "fr-CA": "L’Homme Qui Vint Pour Être Le Dîner",
+        "fr-FR": "L’Homme Qui Vint Pour Être Le Dîner"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

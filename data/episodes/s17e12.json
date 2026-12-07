@@ -37,7 +37,9 @@
       "season": 17,
       "episode": 12,
       "titles": {
-        "en": "My Fair Laddy"
+        "en": "My Fair Laddy",
+        "fr-CA": "Willie Le Gentleman",
+        "fr-FR": "Willie Le Gentleman"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

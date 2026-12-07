@@ -39,7 +39,9 @@
       "season": 36,
       "episode": 8,
       "titles": {
-        "en": "Convenience Airways"
+        "en": "Convenience Airways",
+        "fr-CA": "Air Confort",
+        "fr-FR": "Air Confort"
       },
       "audio_languages": [
         "de",
@@ -84,7 +86,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

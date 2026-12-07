@@ -37,7 +37,9 @@
       "season": 13,
       "episode": 15,
       "titles": {
-        "en": "Blame It On Lisa"
+        "en": "Blame It On Lisa",
+        "fr-CA": "Aventures Au Bresil",
+        "fr-FR": "Aventures Au Bresil"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

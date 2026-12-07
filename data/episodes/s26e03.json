@@ -38,7 +38,9 @@
       "season": 26,
       "episode": 3,
       "titles": {
-        "en": "Super Franchise Me"
+        "en": "Super Franchise Me",
+        "fr-CA": "Super Franchise-Moi",
+        "fr-FR": "Super Franchise-Moi"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

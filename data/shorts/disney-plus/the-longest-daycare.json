@@ -24,7 +24,9 @@
     "disney_plus": {
       "content_id": "066a121a-a89a-44a8-9f2d-56b21f0c7241",
       "titles": {
-        "en": "Maggie Simpson in \"The Longest Daycare\""
+        "en": "Maggie Simpson in \"The Longest Daycare\"",
+        "fr-CA": "Maggie Simpson in \"The Longest Daycare\"",
+        "fr-FR": "Dure journée pour Maggie"
       },
       "audio_languages": [
         "el",
@@ -60,7 +62,7 @@
         "tr",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -37,7 +37,9 @@
       "season": 20,
       "episode": 3,
       "titles": {
-        "en": "Double, Double, Boy in Trouble"
+        "en": "Double, Double, Boy in Trouble",
+        "fr-CA": "L’échange",
+        "fr-FR": "L’échange"
       },
       "audio_languages": [
         "cs",
@@ -86,7 +88,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

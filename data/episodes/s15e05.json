@@ -37,7 +37,9 @@
       "season": 15,
       "episode": 5,
       "titles": {
-        "en": "The Fat and the Furriest"
+        "en": "The Fat and the Furriest",
+        "fr-CA": "La Bête Et Le Bête",
+        "fr-FR": "La Bête Et Le Bête"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

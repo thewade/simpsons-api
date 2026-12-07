@@ -38,7 +38,9 @@
       "season": 8,
       "episode": 3,
       "titles": {
-        "en": "The Homer They Fall"
+        "en": "The Homer They Fall",
+        "fr-CA": "Le Roi Du Ring",
+        "fr-FR": "Le Roi Du Ring"
       },
       "audio_languages": [
         "cs",
@@ -90,7 +92,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

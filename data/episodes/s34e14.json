@@ -39,7 +39,9 @@
       "season": 34,
       "episode": 14,
       "titles": {
-        "en": "Carl Carlson Rides Again"
+        "en": "Carl Carlson Rides Again",
+        "fr-CA": "La légende de Carl Carlson",
+        "fr-FR": "Carl Carlson et le Rodéo"
       },
       "audio_languages": [
         "de",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

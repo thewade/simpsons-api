@@ -38,7 +38,9 @@
       "season": 24,
       "episode": 15,
       "titles": {
-        "en": "Black Eyed, Please"
+        "en": "Black Eyed, Please",
+        "fr-CA": "Au beurre noir",
+        "fr-FR": "Au beurre noir"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

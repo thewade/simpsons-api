@@ -38,7 +38,9 @@
       "season": 14,
       "episode": 15,
       "titles": {
-        "en": "C.E. D'oh"
+        "en": "C.E. D'oh",
+        "fr-CA": "Homer patron de la centrale",
+        "fr-FR": "Homer patron de la centrale"
       },
       "audio_languages": [
         "cs",
@@ -88,7 +90,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {

@@ -45,7 +45,9 @@
       "season": 30,
       "episode": 16,
       "titles": {
-        "en": "I Want You (She's So Heavy)"
+        "en": "I Want You (She's So Heavy)",
+        "fr-CA": "Je te veux (elle est si lourde)",
+        "fr-FR": "Je te veux (elle est si lourde)"
       },
       "audio_languages": [
         "cs",
@@ -94,7 +96,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   }
 }

@@ -38,7 +38,9 @@
       "season": 23,
       "episode": 10,
       "titles": {
-        "en": "Politically Inept, with Homer Simpson"
+        "en": "Politically Inept, with Homer Simpson",
+        "fr-CA": "Politiquement inepte",
+        "fr-FR": "Politiquement inepte"
       },
       "audio_languages": [
         "cs",
@@ -87,7 +89,7 @@
         "zh-Hans",
         "zh-Hant"
       ],
-      "observed_at": "2026-12-06"
+      "observed_at": "2026-12-07"
     }
   },
   "legacy": {
