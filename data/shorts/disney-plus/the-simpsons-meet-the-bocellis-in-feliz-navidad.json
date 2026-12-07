@@ -3,7 +3,8 @@
   "tvdb": "9507531",
   "titles": {
     "en": "The Simpsons Meet the Bocellis in 'Feliz Navidad'",
-    "fr": "Les Simpson rencontrent la famille Bocellis dans Feliz Navidad"
+    "fr-CA": "Les Simpson rencontrent la famille Bocellis dans Feliz Navidad",
+    "fr-FR": "Les Simpson rencontrent la famille Bocelli dans Feliz Navidad"
   },
   "releases": [
     {
