@@ -1,0 +1,7 @@
+# Metadata licence / Licence des métadonnées
+
+Original metadata contributions are licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the [legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
+
+Attribute the Simpsons Open API Project contributors, link to this repository and the licence, identify the dataset revision where possible, and indicate modifications. The licence applies only to rights the contributors hold and can grant. It does not license third-party databases, editorial text, artwork, audiovisual content, trademarks or platform materials, nor does it supersede third-party terms. Public, unauthenticated API access does not itself grant redistribution rights over third-party material. Code is licensed separately under [MIT](LICENSE).
+
+Les contributions originales aux métadonnées sont offertes sous la [licence Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fr). Indiquez les contributeurs du Projet d’API ouverte des Simpson, le lien vers ce dépôt et la licence, la révision utilisée si possible, ainsi que les modifications apportées. La licence ne couvre que les droits que les contributeurs détiennent et peuvent concéder; elle ne couvre pas automatiquement les données ou contenus de tiers et ne remplace pas leurs conditions d’utilisation. Le code relève de la [licence MIT](LICENSE).

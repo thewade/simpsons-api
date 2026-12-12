@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the project and identify the revision or release used."
+title: "Simpsons Open API Project"
+type: dataset
+authors:
+  - name: "Simpsons Open API Project contributors"
+url: "https://api.simpsonseh.com/"
+repository-code: "https://github.com/thewade/simpsons-api"
+abstract: "An independently maintained reference dataset for The Simpsons, specializing in English, Québec French and European French metadata, international premieres and streaming catalogue observations."
+keywords:
+  - The Simpsons
+  - Les Simpson
+  - episode metadata
+  - broadcast history
+  - localization
+  - open API
