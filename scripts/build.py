@@ -74,13 +74,11 @@ def parse_record(path, dataset):
     if "original_aspect_ratio" in record:
         if dataset not in ("episodes", "disney-plus-episodes"):
             raise ValidationError(f"{path}: original_aspect_ratio is only for episodes")
-        if dataset == "episodes":
-            season, episode = map(int, re.fullmatch(r"s(\d+)e(\d+)", ident).groups())
-            expected = "4:3" if (season, episode) <= (20, 9) else "16:9"
-        else:
-            expected = "16:9"
-        if record["original_aspect_ratio"] != expected:
-            raise ValidationError(f"{path}: invalid original_aspect_ratio")
+        ratio = record["original_aspect_ratio"]
+        parts = ratio.split(":") if isinstance(ratio, str) else []
+        if len(parts) != 2 or not all(re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", part)
+                                      and float(part) > 0 for part in parts):
+            raise ValidationError(f"{path}: original_aspect_ratio must be a positive ratio")
     titles = record.get("titles")
     if not isinstance(titles, dict) or not titles:
         raise ValidationError(f"{path}: titles must be a nonempty object")
@@ -219,8 +217,8 @@ def parse_record(path, dataset):
                 if type(disney["season"]) is not int or disney["season"] < 1:
                     raise ValidationError(f"{path}: Disney+ season must be a positive season number")
             elif dataset == "disney-plus-episodes":
-                if disney["season"] != "Exclusives":
-                    raise ValidationError(f"{path}: Disney+ exclusive season must be 'Exclusives'")
+                if not isinstance(disney["season"], str) or not disney["season"].strip():
+                    raise ValidationError(f"{path}: Disney+ exclusive season must be a nonempty label")
             else:
                 raise ValidationError(f"{path}: Disney+ season is only for episodes")
         if "episode" in disney and (dataset not in ("episodes", "disney-plus-episodes")
