@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2005-09-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 347,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2928545.001/bebe-nem",
     "wikipedia": "https://en.wikipedia.org/wiki/Goo_Goo_Gai_Pan",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/B%C3%A9b%C3%A9_Nem",
     "simpsonspark": "https://simpsonspark.com/episodes/bebe_nem"

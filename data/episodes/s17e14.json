@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2006-11-26",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 370,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3226119.001/bart-a-deux-mamans",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Has_Two_Mommies",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_a_deux_mamans",
     "simpsonspark": "https://simpsonspark.com/episodes/bart_a_deux_mamans"

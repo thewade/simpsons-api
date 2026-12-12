@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2005-09-19",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 346,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2927018.001/qui-s-y-frotte-s-y-pique",
     "wikipedia": "https://en.wikipedia.org/wiki/On_a_Clear_Day_I_Can't_See_My_Sister",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Qui_s'y_frotte_s'y_pique_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/qui_s_y_frotte_s_y_pique"

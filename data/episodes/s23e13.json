@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-10-05",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 499,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4807916.001/premier-amour",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Daughter_Also_Rises",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Premier_amour_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/premier_amour"

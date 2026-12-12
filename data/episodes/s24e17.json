@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 525,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.015/ce-que-veulent-les-femmes-animees",
     "wikipedia": "https://en.wikipedia.org/wiki/What_Animated_Women_Want",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ce_que_veulent_les_femmes_anim%C3%A9es",
     "simpsonspark": "https://simpsonspark.com/episodes/ce-que-veulent-les-femmes-animees"

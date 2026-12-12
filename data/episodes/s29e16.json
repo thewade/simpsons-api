@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2019-04-06",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 634,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_812168.014/punaise",
     "wikipedia": "https://en.wikipedia.org/wiki/King_Leer",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Punaise_!",
     "simpsonspark": "https://simpsonspark.com/episodes/king-leer"

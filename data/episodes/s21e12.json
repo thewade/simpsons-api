@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2010-12-05",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 453,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4341994.001/la-reine-du-balai",
     "wikipedia": "https://en.wikipedia.org/wiki/Boy_Meets_Curl",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Reine_du_balai",
     "simpsonspark": "https://simpsonspark.com/episodes/la_reine_du_balai"

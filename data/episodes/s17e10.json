@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2006-11-05",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 366,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3209758.001/les-deux-font-le-pere",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer's_Paternity_Coot",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_deux_font_le_p%C3%A8re",
     "simpsonspark": "https://simpsonspark.com/episodes/les_deux_font_le_pere"

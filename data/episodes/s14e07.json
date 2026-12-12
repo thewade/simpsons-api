@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2003-10-18",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 298,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2424228.001/pour-l-amour-d-edna-special-edna",
     "wikipedia": "https://en.wikipedia.org/wiki/Special_Edna",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pour_l'amour_d'Edna",
     "simpsonspark": "https://simpsonspark.com/episodes/pour-l-amour-d-edna"

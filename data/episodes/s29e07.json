@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2019-02-23",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 625,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_800741.015/chantons-sur-la-piste",
     "wikipedia": "https://en.wikipedia.org/wiki/Singin'_in_the_Lane",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Chantons_sur_la_piste",
     "simpsonspark": "https://simpsonspark.com/episodes/singin-in-the-lane"

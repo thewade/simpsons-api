@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2011-02-13",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 461,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4400759.001/l-oeil-sur-la-ville",
     "wikipedia": "https://en.wikipedia.org/wiki/To_Surveil_with_Love",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'%C5%92il_sur_la_ville",
     "simpsonspark": "https://simpsonspark.com/episodes/l_oeil_sur_la_ville"

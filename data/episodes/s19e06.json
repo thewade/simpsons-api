@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-09-05",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 406,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3712131.001/millie-le-petit-orphelin",
     "wikipedia": "https://en.wikipedia.org/wiki/Little_Orphan_Millie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Millie_le_petit_orphelin",
     "simpsonspark": "https://simpsonspark.com/episodes/millie_le_petit_orphelin"

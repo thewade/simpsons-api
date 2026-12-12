@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2005-09-13",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 342,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2925690.001/maman-de-bar",
     "wikipedia": "https://en.wikipedia.org/wiki/Mommie_Beerest",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Maman_de_bar",
     "simpsonspark": "https://simpsonspark.com/episodes/maman_de_bar"

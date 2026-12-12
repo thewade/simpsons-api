@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2006-09-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 358,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3174698.001/voyage-au-bout-de-la-peur",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Girl_Who_Slept_Too_Little",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Voyage_au_bout_de_la_peur",
     "simpsonspark": "https://simpsonspark.com/episodes/voyage_au_bout_de_la_peur"

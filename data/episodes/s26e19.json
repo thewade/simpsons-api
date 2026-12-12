@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-09-22",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 571,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.017/les-enfants-se-battent-bien",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Kids_Are_All_Fight",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_enfants_se_battent_bien",
     "simpsonspark": "https://simpsonspark.com/episodes/the-kids-are-all-fight"

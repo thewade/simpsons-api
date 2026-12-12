@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-21",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 469,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616260.001/pas-comme-ma-mere",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Simpson,_This_Isn't_Your_Life",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pas_comme_ma_m%C3%A8re",
     "simpsonspark": "https://simpsonspark.com/episodes/pas_comme_ma_mere"

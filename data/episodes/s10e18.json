@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2000-01-08",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 221,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1300454.001/les-simpson-dans-la-bible",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF14.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpsons_Bible_Stories",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson_dans_la_Bible",

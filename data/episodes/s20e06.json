@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-10-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 426,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4042522.001/echange-de-mots-croises",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_and_Lisa_Exchange_Cross_Words",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%89change_de_mots_crois%C3%A9s",
     "simpsonspark": "https://simpsonspark.com/episodes/echange_de_mots_croises"

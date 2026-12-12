@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-10-29",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 428,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4044969.001/burns-est-pique",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Burns_and_the_Bees",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Burns_est_piqu%C3%A9",
     "simpsonspark": "https://simpsonspark.com/episodes/burns_est_pique"

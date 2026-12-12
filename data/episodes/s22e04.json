@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 468,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616043.001/simpson-horror-show-xxi",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXI",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XXI",
     "simpsonspark": "https://simpsonspark.com/episodes/simpson_horror_show_xxi"

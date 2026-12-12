@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2003-11-08",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 293,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2437896.001/homer-like-a-rolling-stone",
     "wikipedia": "https://en.wikipedia.org/wiki/How_I_Spent_My_Strummer_Vacation",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_Like_a_Rolling_Stone",
     "simpsonspark": "https://simpsonspark.com/episodes/homer-like-a-rolling-stone"

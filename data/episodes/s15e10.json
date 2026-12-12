@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-10-23",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 323,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2688111.001/tout-un-roman-diatribe-of-a-mad-housewife",
     "wikipedia": "https://en.wikipedia.org/wiki/Diatribe_of_a_Mad_Housewife",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tout_un_roman_!",
     "simpsonspark": "https://simpsonspark.com/episodes/tout_un_roman"

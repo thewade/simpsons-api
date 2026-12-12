@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-11-12",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 437,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4055612.001/le-bon-le-triste-et-la-camee",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Good,_the_Sad_and_the_Drugly",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Bon,_le_Triste_et_la_Cam%C3%A9e",
     "simpsonspark": "https://simpsonspark.com/episodes/le_bon_le_triste_et_la_camee"

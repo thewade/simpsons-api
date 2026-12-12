@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-10-09",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 321,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2677997.001/allocutions-familiales",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_vs._Singles,_Seniors,_Childless_Couples_and_Teens,_and_Gays",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Allocutions_familiales",
     "simpsonspark": "https://simpsonspark.com/episodes/allocutions_familiales"

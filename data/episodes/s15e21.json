@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-11-05",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 334,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2701314.001/le-drapeau-potin-de-bart-bart-mangled-banner",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart-Mangled_Banner",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Drapeau..._potin_de_Bart",
     "simpsonspark": "https://simpsonspark.com/episodes/le_drapeau_potin_de_bart"

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-30",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 482,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4620374.001/la-grande-simpsina",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Simpsina",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Grande_Simpsina",
     "simpsonspark": "https://simpsonspark.com/episodes/la_grande_simpsina"

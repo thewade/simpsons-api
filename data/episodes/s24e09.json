@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 517,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_706839.017/homer-entre-en-prepa",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Goes_to_Prep_School",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_entre_en_pr%C3%A9pa",
     "simpsonspark": "https://simpsonspark.com/episodes/homer-entre-en-prepa"

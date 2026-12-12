@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2003-12-06",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 303,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2456519.001/la-reine-de-l-orthographe",
     "wikipedia": "https://en.wikipedia.org/wiki/I'm_Spelling_as_Fast_as_I_Can",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Reine_de_l'orthographe",
     "simpsonspark": "https://simpsonspark.com/episodes/la-reine-de-l-orthographe"

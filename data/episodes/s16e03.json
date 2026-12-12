@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2005-09-07",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 338,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2918654.001/coucher-avec-l-ennemi",
     "wikipedia": "https://en.wikipedia.org/wiki/Sleeping_with_the_Enemy_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Coucher_avec_l'ennemi",
     "simpsonspark": "https://simpsonspark.com/episodes/coucher_avec_l_ennemi"

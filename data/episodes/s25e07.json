@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-03-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 537,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_714215.016/bart-se-fait-avoir",
     "wikipedia": "https://en.wikipedia.org/wiki/Yellow_Subterfuge",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_se_fait_avoir",
     "simpsonspark": "https://simpsonspark.com/episodes/yellow-subterfuge"

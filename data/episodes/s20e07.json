@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-10-28",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 427,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4043599.001/les-apprentis-sorciers",
     "wikipedia": "https://en.wikipedia.org/wiki/MyPods_and_Boomsticks",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Apprentis_Sorciers_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/les_apprentis_sorciers"

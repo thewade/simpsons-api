@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2005-09-28",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 352,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2936294.001/la-grande-malbouffe-the-heartbroke-kid",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Heartbroke_Kid",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Grande_Malbouffe",
     "simpsonspark": "https://simpsonspark.com/episodes/la_grande_malbouffe"

@@ -30,7 +30,8 @@
     {
       "language": "fr-FR",
       "date": "2009-11-06",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -41,6 +42,7 @@
   ],
   "overall_number": 434,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4049280.001/au-nom-du-grand-pere",
     "wikipedia": "https://en.wikipedia.org/wiki/In_the_Name_of_the_Grandfather",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Au_nom_du_grand-p%C3%A8re",
     "simpsonspark": "https://simpsonspark.com/episodes/au_nom_du_grand_pere"

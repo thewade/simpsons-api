@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-10-22",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 423,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4038090.001/l-echange",
     "wikipedia": "https://en.wikipedia.org/wiki/Double,_Double,_Boy_in_Trouble",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'%C3%89change_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/l_echange"

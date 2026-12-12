@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2010-10-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 447,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4302177.001/farces-et-agapes",
     "wikipedia": "https://en.wikipedia.org/wiki/Pranks_and_Greens",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Farces_et_agapes",
     "simpsonspark": "https://simpsonspark.com/episodes/farces_et_agapes"

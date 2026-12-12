@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-10-26",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 425,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4041942.001/souvenirs-dangereux",
     "wikipedia": "https://en.wikipedia.org/wiki/Dangerous_Curves_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Souvenirs_dangereux",
     "simpsonspark": "https://simpsonspark.com/episodes/souvenirs_dangereux"

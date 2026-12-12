@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1997-12-06",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 165,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_735389.001/la-montagne-en-folie",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mountain_of_Madness",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Montagne_en_folie",

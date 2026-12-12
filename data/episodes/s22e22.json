@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-01-01",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 486,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619667.001/la-peche-au-ned",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Ned-Liest_Catch",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_P%C3%AAche_au_Ned",
     "simpsonspark": "https://simpsonspark.com/episodes/la_peche_au_ned"

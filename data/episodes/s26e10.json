@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-05-26",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 562,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_724660.015/l-homme-qui-vint-pour-etre-le-diner",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Be_Dinner",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Homme_qui_vint_pour_%C3%AAtre_le_d%C3%AEner",
     "simpsonspark": "https://simpsonspark.com/episodes/l-homme-qui-vint-pour-etre-le-diner"

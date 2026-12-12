@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-24",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 529,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_709653.014/la-saga-de-carl",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Saga_of_Carl",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Saga_de_Carl",
     "simpsonspark": "https://simpsonspark.com/episodes/la-saga-de-carl"

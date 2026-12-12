@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2003-11-29",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 302,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2452479.001/homer-va-le-payer-barting-over",
     "wikipedia": "https://en.wikipedia.org/wiki/Barting_Over",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_va_le_payer",
     "simpsonspark": "https://simpsonspark.com/episodes/homer-va-le-payer"

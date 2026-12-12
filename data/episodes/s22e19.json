@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-30",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 483,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4620395.001/la-vraie-femme-de-gros-tony",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Real_Housewives_of_Fat_Tony",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Vraie_Femme_de_Gros_Tony",
     "simpsonspark": "https://simpsonspark.com/episodes/la_vraie_femme_de_gros_tony"

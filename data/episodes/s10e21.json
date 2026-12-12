@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2000-01-29",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 224,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1321631.001/l-amour-ne-s-achete-pas",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF17.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Monty_Can't_Buy_Me_Love",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'amour_ne_s'ach%C3%A8te_pas",

@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-11-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 431,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4045553.001/la-conquete-du-test",
     "wikipedia": "https://en.wikipedia.org/wiki/How_the_Test_Was_Won",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Conqu%C3%AAte_du_test",
     "simpsonspark": "https://simpsonspark.com/episodes/la_conquete_du_test"

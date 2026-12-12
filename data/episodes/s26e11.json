@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-06-02",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 563,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.016/le-nouvel-ami-de-bart",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_New_Friend",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Nouvel_Ami_de_Bart",
     "simpsonspark": "https://simpsonspark.com/episodes/bart-s-new-friend"

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2019-02-23",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 623,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_800741.013/grand-pere-tu-m-entends",
     "wikipedia": "https://en.wikipedia.org/wiki/Grampy_Can_Ya_Hear_Me",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Grand-p%C3%A8re,_tu_m'entends_%3F",
     "simpsonspark": "https://simpsonspark.com/episodes/grampy-can-ya-hear-me"

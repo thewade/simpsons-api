@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 467,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616024.001/bart-ball",
     "wikipedia": "https://en.wikipedia.org/wiki/MoneyBart",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart-ball",
     "simpsonspark": "https://simpsonspark.com/episodes/bart_ball"

@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-01-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 513,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.018/dan-le-bouclier",
     "wikipedia": "https://en.wikipedia.org/wiki/Penny-Wiseguys",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Dan_le_bouclier",
     "simpsonspark": "https://simpsonspark.com/episodes/dan-le-bouclier"

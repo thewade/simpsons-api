@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2011-02-06",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 460,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4396775.001/eolienne-et-cetace",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Squirt_and_the_Whale",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%89olienne_et_c%C3%A9tac%C3%A9",
     "simpsonspark": "https://simpsonspark.com/episodes/eolienne_et_cetace"

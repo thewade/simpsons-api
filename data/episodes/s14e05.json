@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2003-10-04",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 296,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2414466.001/reality-chaud-helter-shelter",
     "wikipedia": "https://en.wikipedia.org/wiki/Helter_Shelter_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Reality_chaud",
     "simpsonspark": "https://simpsonspark.com/episodes/reality-chaud"

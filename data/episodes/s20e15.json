@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-11-09",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 435,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4051741.001/mariage-en-sinistre",
     "wikipedia": "https://en.wikipedia.org/wiki/Wedding_for_Disaster",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mariage_en_sinistre",
     "simpsonspark": "https://simpsonspark.com/episodes/mariage_en_sinistre"

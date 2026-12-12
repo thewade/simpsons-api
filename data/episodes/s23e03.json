@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-09-21",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 489,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4797944.001/simpsons-horror-show-xxii",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXII",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XXII",
     "simpsonspark": "https://simpsonspark.com/episodes/simpson_horror_show_xxii"

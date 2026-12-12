@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-09-26",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 396,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3452227.001/l-equipe-des-nuls",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Boys_of_Bummer",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'%C3%89quipe_des_nuls",
     "simpsonspark": "https://simpsonspark.com/episodes/l_equipe_des_nuls"

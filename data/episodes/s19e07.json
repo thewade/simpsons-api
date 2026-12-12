@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-09-08",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 407,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3711255.001/maris-et-larmes",
     "wikipedia": "https://en.wikipedia.org/wiki/Husbands_and_Knives",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Maris_et_larmes",
     "simpsonspark": "https://simpsonspark.com/episodes/maris_et_larmes"

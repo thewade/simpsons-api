@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 526,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.016/pinaise-fiction",
     "wikipedia": "https://en.wikipedia.org/wiki/Pulpit_Friction",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pinaise_fiction",
     "simpsonspark": "https://simpsonspark.com/episodes/pinaise-fiction"

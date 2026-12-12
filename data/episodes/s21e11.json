@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2010-11-28",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 452,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4335907.001/million-dollar-ma-biche",
     "wikipedia": "https://en.wikipedia.org/wiki/Million_Dollar_Maybe",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Million_dollar_ma_biche",
     "simpsonspark": "https://simpsonspark.com/episodes/million_dollar_ma_biche"

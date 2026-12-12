@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-10-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 417,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3749329.001/apocalypse-cow",
     "wikipedia": "https://en.wikipedia.org/wiki/Apocalypse_Cow",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Trag%C3%A9die_bovine",
     "simpsonspark": "https://simpsonspark.com/episodes/tragedie_bovine"

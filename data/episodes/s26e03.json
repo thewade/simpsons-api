@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-04-28",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 555,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_720900.014/super-franchise-moi",
     "wikipedia": "https://en.wikipedia.org/wiki/Super_Franchise_Me",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Super_franchise-moi",
     "simpsonspark": "https://simpsonspark.com/episodes/super-franchise-moi"

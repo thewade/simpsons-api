@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-28",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 479,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619843.001/les-langues-du-scorpion",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Scorpion's_Tale",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Langues_du_scorpion",
     "simpsonspark": "https://simpsonspark.com/episodes/les_langues_du_scorpion"

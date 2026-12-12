@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-09-22",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 570,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.016/maman-bulldozer",
     "wikipedia": "https://en.wikipedia.org/wiki/Peeping_Mom",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Maman_Bulldozer",
     "simpsonspark": "https://simpsonspark.com/episodes/peeping-mom"

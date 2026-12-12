@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 514,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_706839.014/l-arbre-miraculeux",
     "wikipedia": "https://en.wikipedia.org/wiki/A_Tree_Grows_in_Springfield",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Arbre_miraculeux",
     "simpsonspark": "https://simpsonspark.com/episodes/l-arbre-miraculeux"

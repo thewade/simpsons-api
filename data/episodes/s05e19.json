@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1995-01-21",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 100,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_11400.001/un-ennemi-tres-cher",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Sweet_Seymour_Skinner's_Baadasssss_Song",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_ennemi_tr%C3%A8s_cher",

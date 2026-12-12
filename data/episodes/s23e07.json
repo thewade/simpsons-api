@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-09-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 493,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4801209.001/homer-homme-d-affaires",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Man_in_the_Blue_Flannel_Pants",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_homme_d'affaires",
     "simpsonspark": "https://simpsonspark.com/episodes/homer_homme_d_affaires"

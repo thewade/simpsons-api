@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-19",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 466,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4615080.001/drole-d-heritage",
     "wikipedia": "https://en.wikipedia.org/wiki/Loan-a_Lisa",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Dr%C3%B4le_d'h%C3%A9ritage",
     "simpsonspark": "https://simpsonspark.com/episodes/drole_d_heritage"

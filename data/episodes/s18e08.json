@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-09-12",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 386,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3440693.001/mon-meilleur-ennemi",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Haw-Hawed_Couple",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mon_meilleur_ennemi_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/mon_meilleur_ennemi"

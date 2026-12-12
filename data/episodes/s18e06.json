@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-09-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 384,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3437178.001/moe-nia-lisa",
     "wikipedia": "https://en.wikipedia.org/wiki/Moe'N'a_Lisa",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Moe_nia_Lisa",
     "simpsonspark": "https://simpsonspark.com/episodes/moe_nia_lisa"

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-09-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 403,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3716187.001/le-cow-boy-des-rues",
     "wikipedia": "https://en.wikipedia.org/wiki/Midnight_Towboy",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Cow-boy_des_rues",
     "simpsonspark": "https://simpsonspark.com/episodes/le_cowboy_des_rues"

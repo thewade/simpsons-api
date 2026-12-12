@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2001-09-24",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 258,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1818480.003/l-orgueil-du-puma",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF05.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Pokey_Mom",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Orgueil_du_puma",

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1995-09-23",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 110,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_139563.001/la-petite-amie-de-bart",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Girlfriend",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Petite_Amie_de_Bart",

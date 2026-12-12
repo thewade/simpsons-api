@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 477,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618276.001/le-bleu-et-le-gris",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Blue_and_the_Gray_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Bleu_et_le_Gris",
     "simpsonspark": "https://simpsonspark.com/episodes/le_bleu_et_le_gris"

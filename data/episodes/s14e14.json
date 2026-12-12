@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2003-12-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 305,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2467883.001/le-depute-krusty",
     "wikipedia": "https://en.wikipedia.org/wiki/Mr._Spritz_Goes_to_Washington",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_D%C3%A9put%C3%A9_Krusty",
     "simpsonspark": "https://simpsonspark.com/episodes/le-dput-krusty"

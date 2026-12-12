@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-05-05",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 557,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_721810.014/fric-frack",
     "wikipedia": "https://en.wikipedia.org/wiki/Opposites_A-Frack",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fric-frack",
     "simpsonspark": "https://simpsonspark.com/episodes/opposites-a-frack"

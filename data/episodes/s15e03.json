@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-09-11",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 316,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2655964.001/sois-belle-et-tais-toi-the-president-wore-perls",
     "wikipedia": "https://en.wikipedia.org/wiki/The_President_Wore_Pearls",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sois_belle_et_tais-toi_!_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/sois-belle-et-tais-toi"

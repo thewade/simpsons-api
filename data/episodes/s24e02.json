@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-01-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 510,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.015/simpson-horror-show-xxiii",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXIII",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XXIII",
     "simpsonspark": "https://simpsonspark.com/episodes/simpson-horror-show-xxiii"

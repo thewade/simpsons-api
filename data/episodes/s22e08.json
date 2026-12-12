@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-22",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 472,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616922.001/la-bataille-de-noel",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Fight_Before_Christmas_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Bataille_de_No%C3%ABl",
     "simpsonspark": "https://simpsonspark.com/episodes/la_bataille_de_noel"

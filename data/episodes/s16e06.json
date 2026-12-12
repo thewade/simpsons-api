@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2005-09-12",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 341,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2924841.001/papy-fait-de-la-contrebande",
     "wikipedia": "https://en.wikipedia.org/wiki/Midnight_Rx",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Papy_fait_de_la_contrebande",
     "simpsonspark": "https://simpsonspark.com/episodes/papy_fait_de_la_contrebande"

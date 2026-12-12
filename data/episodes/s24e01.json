@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-01-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 509,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.014/a-la-recherche-de-l-ex",
     "wikipedia": "https://en.wikipedia.org/wiki/Moonshine_River",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_la_recherche_de_l'ex",
     "simpsonspark": "https://simpsonspark.com/episodes/a-la-recherche-de-l-ex"

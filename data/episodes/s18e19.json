@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-09-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 397,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3453002.001/escroc-a-grande-echelle",
     "wikipedia": "https://en.wikipedia.org/wiki/Crook_and_Ladder",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Escroc_%C3%A0_grande_%C3%A9chelle",
     "simpsonspark": "https://simpsonspark.com/episodes/escroc_a_grande_echelle"

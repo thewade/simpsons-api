@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-10-02",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 496,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4806478.001/politiquement-inepte",
     "wikipedia": "https://en.wikipedia.org/wiki/Politically_Inept,_with_Homer_Simpson",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Politiquement_inepte",
     "simpsonspark": "https://simpsonspark.com/episodes/politiquement_inepte"

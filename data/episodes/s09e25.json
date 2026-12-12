@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1999-02-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 203,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1058852.001/cheri-fais-moi-peur",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Natural_Born_Kissers",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ch%C3%A9ri,_fais-moi_peur_(Les_Simpson)",

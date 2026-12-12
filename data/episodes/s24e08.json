@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 516,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_706839.016/nom-d-un-chien",
     "wikipedia": "https://en.wikipedia.org/wiki/To_Cur_with_Love",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Nom_d'un_chien",
     "simpsonspark": "https://simpsonspark.com/episodes/nom-d-un-chien"

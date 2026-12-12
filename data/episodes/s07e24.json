@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "1997-06-21",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 152,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_615746.001/homer-le-rocker",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F21.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homerpalooza",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_le_rocker",

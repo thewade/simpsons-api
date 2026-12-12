@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1997-11-01",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 154,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_712157.001/the-simpson-horror-show-7",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_VII",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_VII",

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-09-15",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 411,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3721074.001/les-annees-90",
     "wikipedia": "https://en.wikipedia.org/wiki/That_'90s_Show_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Ann%C3%A9es_90_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/les_annees_90"

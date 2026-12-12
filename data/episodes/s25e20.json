@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-06-02",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 550,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.014/embrique-moi",
     "wikipedia": "https://en.wikipedia.org/wiki/Brick_Like_Me",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Embrique-moi",
     "simpsonspark": "https://simpsonspark.com/episodes/brick-like-me"

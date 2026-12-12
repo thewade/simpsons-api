@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1995-02-11",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 102,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_20614.001/l-amoureux-de-grand-mere",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F21.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lady_Bouvier's_Lover",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Amoureux_de_Grand-M%C3%A8re",

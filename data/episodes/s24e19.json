@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 527,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.017/whisky-bizness",
     "wikipedia": "https://en.wikipedia.org/wiki/Whiskey_Business",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Whisky_Bizness",
     "simpsonspark": "https://simpsonspark.com/episodes/whisky-bizness"

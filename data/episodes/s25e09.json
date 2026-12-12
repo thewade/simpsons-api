@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-03-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 539,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_715153.021/piratez-cet-episode",
     "wikipedia": "https://en.wikipedia.org/wiki/Steal_This_Episode",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Piratez_cet_%C3%A9pisode",
     "simpsonspark": "https://simpsonspark.com/episodes/steal-this-episode"

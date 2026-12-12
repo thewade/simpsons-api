@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-09-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 392,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3444835.001/la-chorale-des-pequenots",
     "wikipedia": "https://en.wikipedia.org/wiki/Yokel_Chords",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Chorale_des_p%C3%A9quenots",
     "simpsonspark": "https://simpsonspark.com/episodes/la_chorale_des_pequenots"

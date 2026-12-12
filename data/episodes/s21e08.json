@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2010-10-24",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 449,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4315462.001/le-frere-de-bart",
     "wikipedia": "https://en.wikipedia.org/wiki/O_Brother,_Where_Bart_Thou%3F",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Fr%C3%A8re_de_Bart",
     "simpsonspark": "https://simpsonspark.com/episodes/le_frere_de_bart"

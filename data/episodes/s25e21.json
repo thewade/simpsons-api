@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-06-02",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 551,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.015/la-fete-de-quartier",
     "wikipedia": "https://en.wikipedia.org/wiki/Pay_Pal_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_F%C3%AAte_de_quartier",
     "simpsonspark": "https://simpsonspark.com/episodes/pay-pal"

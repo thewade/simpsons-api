@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 528,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.018/un-talent-cache",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Fabulous_Faker_Boy",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_talent_cach%C3%A9",
     "simpsonspark": "https://simpsonspark.com/episodes/un-talent-cache"

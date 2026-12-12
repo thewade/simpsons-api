@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2003-10-25",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 299,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2428680.001/pour-l-amour-de-lisa",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Dad_Who_Knew_Too_Little",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pour_l'amour_de_Lisa",
     "simpsonspark": "https://simpsonspark.com/episodes/pour-l-amour-de-lisa"

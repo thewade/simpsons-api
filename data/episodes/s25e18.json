@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-04-07",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 548,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_718039.015/le-futur-avenir",
     "wikipedia": "https://en.wikipedia.org/wiki/Days_of_Future_Future",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Futur_Avenir",
     "simpsonspark": "https://simpsonspark.com/episodes/days-of-future-future"

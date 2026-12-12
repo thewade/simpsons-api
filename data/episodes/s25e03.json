@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-03-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 533,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_710701.015/4-regrets-et-un-enterrement",
     "wikipedia": "https://en.wikipedia.org/wiki/Four_Regrettings_and_a_Funeral",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Quatre_regrets_et_un_enterrement",
     "simpsonspark": "https://simpsonspark.com/episodes/four-regrettings-and-a-funeral"

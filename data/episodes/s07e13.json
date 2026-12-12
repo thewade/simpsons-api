@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1997-03-01",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 141,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_532080.001/deux-mauvais-voisins",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Two_Bad_Neighbors",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Deux_mauvais_voisins",

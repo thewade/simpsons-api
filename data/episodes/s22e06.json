@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-21",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 470,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616277.001/ce-fou-d-monty",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Fool_Monty",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ce_fou_d'Monty",
     "simpsonspark": "https://simpsonspark.com/episodes/ce_fou_d_monty"

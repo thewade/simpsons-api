@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "1997-04-12",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 147,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_564375.001/un-poisson-nomme-selma",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/A_Fish_Called_Selma",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_poisson_nomm%C3%A9_Selma",

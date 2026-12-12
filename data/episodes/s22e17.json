@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-29",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 481,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618787.001/l-amour-a-couper-le-souffle",
     "wikipedia": "https://en.wikipedia.org/wiki/Love_Is_a_Many_Strangled_Thing",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Amour_%C3%A0_couper_le_souffle",
     "simpsonspark": "https://simpsonspark.com/episodes/l_amour_a_couper_le_souffle"

@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 518,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_706839.018/un-test-avant-d-essayer",
     "wikipedia": "https://en.wikipedia.org/wiki/A_Test_Before_Trying",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_test_avant_d'essayer",
     "simpsonspark": "https://simpsonspark.com/episodes/un-test-avant-d-essayer"

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2001-09-13",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 255,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1803853.003/les-escrocs",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Money_Caper",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Escrocs",

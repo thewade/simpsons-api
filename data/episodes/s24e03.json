@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-01-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 511,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.016/naitre-ou-ne-pas-naitre",
     "wikipedia": "https://en.wikipedia.org/wiki/Adventures_in_Baby-Getting",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Na%C3%AEtre_ou_ne_pas_na%C3%AEtre_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/naitre-ou-ne-pas-naitre"

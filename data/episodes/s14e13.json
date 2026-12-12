@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2003-12-13",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 304,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2461986.001/le-peche-de-ned",
     "wikipedia": "https://en.wikipedia.org/wiki/A_Star_Is_Born_Again",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_P%C3%A9ch%C3%A9_de_Ned",
     "simpsonspark": "https://simpsonspark.com/episodes/le-pch-de-ned"

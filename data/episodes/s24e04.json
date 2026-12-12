@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-01-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 512,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.017/gone-papi-gone",
     "wikipedia": "https://en.wikipedia.org/wiki/Gone_Abie_Gone",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Gone_Papi_Gone",
     "simpsonspark": "https://simpsonspark.com/episodes/gone-papi-gone"

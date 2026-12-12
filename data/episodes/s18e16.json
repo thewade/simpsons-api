@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-09-24",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 394,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3448706.001/homerazzi",
     "wikipedia": "https://en.wikipedia.org/wiki/Homerazzi",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homerazzi",
     "simpsonspark": "https://simpsonspark.com/episodes/homerazzi"

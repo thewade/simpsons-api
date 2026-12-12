@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 520,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.015/les-aleas-de-l-amour",
     "wikipedia": "https://en.wikipedia.org/wiki/Love_Is_a_Many-Splintered_Thing",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Al%C3%A9as_de_l'amour",
     "simpsonspark": "https://simpsonspark.com/episodes/les-aleas-de-l-amour"

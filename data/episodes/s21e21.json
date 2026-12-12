@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2011-02-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 462,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4405992.001/le-mot-de-moe",
     "wikipedia": "https://en.wikipedia.org/wiki/Moe_Letter_Blues",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Mot_de_Moe",
     "simpsonspark": "https://simpsonspark.com/episodes/le-mot-de-moe"

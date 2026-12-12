@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2011-01-23",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 458,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4375437.001/a-tyran-tyran-et-demi",
     "wikipedia": "https://en.wikipedia.org/wiki/American_History_X-cellent",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_tyran,_tyran_et_demi",
     "simpsonspark": "https://simpsonspark.com/episodes/a-tyran-tyran-et-demi"

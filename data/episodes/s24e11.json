@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 519,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.014/a-tuteur-tuteur-ennemi",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Changing_of_the_Guardian",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_tuteur-tuteur_ennemi",
     "simpsonspark": "https://simpsonspark.com/episodes/a-tuteur-tuteur-ennemi"

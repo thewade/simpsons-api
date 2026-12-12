@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2019-04-06",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 635,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_812168.015/lisa-a-le-blues",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Gets_the_Blues",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_a_le_blues",
     "simpsonspark": "https://simpsonspark.com/episodes/lisa-a-le-blues"

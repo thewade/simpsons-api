@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-09-14",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 388,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3444626.001/les-aqua-tics",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Wife_Aquatic",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Aqua-tics",
     "simpsonspark": "https://simpsonspark.com/episodes/les_aqua_tics"

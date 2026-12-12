@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-04-07",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 547,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_718039.014/luca",
     "wikipedia": "https://en.wikipedia.org/wiki/Luca$",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Luca$",
     "simpsonspark": "https://simpsonspark.com/episodes/lucadollars"

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2002-09-25",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 273,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2124779.001/aphrodite-burns",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/A_Hunka_Hunka_Burns_in_Love",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Aphrodite_Burns",

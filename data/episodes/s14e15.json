@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2003-12-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 306,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2470382.001/homer-patron-de-la-centrale",
     "wikipedia": "https://en.wikipedia.org/wiki/C.E.D'oh",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_patron_de_la_centrale",
     "simpsonspark": "https://www.simpsonspark.com/episodes/homer-patron-de-la-centrale"

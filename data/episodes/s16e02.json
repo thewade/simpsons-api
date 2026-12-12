@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2005-09-06",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 337,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2917768.001/tous-les-gouts-sont-permis",
     "wikipedia": "https://en.wikipedia.org/wiki/All's_Fair_in_Oven_War",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tous_les_go%C3%BBts_sont_permis",
     "simpsonspark": "https://simpsonspark.com/episodes/tous_les_gouts_sont_permis"

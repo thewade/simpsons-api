@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2004-12-25",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 320,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2731305.001/pere-noel-sans-frontieres",
     "wikipedia": "https://en.wikipedia.org/wiki/'Tis_the_Fifteenth_Season",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/P%C3%A8re_No%C3%ABl_sans_fronti%C3%A8res",
     "simpsonspark": "https://simpsonspark.com/episodes/pere_noel_sans_frontieres"

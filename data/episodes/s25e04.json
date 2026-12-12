@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-03-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 534,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_710701.016/on-ne-vit-qu-une-fois",
     "wikipedia": "https://en.wikipedia.org/wiki/YOLO_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/On_ne_vit_qu'une_fois_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/yolo"

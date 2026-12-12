@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-12-18",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 330,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2728078.001/klingon-j-arrive-my-big-fat-geek-wedding",
     "wikipedia": "https://en.wikipedia.org/wiki/My_Big_Fat_Geek_Wedding",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Klingon,_j'arrive",
     "simpsonspark": "https://simpsonspark.com/episodes/klingon_j_arrive"

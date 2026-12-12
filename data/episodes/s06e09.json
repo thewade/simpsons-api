@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1995-10-07",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 112,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_150118.001/pervers-homer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Badman",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pervers_Homer",

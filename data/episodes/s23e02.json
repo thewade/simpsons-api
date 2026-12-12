@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-09-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 488,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4796606.001/l-important-c-est-les-roosevelt",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Stops_to_Smell_the_Roosevelts",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'important,_c'est_les_Roosevelt",
     "simpsonspark": "https://simpsonspark.com/episodes/l-important-c-est-les-roosevelt"

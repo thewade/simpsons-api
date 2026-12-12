@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1997-11-08",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 158,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_714833.001/bart-chez-les-dames",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_After_Dark",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_chez_les_dames",

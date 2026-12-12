@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-03-24",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 543,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_716104.016/l-homme-qui-en-voulait-trop",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Man_Who_Grew_Too_Much",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Homme_qui_en_voulait_trop",
     "simpsonspark": "https://simpsonspark.com/episodes/l-homme-qui-en-voulait-trop"

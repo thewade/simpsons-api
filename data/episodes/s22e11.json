@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-26",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 475,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618187.001/moe-n-en-loupe-pas-une",
     "wikipedia": "https://en.wikipedia.org/wiki/Flaming_Moe",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Moe_n'en_loupe_pas_une",
     "simpsonspark": "https://simpsonspark.com/episodes/moe_n_en_loupe_pas_une"

@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2002-11-30",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 277,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2164343.001/la-chasse-au-sucre-sweets-and-sour-marge",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/DABF03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Sweets_and_Sour_Marge",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Chasse_au_sucre",

@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2000-01-15",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 222,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1309710.001/le-chef-d-oeuvre-d-homer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mom_and_Pop_Art",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Chef-d'%C5%93uvre_d'Homer",

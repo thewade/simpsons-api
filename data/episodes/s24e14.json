@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 522,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.017/charmeur-grand-pere",
     "wikipedia": "https://en.wikipedia.org/wiki/Gorgeous_Grampa",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Charmeur_grand-p%C3%A8re",
     "simpsonspark": "https://simpsonspark.com/episodes/charmeur-grand-pere"

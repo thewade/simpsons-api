@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-09-07",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 383,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3443611.001/homer-s-engage",
     "wikipedia": "https://en.wikipedia.org/wiki/G.I._(Annoyed_Grunt)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_s'engage",
     "simpsonspark": "https://simpsonspark.com/episodes/homer_s_engage"

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1995-11-04",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 116,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_168876.001/et-avec-maggie-ca-fait-trois",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/And_Maggie_Makes_Three",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Et_avec_Maggie_%C3%A7a_fait_trois",

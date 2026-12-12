@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2019-04-13",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 639,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_815152.015/l-echelle-de-flanders",
     "wikipedia": "https://en.wikipedia.org/wiki/Flanders'_Ladder",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'%C3%89chelle_de_Flanders",
     "simpsonspark": "https://simpsonspark.com/episodes/l-echelle-de-flanders"

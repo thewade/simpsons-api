@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-09-24",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 490,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4798457.001/remplacable",
     "wikipedia": "https://en.wikipedia.org/wiki/Replaceable_You",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Rempla%C3%A7able",
     "simpsonspark": "https://simpsonspark.com/episodes/remplacable"

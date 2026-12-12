@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-11-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 331,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2699899.001/attrapez-nous-si-vous-pouvez",
     "wikipedia": "https://en.wikipedia.org/wiki/Catch_'em_if_You_Can",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Attrapez-nous_si_vous_pouvez",
     "simpsonspark": "https://simpsonspark.com/episodes/attrapez_nous_si_vous_pouvez"

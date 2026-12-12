@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1997-02-08",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 136,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_517647.001/la-mere-d-homer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mother_Simpson",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_M%C3%A8re_d'Homer",

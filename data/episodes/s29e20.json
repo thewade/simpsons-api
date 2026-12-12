@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2019-04-13",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 638,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_815152.014/a-la-sante-des-danois",
     "wikipedia": "https://en.wikipedia.org/wiki/Throw_Grampa_from_the_Dane",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_la_sant%C3%A9_des_Danois",
     "simpsonspark": "https://simpsonspark.com/episodes/trow-grampa-from-the-dane"

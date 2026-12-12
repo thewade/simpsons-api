@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-02-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 524,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.014/super-zero-dark",
     "wikipedia": "https://en.wikipedia.org/wiki/Dark_Knight_Court",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Super_Z%C3%A9ro_(Les_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/super-zero"

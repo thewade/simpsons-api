@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-09-02",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 402,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3710649.001/le-barbier-de-springfield",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Homer_of_Seville",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Barbier_de_Springfield",
     "simpsonspark": "https://simpsonspark.com/episodes/le_barbier_de_springfield"

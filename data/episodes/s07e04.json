@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1997-01-11",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 132,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_498161.001/bart-vend-son-ame",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Sells_His_Soul",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_vend_son_%C3%A2me",

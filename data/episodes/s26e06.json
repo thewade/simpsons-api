@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-05-05",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 558,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_721810.015/simpsorama",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpsorama",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpsorama_(%C3%A9pisode_des_Simpson)",
     "simpsonspark": "https://simpsonspark.com/episodes/simpsorama"

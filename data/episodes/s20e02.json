@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-10-21",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 422,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4036898.001/fiston-perdu",
     "wikipedia": "https://en.wikipedia.org/wiki/Lost_Verizon",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fiston_perdu",
     "simpsonspark": "https://simpsonspark.com/episodes/fiston_perdu"

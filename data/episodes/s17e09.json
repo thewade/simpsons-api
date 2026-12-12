@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2006-12-24",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 365,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3246186.001/histoires-de-noel",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpsons_Christmas_Stories",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Histoires_de_No%C3%ABl",
     "simpsonspark": "https://simpsonspark.com/episodes/histoires_de_noel"

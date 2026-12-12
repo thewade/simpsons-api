@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-11-16",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 439,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4056296.001/une-adresse-chic",
     "wikipedia": "https://en.wikipedia.org/wiki/Waverly_Hills,_9-0-2-1-D'oh",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_adresse_chic",
     "simpsonspark": "https://simpsonspark.com/episodes/une_adresse_chic"

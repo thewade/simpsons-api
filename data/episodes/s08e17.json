@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1998-01-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 170,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_765750.001/a-bas-la-baby-sitter",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/My_Sister,_My_Sitter",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_bas_la_baby-sitter_!",

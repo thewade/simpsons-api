@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-11-13",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 325,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2703438.001/un-gros-soul-des-gros-sous",
     "wikipedia": "https://en.wikipedia.org/wiki/Milhouse_Doesn't_Live_Here_Anymore",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_gros_so%C3%BBl,_des_gros_sous",
     "simpsonspark": "https://simpsonspark.com/episodes/un_gros_soul_des_gros_sous"

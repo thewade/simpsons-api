@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2019-02-23",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 624,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_800741.014/la-maire-est-bleue",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Old_Blue_Mayor_She_Ain't_What_She_Used_to_Be",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Maire_est_bleue",
     "simpsonspark": "https://simpsonspark.com/episodes/the-old-blue-mayor-she-ain-t-what-she-used-to-be"

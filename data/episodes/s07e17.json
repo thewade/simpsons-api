@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "1997-04-05",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 145,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_558615.001/homer-fait-son-smithers",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F14.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Smithers",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_fait_son_Smithers",

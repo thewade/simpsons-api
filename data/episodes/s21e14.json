@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2010-12-19",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 455,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4352279.001/elementaire-mon-cher-simpson",
     "wikipedia": "https://en.wikipedia.org/wiki/Postcards_from_the_Wedge",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9mentaire,_mon_cher_Simpson",
     "simpsonspark": "https://simpsonspark.com/episodes/elementaire_mon_cher_simpson"

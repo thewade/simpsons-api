@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-09-19",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 415,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3725358.001/une-histoire-fumeuse",
     "wikipedia": "https://en.wikipedia.org/wiki/Smoke_on_the_Daughter",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_histoire_fumeuse",
     "simpsonspark": "https://simpsonspark.com/episodes/une_histoire_fumeuse"

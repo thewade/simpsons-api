@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-11-20",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 326,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2712805.001/quel-gros-q-i",
     "wikipedia": "https://en.wikipedia.org/wiki/Smart_&_Smarter",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Quel_gros_Q.I._!",
     "simpsonspark": "https://simpsonspark.com/episodes/quel_gros_qi"

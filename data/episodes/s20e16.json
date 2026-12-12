@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-11-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 436,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4052730.001/mini-minette-maya-moe",
     "wikipedia": "https://en.wikipedia.org/wiki/Eeny_Teeny_Maya_Moe",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mini_Minette_Maya_Moe",
     "simpsonspark": "https://simpsonspark.com/episodes/mini_minette_maya_moe"

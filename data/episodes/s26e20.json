@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-09-29",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 572,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_759746.015/les-vieux-coucous",
     "wikipedia": "https://en.wikipedia.org/wiki/Let's_Go_Fly_a_Coot",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Vieux_Coucous",
     "simpsonspark": "https://simpsonspark.com/episodes/let-s-go-fly-a-coot"

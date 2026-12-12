@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2011-12-28",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 478,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619822.001/papa-furax-le-film",
     "wikipedia": "https://en.wikipedia.org/wiki/Angry_Dad:_The_Movie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Papa_furax_:_le_film",
     "simpsonspark": "https://simpsonspark.com/episodes/papa_furax_le_film"

@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2007-10-01",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 399,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3453808.001/24-minutes",
     "wikipedia": "https://en.wikipedia.org/wiki/24_Minutes",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/24_Minutes",
     "simpsonspark": "https://simpsonspark.com/episodes/24_minutes"

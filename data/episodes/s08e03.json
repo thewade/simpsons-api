@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "1997-10-11",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 156,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_696321.001/le-roi-du-ring",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Homer_They_Fall",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Roi_du_ring",

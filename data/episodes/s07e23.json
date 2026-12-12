@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "1997-06-14",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 151,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_610850.001/j-y-suis-j-y-reste",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Much_Apu_About_Nothing",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/J'y_suis,_j'y_reste_(Les_Simpson)",

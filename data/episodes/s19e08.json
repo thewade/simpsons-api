@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-09-09",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 408,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3714282.001/funerailles-pour-un-felon",
     "wikipedia": "https://en.wikipedia.org/wiki/Funeral_for_a_Fiend",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fun%C3%A9railles_pour_un_f%C3%A9lon",
     "simpsonspark": "https://simpsonspark.com/episodes/funerailles_pour_un_felon"

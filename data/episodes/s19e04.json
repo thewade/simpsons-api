@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2008-09-04",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 404,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3715042.001/la-marge-et-le-prisonnier",
     "wikipedia": "https://en.wikipedia.org/wiki/I_Don't_Wanna_Know_Why_the_Caged_Bird_Sings",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Marge_et_le_Prisonnier",
     "simpsonspark": "https://simpsonspark.com/episodes/marge_et_le_prisonnier"

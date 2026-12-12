@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-11-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 327,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2714251.001/coup-de-poker",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Ziff_Who_Came_to_Dinner",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Coup_de_poker",
     "simpsonspark": "https://simpsonspark.com/episodes/coup_de_poker"

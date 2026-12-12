@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-10-03",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 497,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4806960.001/le-rest-oh-social",
     "wikipedia": "https://en.wikipedia.org/wiki/The_D'oh-cial_Network",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Rest'oh_social",
     "simpsonspark": "https://simpsonspark.com/episodes/le_rest_oh_social"

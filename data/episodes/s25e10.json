@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-03-17",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 540,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_715153.022/le-mariage-du-blob",
     "wikipedia": "https://en.wikipedia.org/wiki/Married_to_the_Blob",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Mariage_du_blob",
     "simpsonspark": "https://simpsonspark.com/episodes/married-to-the-blob"

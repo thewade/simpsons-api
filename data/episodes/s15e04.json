@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2004-09-18",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 317,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2659437.001/homer-rentre-dans-la-reine",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Regina_Monologues",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_rentre_dans_la_reine",
     "simpsonspark": "https://simpsonspark.com/episodes/homer_rentre_dans_la_reine"

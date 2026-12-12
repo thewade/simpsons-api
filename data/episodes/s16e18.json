@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2005-09-29",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 353,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2937027.001/frusty-chasseur-de-talents-a-star-is-torn",
     "wikipedia": "https://en.wikipedia.org/wiki/A_Star_Is_Torn",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Krusty_chasseur_de_talents",
     "simpsonspark": "https://simpsonspark.com/episodes/krusty_chasseur_de_talents"

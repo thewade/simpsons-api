@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-11-02",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 430,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4044874.001/prenez-ma-vie-je-vous-en-prie",
     "wikipedia": "https://en.wikipedia.org/wiki/Take_My_Life,_Please",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Prenez_ma_vie,_je_vous_en_prie",
     "simpsonspark": "https://simpsonspark.com/episodes/prenez-ma-vie-je-vous-en-prie"

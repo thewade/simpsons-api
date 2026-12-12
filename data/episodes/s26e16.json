@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-09-22",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 568,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.015/police-du-ciel",
     "wikipedia": "https://en.wikipedia.org/wiki/Sky_Police",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Police_du_ciel",
     "simpsonspark": "https://simpsonspark.com/episodes/sky-police"

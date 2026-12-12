@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2000-03-04",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 226,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1346827.001/le-pire-du-soleil-levant",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Thirty_Minutes_over_Tokyo",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Pire_du_Soleil-Levant",

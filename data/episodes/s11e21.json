@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2000-11-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -34,6 +35,7 @@
   ],
   "overall_number": 247,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1563807.001/marge-folies-it-s-a-mad-mad-mad-mad-marge",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/It's_a_Mad,_Mad,_Mad,_Mad_Marge",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marge_Folies",

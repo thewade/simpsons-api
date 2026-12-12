@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2006-12-29",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 378,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3253064.001/les-experts-ami-ami",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_and_Homer_Turn_a_Couple_Play",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Experts_ami-ami",
     "simpsonspark": "https://simpsonspark.com/episodes/les_experts_ami_ami"

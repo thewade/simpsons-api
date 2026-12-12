@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2010-11-07",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 450,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4323137.001/une-lecon-de-vie",
     "wikipedia": "https://en.wikipedia.org/wiki/Thursdays_with_Abie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_le%C3%A7on_de_vie",
     "simpsonspark": "https://simpsonspark.com/episodes/une_lecon_de_vie"

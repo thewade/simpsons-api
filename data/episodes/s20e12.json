@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2009-11-04",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 432,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4046782.001/le-malheur-est-dans-le-pret",
     "wikipedia": "https://en.wikipedia.org/wiki/No_Loan_Again,_Naturally",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_malheur_est_dans_le_pr%C3%AAt",
     "simpsonspark": "https://simpsonspark.com/episodes/le_malheur_est_dans_le_pret"

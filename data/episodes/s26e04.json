@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-04-28",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 556,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_720900.015/simpson-horror-show-xxv",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXV",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XXV",
     "simpsonspark": "https://simpsonspark.com/episodes/simpson-horror-show-xxv"

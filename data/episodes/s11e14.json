@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2000-10-10",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 240,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1542252.001/adieu-maude-alone-again-natura-diddly",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Alone_Again,_Natura-Diddily",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Adieu_Maude",

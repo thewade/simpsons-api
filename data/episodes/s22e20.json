@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2012-01-01",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -29,6 +30,7 @@
   ],
   "overall_number": 484,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619664.001/homer-aux-mains-d-argent",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Scissorhands",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_aux_mains_d'argent",
     "simpsonspark": "https://simpsonspark.com/episodes/homer_aux_mains_d_argent"

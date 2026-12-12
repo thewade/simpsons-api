@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2018-03-31",
-      "country": "FR"
+      "country": "FR",
+      "network": "W9"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 546,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_717106.016/joue-pas-les-arbitres",
     "wikipedia": "https://en.wikipedia.org/wiki/You_Don't_Have_to_Live_Like_a_Referee",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Joue_pas_les_arbitres",
     "simpsonspark": "https://simpsonspark.com/episodes/you-don-t-have-to-live-like-a-referee"

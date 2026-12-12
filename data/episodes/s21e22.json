@@ -24,7 +24,8 @@
     {
       "language": "fr-FR",
       "date": "2011-02-27",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -35,6 +36,7 @@
   ],
   "overall_number": 463,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4410304.001/mon-voisin-le-bob",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Bob_Next_Door",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mon_voisin_le_Bob",
     "simpsonspark": "https://simpsonspark.com/episodes/mon_voisin_le_bob"
