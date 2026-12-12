@@ -17,6 +17,12 @@
     },
     {
       "language": "fr-FR",
+      "date": "1999-12-31",
+      "country": "BE",
+      "network": "Club RTL"
+    },
+    {
+      "language": "fr-FR",
       "date": "2000-03-04",
       "country": "FR"
     },
