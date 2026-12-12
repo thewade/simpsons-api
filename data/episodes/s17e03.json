@@ -18,7 +18,8 @@
     {
       "language": "fr-FR",
       "date": "2006-09-24",
-      "country": "FR"
+      "country": "FR",
+      "network": "Canal+"
     },
     {
       "language": "fr-CA",
@@ -28,6 +29,7 @@
   ],
   "overall_number": 359,
   "links": {
+    "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3181255.001/serial-piegeurs",
     "wikipedia": "https://en.wikipedia.org/wiki/Milhouse_of_Sand_and_Fog",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Serial_pi%C3%A9geurs",
     "simpsonspark": "https://simpsonspark.com/episodes/serial_piegeurs"
