@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF07.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Wild_Barts_Can't_Be_Broken",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sbartacus"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sbartacus",
+    "simpsonspark": "https://simpsonspark.com/episodes/sbartacus"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Brother's_Little_Helper",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Pilule_qui_rend_sage"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Pilule_qui_rend_sage",
+    "simpsonspark": "https://simpsonspark.com/episodes/la-pilule-qui-rend-sage"
   },
   "streaming": {
     "disney_plus": {

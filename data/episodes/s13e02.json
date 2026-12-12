@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Parent_Rap",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_parents_trinquent"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_parents_trinquent",
+    "simpsonspark": "https://simpsonspark.com/episodes/les-parents-trinquent"
   },
   "streaming": {
     "disney_plus": {

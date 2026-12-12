@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Money_Caper",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Escrocs"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Escrocs",
+    "simpsonspark": "https://simpsonspark.com/episodes/les-escrocs"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Gets_Famous",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_devient_c%C3%A9l%C3%A8bre"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_devient_c%C3%A9l%C3%A8bre",
+    "simpsonspark": "https://simpsonspark.com/episodes/bart_devient_celebre"
   },
   "streaming": {
     "disney_plus": {

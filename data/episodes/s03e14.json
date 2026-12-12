@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F12.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_the_Greek",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Enfer_du_jeu_(Les_Simpson,_saison_3)"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Enfer_du_jeu_(Les_Simpson,_saison_3)",
+    "simpsonspark": "https://simpsonspark.com/episodes/l-enfer-du-jeu"
   },
   "streaming": {
     "disney_plus": {

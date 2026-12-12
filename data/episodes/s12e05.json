@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_vs._Dignity",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Dignit%C3%A9_d'Homer"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Dignit%C3%A9_d'Homer",
+    "simpsonspark": "https://simpsonspark.com/episodes/la-dignit-d-homer"
   },
   "streaming": {
     "disney_plus": {

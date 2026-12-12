@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F08.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Sideshow_Bob's_Last_Gleaming",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bombinette_Bob"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bombinette_Bob",
+    "simpsonspark": "https://simpsonspark.com/episodes/bombinette_bob"
   },
   "streaming": {
     "disney_plus": {

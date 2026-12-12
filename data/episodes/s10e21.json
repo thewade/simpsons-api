@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF17.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Monty_Can't_Buy_Me_Love",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'amour_ne_s'ach%C3%A8te_pas"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'amour_ne_s'ach%C3%A8te_pas",
+    "simpsonspark": "https://simpsonspark.com/episodes/l-amour-ne-s-achte-pas"
   },
   "streaming": {
     "disney_plus": {

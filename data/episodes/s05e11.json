@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Vigilante",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Erreur_sur_la_ville"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Erreur_sur_la_ville",
+    "simpsonspark": "https://simpsonspark.com/episodes/erreur_sur_la_ville"
   },
   "streaming": {
     "disney_plus": {

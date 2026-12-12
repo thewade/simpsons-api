@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_After_Dark",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_chez_les_dames"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_chez_les_dames",
+    "simpsonspark": "https://simpsonspark.com/episodes/bart_chez_les_dames"
   },
   "streaming": {
     "disney_plus": {

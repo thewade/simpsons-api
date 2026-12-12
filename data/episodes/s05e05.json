@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_IV",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_IV"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_IV",
+    "simpsonspark": "https://simpsonspark.com/episodes/simpson_horror_show_iv"
   },
   "streaming": {
     "disney_plus": {

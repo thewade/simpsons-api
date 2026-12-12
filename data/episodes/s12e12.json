@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF07.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Tennis_the_Menace",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tennis_la_malice"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tennis_la_malice",
+    "simpsonspark": "https://simpsonspark.com/episodes/tennis-la-malice"
   },
   "streaming": {
     "disney_plus": {

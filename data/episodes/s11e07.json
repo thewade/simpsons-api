@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Eight_Misbehavin'",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Huit_d'un_coup"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Huit_d'un_coup",
+    "simpsonspark": "https://simpsonspark.com/episodes/huit-d-un-coup"
   },
   "streaming": {
     "disney_plus": {

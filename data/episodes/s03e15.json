@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F14.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Alone",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_au_foyer"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_au_foyer",
+    "simpsonspark": "https://simpsonspark.com/episodes/homer-au-foyer"
   },
   "streaming": {
     "disney_plus": {

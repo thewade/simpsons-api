@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/DABF02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/She_of_Little_Faith",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sans_foi_ni_toit"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sans_foi_ni_toit",
+    "simpsonspark": "https://simpsonspark.com/episodes/sans-foi-ni-toit"
   },
   "streaming": {
     "disney_plus": {

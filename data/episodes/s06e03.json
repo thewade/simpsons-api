@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F33.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Another_Simpsons_Clip_Show",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Amour_%C3%A0_la_Simpson"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Amour_%C3%A0_la_Simpson",
+    "simpsonspark": "https://simpsonspark.com/episodes/l_amour_a_la_simpson"
   },
   "streaming": {
     "disney_plus": {

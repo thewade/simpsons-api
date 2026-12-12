@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_vs._Australia",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_contre_l'Australie"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_contre_l'Australie",
+    "simpsonspark": "https://simpsonspark.com/episodes/bart_contre_l_australie"
   },
   "streaming": {
     "disney_plus": {

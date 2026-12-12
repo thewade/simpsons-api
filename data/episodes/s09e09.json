@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Realty_Bites",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marge_Business"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marge_Business",
+    "simpsonspark": "https://simpsonspark.com/episodes/marge_business"
   },
   "streaming": {
     "disney_plus": {

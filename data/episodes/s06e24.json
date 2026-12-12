@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lemon_of_Troy",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Citron_de_la_discorde"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Citron_de_la_discorde",
+    "simpsonspark": "https://simpsonspark.com/episodes/le_citron_de_la_discorde"
   },
   "streaming": {
     "disney_plus": {

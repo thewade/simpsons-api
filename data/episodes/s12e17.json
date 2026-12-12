@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpson_Safari",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Safari_des_Simpson"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Safari_des_Simpson",
+    "simpsonspark": "https://simpsonspark.com/episodes/le-safari-des-simpson"
   },
   "streaming": {
     "disney_plus": {

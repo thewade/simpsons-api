@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa's_Date_with_Density",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Gros_Petit_Ami_de_Lisa"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Gros_Petit_Ami_de_Lisa",
+    "simpsonspark": "https://simpsonspark.com/episodes/le_gros_petit_ami_de_lisa"
   },
   "streaming": {
     "disney_plus": {

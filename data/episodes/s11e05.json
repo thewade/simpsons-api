@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF19.html",
     "wikipedia": "https://en.wikipedia.org/wiki/E-I-E-I-(Annoyed_Grunt)",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_r%C3%A9colte_d'enfer"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_r%C3%A9colte_d'enfer",
+    "simpsonspark": "https://simpsonspark.com/episodes/une-rcolte-d-enfer"
   },
   "streaming": {
     "disney_plus": {

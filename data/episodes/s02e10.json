@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Gets_Hit_by_a_Car",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Toute_la_v%C3%A9rit%C3%A9,_rien_que_la_v%C3%A9rit%C3%A9"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Toute_la_v%C3%A9rit%C3%A9,_rien_que_la_v%C3%A9rit%C3%A9",
+    "simpsonspark": "https://simpsonspark.com/episodes/toute_la_verite_rien_que_la_verite"
   },
   "streaming": {
     "disney_plus": {

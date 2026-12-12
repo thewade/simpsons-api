@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_the_Vegetarian",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_la_v%C3%A9g%C3%A9tarienne"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_la_v%C3%A9g%C3%A9tarienne",
+    "simpsonspark": "https://simpsonspark.com/episodes/lisa_la_vegetarienne"
   },
   "streaming": {
     "disney_plus": {

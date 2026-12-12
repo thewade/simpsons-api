@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Much_Apu_About_Nothing",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/J'y_suis,_j'y_reste_(Les_Simpson)"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/J'y_suis,_j'y_reste_(Les_Simpson)",
+    "simpsonspark": "https://simpsonspark.com/episodes/j_y_suis_j_y_reste"
   },
   "streaming": {
     "disney_plus": {

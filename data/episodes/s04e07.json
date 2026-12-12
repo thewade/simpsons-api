@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F05.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_Gets_a_Job",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marge_a_trouv%C3%A9_un_boulot"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marge_a_trouv%C3%A9_un_boulot",
+    "simpsonspark": "https://simpsonspark.com/episodes/marge_a_trouve_un_boulot"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_II",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_II"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_II",
+    "simpsonspark": "https://simpsonspark.com/episodes/les-simpson-spcial-halloween-ii"
   },
   "streaming": {
     "disney_plus": {

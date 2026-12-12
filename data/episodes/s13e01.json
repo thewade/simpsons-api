@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF19.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XII",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XII"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XII",
+    "simpsonspark": "https://simpsonspark.com/episodes/simpson-horror-show-xii"
   },
   "streaming": {
     "disney_plus": {

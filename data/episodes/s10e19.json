@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mom_and_Pop_Art",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Chef-d'%C5%93uvre_d'Homer"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Chef-d'%C5%93uvre_d'Homer",
+    "simpsonspark": "https://simpsonspark.com/episodes/le-chef-d-oeuvre-d-homer"
   },
   "streaming": {
     "disney_plus": {

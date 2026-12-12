@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F14.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Smithers",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_fait_son_Smithers"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_fait_son_Smithers",
+    "simpsonspark": "https://simpsonspark.com/episodes/homer_fait_son_smithers"
   },
   "streaming": {
     "disney_plus": {

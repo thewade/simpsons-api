@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_of_Darkness",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_des_t%C3%A9n%C3%A8bres"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_des_t%C3%A9n%C3%A8bres",
+    "simpsonspark": "https://simpsonspark.com/episodes/bart_des_tenebres"
   },
   "streaming": {
     "disney_plus": {

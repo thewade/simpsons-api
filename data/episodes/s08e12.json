@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mountain_of_Madness",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Montagne_en_folie"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Montagne_en_folie",
+    "simpsonspark": "https://simpsonspark.com/episodes/la_montagne_en_folie"
   },
   "streaming": {
     "disney_plus": {

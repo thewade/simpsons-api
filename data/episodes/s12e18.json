@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF14.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Trilogy_of_Error",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Triple_Erreur"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Triple_Erreur",
+    "simpsonspark": "https://simpsonspark.com/episodes/triple-erreur"
   },
   "streaming": {
     "disney_plus": {

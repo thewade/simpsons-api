@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Gets_an_%22A%22",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_a_la_meilleure_note"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_a_la_meilleure_note",
+    "simpsonspark": "https://simpsonspark.com/episodes/lisa-a-la-meilleure-note"
   },
   "streaming": {
     "disney_plus": {

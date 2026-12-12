@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/My_Sister,_My_Sitter",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_bas_la_baby-sitter_!"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_bas_la_baby-sitter_!",
+    "simpsonspark": "https://simpsonspark.com/episodes/a_bas_la_babysitter"
   },
   "streaming": {
     "disney_plus": {

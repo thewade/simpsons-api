@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mr._Lisa_Goes_to_Washington",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_va_%C3%A0_Washington"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_va_%C3%A0_Washington",
+    "simpsonspark": "https://simpsonspark.com/episodes/lisa-va-washington"
   },
   "streaming": {
     "disney_plus": {

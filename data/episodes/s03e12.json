@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/I_Married_Marge",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Vive_les_mari%C3%A9s"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Vive_les_mari%C3%A9s",
+    "simpsonspark": "https://simpsonspark.com/episodes/vive-les-maris"
   },
   "streaming": {
     "disney_plus": {

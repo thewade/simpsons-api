@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Heretic",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_l'h%C3%A9r%C3%A9tique"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_l'h%C3%A9r%C3%A9tique",
+    "simpsonspark": "https://simpsonspark.com/episodes/homer_l_heretique"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Thirty_Minutes_over_Tokyo",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Pire_du_Soleil-Levant"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Pire_du_Soleil-Levant",
+    "simpsonspark": "https://simpsonspark.com/episodes/le-pire-du-soleil-levant"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF12.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Pygmoelian",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_qui_coule_amasse_mousse"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_qui_coule_amasse_mousse",
+    "simpsonspark": "https://simpsonspark.com/episodes/bire-qui-coule-amasse-mousse"
   },
   "streaming": {
     "disney_plus": {

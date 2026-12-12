@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Moe",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Maux_de_Moe"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Maux_de_Moe",
+    "simpsonspark": "https://simpsonspark.com/episodes/les-maux-de-moe"
   },
   "streaming": {
     "disney_plus": {

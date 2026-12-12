@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF08.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Mansion_Family",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Grande_Vie_(Les_Simpson)"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Grande_Vie_(Les_Simpson)",
+    "simpsonspark": "https://simpsonspark.com/episodes/la-grande-vie"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F17.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lost_Our_Lisa",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Bus_fatal"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Bus_fatal",
+    "simpsonspark": "https://simpsonspark.com/episodes/le_bus_fatal"
   },
   "streaming": {
     "disney_plus": {

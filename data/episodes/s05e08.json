@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Boy-Scoutz_'n_the_Hood",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Scout_un_jour,_scout_toujours"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Scout_un_jour,_scout_toujours",
+    "simpsonspark": "https://simpsonspark.com/episodes/scout_un_jour_scout_toujours"
   },
   "streaming": {
     "disney_plus": {

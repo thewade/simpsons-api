@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Defined",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_belle_simpsonnerie"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_belle_simpsonnerie",
+    "simpsonspark": "https://simpsonspark.com/episodes/une-belle-simpsonnerie"
   },
   "streaming": {
     "disney_plus": {

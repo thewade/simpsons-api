@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/This_Little_Wiggy",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Cl%C3%A9_magique"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Cl%C3%A9_magique",
+    "simpsonspark": "https://simpsonspark.com/episodes/la_cle_magique"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_and_Apu",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Blues_d'Apu"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Blues_d'Apu",
+    "simpsonspark": "https://simpsonspark.com/episodes/le_blues_d_apu"
   },
   "streaming": {
     "disney_plus": {

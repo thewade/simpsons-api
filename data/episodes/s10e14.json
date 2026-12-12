@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/I'm_with_Cupid",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Amour_au_curry"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Amour_au_curry",
+    "simpsonspark": "https://simpsonspark.com/episodes/l-amour-au-curry"
   },
   "streaming": {
     "disney_plus": {

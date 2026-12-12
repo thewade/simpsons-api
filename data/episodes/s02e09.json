@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Itchy_&_Scratchy_&_Marge",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tous_%C3%A0_la_manif"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tous_%C3%A0_la_manif",
+    "simpsonspark": "https://simpsonspark.com/episodes/tous_a_la_manif"
   },
   "streaming": {
     "disney_plus": {

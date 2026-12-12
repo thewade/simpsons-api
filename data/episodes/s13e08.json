@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/DABF03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Sweets_and_Sour_Marge",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Chasse_au_sucre"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Chasse_au_sucre",
+    "simpsonspark": "https://simpsonspark.com/episodes/la-chasse-au-sucre"
   },
   "streaming": {
     "disney_plus": {

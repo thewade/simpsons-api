@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Cartridge_Family",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Papa_flingueur"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Papa_flingueur",
+    "simpsonspark": "https://simpsonspark.com/episodes/le_papa_flingueur"
   },
   "streaming": {
     "disney_plus": {

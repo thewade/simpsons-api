@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/I'm_Goin'_to_Praiseland",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Miracle_de_Maude"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Miracle_de_Maude",
+    "simpsonspark": "https://simpsonspark.com/episodes/le-miracle-de-maude"
   },
   "streaming": {
     "disney_plus": {

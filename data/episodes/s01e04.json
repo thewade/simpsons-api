@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/There's_No_Disgrace_Like_Home",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpsonoth%C3%A9rapie"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpsonoth%C3%A9rapie",
+    "simpsonspark": "https://simpsonspark.com/episodes/simpsonotherapie"
   },
   "streaming": {
     "disney_plus": {

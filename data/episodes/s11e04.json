@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_X",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_X"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_X",
+    "simpsonspark": "https://simpsonspark.com/episodes/simpson-horror-show-x"
   },
   "streaming": {
     "disney_plus": {

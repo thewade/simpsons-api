@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Friend_Falls_in_Love",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/S%C3%A9par%C3%A9s_par_l'amour"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/S%C3%A9par%C3%A9s_par_l'amour",
+    "simpsonspark": "https://simpsonspark.com/episodes/spars-par-l-amour"
   },
   "streaming": {
     "disney_plus": {

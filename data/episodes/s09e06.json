@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Star",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fou_de_foot_(Les_Simpson)"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fou_de_foot_(Les_Simpson)",
+    "simpsonspark": "https://simpsonspark.com/episodes/fou_de_foot"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F24.html",
     "wikipedia": "https://en.wikipedia.org/wiki/All_Singing,_All_Dancing",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpsonnerie_chantante"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpsonnerie_chantante",
+    "simpsonspark": "https://simpsonspark.com/episodes/simpsonnerie_chantante"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Scenes_from_the_Class_Struggle_in_Springfield",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Premier_Pas_dans_le_grand_monde"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Premier_Pas_dans_le_grand_monde",
+    "simpsonspark": "https://simpsonspark.com/episodes/premier_pas_dans_le_grand_monde"
   },
   "streaming": {
     "disney_plus": {

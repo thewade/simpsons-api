@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Skinner's_Sense_of_Snow",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_bas_le_sergent_Skinner"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_bas_le_sergent_Skinner",
+    "simpsonspark": "https://simpsonspark.com/episodes/a-bas-le-sergent-skinner"
   },
   "streaming": {
     "disney_plus": {

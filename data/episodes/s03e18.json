@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Separate_Vocations",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Flic_et_la_Rebelle"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Flic_et_la_Rebelle",
+    "simpsonspark": "https://simpsonspark.com/episodes/le-flic-et-la-rebelle"
   },
   "streaming": {
     "disney_plus": {

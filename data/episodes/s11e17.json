@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_to_the_Future",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson_dans_30_ans"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson_dans_30_ans",
+    "simpsonspark": "https://simpsonspark.com/episodes/les-simpson-dans-30-ans"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF12.html",
     "wikipedia": "https://en.wikipedia.org/wiki/New_Kids_on_the_Blecch",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_et_son_boys_band"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_et_son_boys_band",
+    "simpsonspark": "https://simpsonspark.com/episodes/bart-et-son-boys-band"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Sideshow_Bob_Roberts",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_maire_est_amer"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_maire_est_amer",
+    "simpsonspark": "https://simpsonspark.com/episodes/le_maire_est_amer"
   },
   "streaming": {
     "disney_plus": {

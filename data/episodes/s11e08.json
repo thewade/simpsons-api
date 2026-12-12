@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF05.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Take_My_Wife,_Sleaze",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_et_sa_bande"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_et_sa_bande",
+    "simpsonspark": "https://simpsonspark.com/episodes/homer-et-sa-bande"
   },
   "streaming": {
     "disney_plus": {

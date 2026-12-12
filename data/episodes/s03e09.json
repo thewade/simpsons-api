@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F07.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Saturdays_of_Thunder",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_p%C3%A8re_dans_la_course"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_p%C3%A8re_dans_la_course",
+    "simpsonspark": "https://simpsonspark.com/episodes/un-pre-dans-la-course"
   },
   "streaming": {
     "disney_plus": {

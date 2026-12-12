@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Goes_to_College",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_va_%C3%A0_la_fac"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_va_%C3%A0_la_fac",
+    "simpsonspark": "https://simpsonspark.com/episodes/homer_va_a_la_fac"
   },
   "streaming": {
     "disney_plus": {

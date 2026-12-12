@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_vs._the_Monorail",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Monorail"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Monorail",
+    "simpsonspark": "https://simpsonspark.com/episodes/le_monorail"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/And_Maggie_Makes_Three",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Et_avec_Maggie_%C3%A7a_fait_trois"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Et_avec_Maggie_%C3%A7a_fait_trois",
+    "simpsonspark": "https://simpsonspark.com/episodes/et_avec_maggie_ca_fait_trois"
   },
   "streaming": {
     "disney_plus": {

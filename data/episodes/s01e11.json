@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Crepes_of_Wrath",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Espion_qui_venait_de_chez_moi"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Espion_qui_venait_de_chez_moi",
+    "simpsonspark": "https://simpsonspark.com/episodes/l_espion_qui_venait_de_chez_moi"
   },
   "streaming": {
     "disney_plus": {

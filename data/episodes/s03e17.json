@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_at_the_Bat",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_la_foudre"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_la_foudre",
+    "simpsonspark": "https://simpsonspark.com/episodes/homer-la-foudre"
   },
   "streaming": {
     "disney_plus": {

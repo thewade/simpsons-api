@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_Simpson_in%3A_%22Screaming_Yellow_Honkers%22",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Femme_au_volant"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Femme_au_volant",
+    "simpsonspark": "https://simpsonspark.com/episodes/une-femme-au-volant"
   },
   "streaming": {
     "disney_plus": {

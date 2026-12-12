@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Girlfriend",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Petite_Amie_de_Bart"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Petite_Amie_de_Bart",
+    "simpsonspark": "https://simpsonspark.com/episodes/la_petite_amie_de_bart"
   },
   "streaming": {
     "disney_plus": {

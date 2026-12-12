@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Viva_Ned_Flanders",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fiesta_%C3%A0_Las_Vegas"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fiesta_%C3%A0_Las_Vegas",
+    "simpsonspark": "https://simpsonspark.com/episodes/fiesta-las-vegas"
   },
   "streaming": {
     "disney_plus": {

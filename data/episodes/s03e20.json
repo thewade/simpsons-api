@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F19.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Colonel_Homer",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Impr%C3%A9sario_de_mon_c%C5%93ur"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Impr%C3%A9sario_de_mon_c%C5%93ur",
+    "simpsonspark": "https://simpsonspark.com/episodes/impresario-de-mon-coeur"
   },
   "streaming": {
     "disney_plus": {

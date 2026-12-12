@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G08.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpsons_Roasting_on_an_Open_Fire",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/No%C3%ABl_mortel"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/No%C3%ABl_mortel",
+    "simpsonspark": "https://simpsonspark.com/episodes/nol-mortel"
   },
   "streaming": {
     "disney_plus": {

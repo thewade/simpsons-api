@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Alone_Again,_Natura-Diddily",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Adieu_Maude"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Adieu_Maude",
+    "simpsonspark": "https://simpsonspark.com/episodes/adieu-maude"
   },
   "streaming": {
     "disney_plus": {

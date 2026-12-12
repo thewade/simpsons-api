@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Last_Temptation_of_Krust",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Derni%C3%A8re_Tentation_de_Krusty"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Derni%C3%A8re_Tentation_de_Krusty",
+    "simpsonspark": "https://simpsonspark.com/episodes/la_derniere_tentation_de_krusty"
   },
   "streaming": {
     "disney_plus": {

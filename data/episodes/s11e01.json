@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF23.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Beyond_Blunderdome",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mel_Gibson_les_cloches"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mel_Gibson_les_cloches",
+    "simpsonspark": "https://simpsonspark.com/episodes/mel-gibson-les-cloches"
   },
   "streaming": {
     "disney_plus": {

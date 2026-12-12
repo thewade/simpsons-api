@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mother_Simpson",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_M%C3%A8re_d'Homer"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_M%C3%A8re_d'Homer",
+    "simpsonspark": "https://simpsonspark.com/episodes/la_mere_d_homer"
   },
   "streaming": {
     "disney_plus": {

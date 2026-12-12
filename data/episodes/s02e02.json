@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpson_and_Delilah",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_et_Delila"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_et_Delila",
+    "simpsonspark": "https://simpsonspark.com/episodes/simpson-et-dalila"
   },
   "streaming": {
     "disney_plus": {

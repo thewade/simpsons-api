@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Two_Bad_Neighbors",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Deux_mauvais_voisins"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Deux_mauvais_voisins",
+    "simpsonspark": "https://simpsonspark.com/episodes/deux_mauvais_voisins"
   },
   "streaming": {
     "disney_plus": {

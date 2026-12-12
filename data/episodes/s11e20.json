@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Last_Tap_Dance_in_Springfield",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tais-toi_et_danse_!"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tais-toi_et_danse_!",
+    "simpsonspark": "https://simpsonspark.com/episodes/tais-toi-et-danse"
   },
   "streaming": {
     "disney_plus": {

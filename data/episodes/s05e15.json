@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Deep_Space_Homer",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_dans_l'espace"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_dans_l'espace",
+    "simpsonspark": "https://simpsonspark.com/episodes/homer_dans_l_espace"
   },
   "streaming": {
     "disney_plus": {

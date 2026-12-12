@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F24.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Stark_Raving_Dad",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mon_pote_Michael_Jackson"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mon_pote_Michael_Jackson",
+    "simpsonspark": "https://simpsonspark.com/episodes/mon-pote-michael-jackson"
   },
   "legacy": {
     "type": "episode",

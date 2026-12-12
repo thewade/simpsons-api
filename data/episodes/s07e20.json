@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F17.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_on_the_Road",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Faux_permis,_vrais_ennuis"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Faux_permis,_vrais_ennuis",
+    "simpsonspark": "https://simpsonspark.com/episodes/faux_permis_vrais_ennuis"
   },
   "streaming": {
     "disney_plus": {

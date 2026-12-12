@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_(The_Simpsons_episode)",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_(%C3%A9pisode)"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_(%C3%A9pisode)",
+    "simpsonspark": "https://simpsonspark.com/episodes/simpson-s-horror-show"
   },
   "streaming": {
     "disney_plus": {

@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Girly_Edition",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Journal_de_Lisa_Simpson"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Journal_de_Lisa_Simpson",
+    "simpsonspark": "https://simpsonspark.com/episodes/le_journal_de_lisa_simpson"
   },
   "streaming": {
     "disney_plus": {

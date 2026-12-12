@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Saddlesore_Galactica",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Courses_%C3%A9piques"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Courses_%C3%A9piques",
+    "simpsonspark": "https://simpsonspark.com/episodes/courses-piques"
   },
   "streaming": {
     "disney_plus": {

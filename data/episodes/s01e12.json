@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G12.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Krusty_Gets_Busted",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_clown_%C3%A0_l'ombre"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_clown_%C3%A0_l'ombre",
+    "simpsonspark": "https://simpsonspark.com/episodes/un_clown_a_l_ombre"
   },
   "streaming": {
     "disney_plus": {

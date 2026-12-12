@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Two_Dozen_and_One_Greyhounds",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_port%C3%A9e_qui_rapporte"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_port%C3%A9e_qui_rapporte",
+    "simpsonspark": "https://simpsonspark.com/episodes/une_portee_qui_rapporte"
   },
   "streaming": {
     "disney_plus": {

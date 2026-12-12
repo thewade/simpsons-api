@@ -30,7 +30,8 @@
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F14.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Duffless",
-    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ne_lui_jetez_pas_la_premi%C3%A8re_bi%C3%A8re"
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ne_lui_jetez_pas_la_premi%C3%A8re_bi%C3%A8re",
+    "simpsonspark": "https://simpsonspark.com/episodes/ne_lui_jetez_pas_la_premiere_biere"
   },
   "streaming": {
     "disney_plus": {
