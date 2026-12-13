@@ -32,3 +32,19 @@ jobs:
           name: api-${{ github.sha }}
           path: dist/
           if-no-files-found: error
+      - name: Trigger Cloudflare Pages deployment
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [[ -z "$DEPLOY_HOOK" ]]; then
+            echo "::error::CLOUDFLARE_DEPLOY_HOOK is empty"
+            exit 1
+          fi
+
+          if [[ ! "$DEPLOY_HOOK" =~ ^https://api[.]cloudflare[.]com/client/v4/pages/webhooks/deploy_hooks/[A-Za-z0-9_-]+$ ]]; then
+            echo "::error::Invalid Cloudflare Pages deploy hook URL"
+            exit 1
+          fi
+
+          curl --fail --silent --show-error -X POST "$DEPLOY_HOOK"
