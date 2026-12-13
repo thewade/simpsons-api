@@ -1,0 +1,34 @@
+name: Trigger Pages after API validation
+
+on:
+  workflow_run:
+    workflows: [Validate and build API]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Trigger Cloudflare Pages deployment
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [[ -z "$DEPLOY_HOOK" ]]; then
+            echo "::error::CLOUDFLARE_DEPLOY_HOOK is empty"
+            exit 1
+          fi
+
+          if [[ ! "$DEPLOY_HOOK" =~ ^https://api[.]cloudflare[.]com/client/v4/pages/webhooks/deploy_hooks/[A-Za-z0-9_-]+$ ]]; then
+            echo "::error::Invalid Cloudflare Pages deploy hook URL"
+            exit 1
+          fi
+
+          curl --fail --silent --show-error -X POST "$DEPLOY_HOOK"
