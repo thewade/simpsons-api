@@ -1,6 +1,5 @@
 {
   "id": "s22e07",
-  "tvdb": "3107001",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "How Munched is That Birdie in the Window?",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 471,
+  "external_ids": {
+    "tvdb_episode": 3107001,
+    "tmdb_episode": 62695
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616903.001/combien-pour-cet-oiseau-dans-la-vitrine",
     "wikipedia": "https://en.wikipedia.org/wiki/How_Munched_Is_That_Birdie_in_the_Window%3F",

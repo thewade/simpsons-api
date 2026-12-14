@@ -1,6 +1,5 @@
 {
   "id": "s22e13",
-  "tvdb": "3286731",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Blue and the Gray",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 477,
+  "external_ids": {
+    "tvdb_episode": 3286731,
+    "tmdb_episode": 62700
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618276.001/le-bleu-et-le-gris",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Blue_and_the_Gray_(The_Simpsons)",

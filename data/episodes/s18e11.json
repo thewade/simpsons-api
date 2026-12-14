@@ -1,6 +1,5 @@
 {
   "id": "s18e11",
-  "tvdb": "313748",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Revenge Is a Dish Best Served Three Times",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 389,
+  "external_ids": {
+    "tvdb_episode": 313748,
+    "tmdb_episode": 62612
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Revenge_Is_a_Dish_Best_Served_Three_Times",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_vengeance_est_un_plat_qui_se_mange_trois_fois",

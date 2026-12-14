@@ -1,6 +1,5 @@
 {
   "id": "s30e06",
-  "tvdb": "6868398",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "From Russia Without Love",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 645,
+  "external_ids": {
+    "tvdb_episode": 6868398,
+    "tmdb_episode": 1601224
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/From_Russia_Without_Love",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/De_Russie_sans_amour",

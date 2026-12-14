@@ -1,6 +1,5 @@
 {
   "id": "s02e11",
-  "tvdb": "55475",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "One Fish, Two Fish, Blowfish, Blue Fish",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 24,
+  "external_ids": {
+    "tvdb_episode": 55475,
+    "tmdb_episode": 62246
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/One_Fish,_Two_Fish,_Blowfish,_Blue_Fish",

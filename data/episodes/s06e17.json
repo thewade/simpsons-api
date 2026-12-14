@@ -1,6 +1,5 @@
 {
   "id": "s06e17",
-  "tvdb": "55571",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer vs. Patty and Selma",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 120,
+  "external_ids": {
+    "tvdb_episode": 55571,
+    "tmdb_episode": 62348
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_185657.001/mes-sorcieres-detestees",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F14.html",

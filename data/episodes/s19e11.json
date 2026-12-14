@@ -1,6 +1,5 @@
 {
   "id": "s19e11",
-  "tvdb": "350073",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "That 90's Show",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 411,
+  "external_ids": {
+    "tvdb_episode": 350073,
+    "tmdb_episode": 62633
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3721074.001/les-annees-90",
     "wikipedia": "https://en.wikipedia.org/wiki/That_'90s_Show_(The_Simpsons)",

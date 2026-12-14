@@ -1,6 +1,5 @@
 {
   "id": "s33e04",
-  "tvdb": "8748723",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Wayz We Were",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 710,
+  "external_ids": {
+    "tvdb_episode": 8748723,
+    "tmdb_episode": 3240606
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Wayz_We_Were",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Comment_nous_%C3%A9tions",

@@ -1,6 +1,5 @@
 {
   "id": "s12e20",
-  "tvdb": "55720",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Children of a Lesser Clod",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 268,
+  "external_ids": {
+    "tvdb_episode": 55720,
+    "tmdb_episode": 62492
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF16.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Children_of_a_Lesser_Clod",

@@ -1,6 +1,5 @@
 {
   "id": "s10e07",
-  "tvdb": "55662",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lisa Gets an \"A\"",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 210,
+  "external_ids": {
+    "tvdb_episode": 55662,
+    "tmdb_episode": 62450
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1235301.001/lisa-a-la-meilleure-note",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF03.html",

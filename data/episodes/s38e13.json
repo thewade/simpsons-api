@@ -1,6 +1,9 @@
 {
   "id": "s38e13",
-  "tvdb": "12038462",
+  "external_ids": {
+    "tvdb_episode": 12038462,
+    "tmdb_episode": 8011204
+  },
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lock, Stock and One Stupid Narrator"

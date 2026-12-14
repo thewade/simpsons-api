@@ -1,6 +1,5 @@
 {
   "id": "s20e03",
-  "tvdb": "392136",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Double, Double, Boy in Trouble",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 423,
+  "external_ids": {
+    "tvdb_episode": 392136,
+    "tmdb_episode": 62655
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4038090.001/l-echange",
     "wikipedia": "https://en.wikipedia.org/wiki/Double,_Double,_Boy_in_Trouble",

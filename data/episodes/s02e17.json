@@ -1,6 +1,5 @@
 {
   "id": "s02e17",
-  "tvdb": "55481",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Old Money",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 30,
+  "external_ids": {
+    "tvdb_episode": 55481,
+    "tmdb_episode": 62243
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F17.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Old_Money_(The_Simpsons)",

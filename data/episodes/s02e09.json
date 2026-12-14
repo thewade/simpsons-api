@@ -1,6 +1,5 @@
 {
   "id": "s02e09",
-  "tvdb": "55473",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Itchy & Scratchy & Marge",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 22,
+  "external_ids": {
+    "tvdb_episode": 55473,
+    "tmdb_episode": 62253
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Itchy_&_Scratchy_&_Marge",

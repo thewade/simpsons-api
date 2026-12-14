@@ -1,6 +1,5 @@
 {
   "id": "s30e15",
-  "tvdb": "7044993",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "101 Mitigations",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 654,
+  "external_ids": {
+    "tvdb_episode": 7044993,
+    "tmdb_episode": 1693639
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_980280.015/101-reductions",
     "wikipedia": "https://en.wikipedia.org/wiki/101_Mitigations",

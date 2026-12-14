@@ -1,6 +1,5 @@
 {
   "id": "s03e12",
-  "tvdb": "55498",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "I Married Marge",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 47,
+  "external_ids": {
+    "tvdb_episode": 55498,
+    "tmdb_episode": 62272
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/I_Married_Marge",

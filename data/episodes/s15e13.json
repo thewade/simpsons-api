@@ -1,6 +1,5 @@
 {
   "id": "s15e13",
-  "tvdb": "55778",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Smart and Smarter",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 326,
+  "external_ids": {
+    "tvdb_episode": 55778,
+    "tmdb_episode": 62557
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2712805.001/quel-gros-q-i",
     "wikipedia": "https://en.wikipedia.org/wiki/Smart_&_Smarter",

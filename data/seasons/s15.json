@@ -1,8 +1,10 @@
 {
   "id": "s15",
-  "tvdb": "2733",
   "titles": {
     "en": "Season Fifteen"
+  },
+  "external_ids": {
+    "tvdb_season": 2733
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_15",

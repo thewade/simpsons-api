@@ -1,6 +1,5 @@
 {
   "id": "s11e13",
-  "tvdb": "55691",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Saddlesore Galactica",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 239,
+  "external_ids": {
+    "tvdb_episode": 55691,
+    "tmdb_episode": 62468
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Saddlesore_Galactica",

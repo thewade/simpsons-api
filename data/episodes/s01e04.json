@@ -1,6 +1,5 @@
 {
   "id": "s01e04",
-  "tvdb": "55455",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "There's No Disgrace Like Home",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 4,
+  "external_ids": {
+    "tvdb_episode": 55455,
+    "tmdb_episode": 62238
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/There's_No_Disgrace_Like_Home",

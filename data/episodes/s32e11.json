@@ -1,6 +1,5 @@
 {
   "id": "s32e11",
-  "tvdb": "7948527",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Dad-Feelings Limited",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 695,
+  "external_ids": {
+    "tvdb_episode": 7948527,
+    "tmdb_episode": 2528752
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Dad-Feelings_Limited",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Envie_de_paternit%C3%A9",

@@ -1,6 +1,5 @@
 {
   "id": "s24e14",
-  "tvdb": "4377353",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Gorgeous Grampa",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 522,
+  "external_ids": {
+    "tvdb_episode": 4377353,
+    "tmdb_episode": 1005926
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.017/charmeur-grand-pere",
     "wikipedia": "https://en.wikipedia.org/wiki/Gorgeous_Grampa",

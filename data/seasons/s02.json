@@ -1,8 +1,10 @@
 {
   "id": "s02",
-  "tvdb": "2736",
   "titles": {
     "en": "Season Two"
+  },
+  "external_ids": {
+    "tvdb_season": 2736
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_2",

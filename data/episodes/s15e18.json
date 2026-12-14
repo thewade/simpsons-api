@@ -1,6 +1,5 @@
 {
   "id": "s15e18",
-  "tvdb": "55783",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Catch 'Em If You Can",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 331,
+  "external_ids": {
+    "tvdb_episode": 55783,
+    "tmdb_episode": 62555
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2699899.001/attrapez-nous-si-vous-pouvez",
     "wikipedia": "https://en.wikipedia.org/wiki/Catch_'em_if_You_Can",

@@ -1,8 +1,10 @@
 {
   "id": "s01",
-  "tvdb": "2727",
   "titles": {
     "en": "Season One"
+  },
+  "external_ids": {
+    "tvdb_season": 2727
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_1",

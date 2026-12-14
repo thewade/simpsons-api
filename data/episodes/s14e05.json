@@ -1,6 +1,5 @@
 {
   "id": "s14e05",
-  "tvdb": "55748",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Helter Shelter",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 296,
+  "external_ids": {
+    "tvdb_episode": 55748,
+    "tmdb_episode": 62519
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2414466.001/reality-chaud-helter-shelter",
     "wikipedia": "https://en.wikipedia.org/wiki/Helter_Shelter_(The_Simpsons)",

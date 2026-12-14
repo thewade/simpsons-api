@@ -1,6 +1,5 @@
 {
   "id": "s14e08",
-  "tvdb": "55751",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Dad Who Knew Too Little",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 299,
+  "external_ids": {
+    "tvdb_episode": 55751,
+    "tmdb_episode": 62531
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2428680.001/pour-l-amour-de-lisa",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Dad_Who_Knew_Too_Little",

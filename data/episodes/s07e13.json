@@ -1,6 +1,5 @@
 {
   "id": "s07e13",
-  "tvdb": "55593",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Two Bad Neighbors",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 141,
+  "external_ids": {
+    "tvdb_episode": 55593,
+    "tmdb_episode": 62376
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_532080.001/deux-mauvais-voisins",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F09.html",

@@ -1,6 +1,5 @@
 {
   "id": "s20e11",
-  "tvdb": "420650",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "How the Test Was Won",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 431,
+  "external_ids": {
+    "tvdb_episode": 420650,
+    "tmdb_episode": 62666
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4045553.001/la-conquete-du-test",
     "wikipedia": "https://en.wikipedia.org/wiki/How_the_Test_Was_Won",

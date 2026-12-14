@@ -1,6 +1,5 @@
 {
   "id": "s09e18",
-  "tvdb": "55648",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "This Little Wiggy",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 196,
+  "external_ids": {
+    "tvdb_episode": 55648,
+    "tmdb_episode": 62409
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/This_Little_Wiggy",

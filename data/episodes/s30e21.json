@@ -1,6 +1,5 @@
 {
   "id": "s30e21",
-  "tvdb": "7120632",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "D'oh Canada",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 660,
+  "external_ids": {
+    "tvdb_episode": 7120632,
+    "tmdb_episode": 1754576
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_988711.015/t-oh-canada",
     "wikipedia": "https://en.wikipedia.org/wiki/D'oh_Canada",

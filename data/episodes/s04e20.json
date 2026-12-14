@@ -1,6 +1,5 @@
 {
   "id": "s04e20",
-  "tvdb": "55530",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Whacking Day",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 79,
+  "external_ids": {
+    "tvdb_episode": 55530,
+    "tmdb_episode": 62304
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Whacking_Day",

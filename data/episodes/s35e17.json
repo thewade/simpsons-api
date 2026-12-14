@@ -1,6 +1,5 @@
 {
   "id": "s35e17",
-  "tvdb": "10466707",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Tipping Point",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 767,
+  "external_ids": {
+    "tvdb_episode": 10466707,
+    "tmdb_episode": 5286315
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Tipping_Point_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Probl%C3%A8me_des_pourboires",

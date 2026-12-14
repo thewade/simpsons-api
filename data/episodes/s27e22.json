@@ -1,6 +1,5 @@
 {
   "id": "s27e22",
-  "tvdb": "5396957",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Orange Is the New Yellow",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 596,
+  "external_ids": {
+    "tvdb_episode": 5396957,
+    "tmdb_episode": 1189952
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Orange_Is_the_New_Yellow",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'orange_est_le_nouveau_jaune",

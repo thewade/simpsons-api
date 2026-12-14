@@ -1,6 +1,5 @@
 {
   "id": "s12e10",
-  "tvdb": "55710",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Pokey Mom",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 258,
+  "external_ids": {
+    "tvdb_episode": 55710,
+    "tmdb_episode": 62484
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1818480.003/l-orgueil-du-puma",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF05.html",

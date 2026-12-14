@@ -1,6 +1,5 @@
 {
   "id": "s30e14",
-  "tvdb": "7013940",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Clown Stays in the Picture",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 653,
+  "external_ids": {
+    "tvdb_episode": 7013940,
+    "tmdb_episode": 1693638
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Clown_Stays_in_the_Picture",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_clown_reste_sur_la_photo",

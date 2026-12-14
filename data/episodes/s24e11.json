@@ -1,6 +1,5 @@
 {
   "id": "s24e11",
-  "tvdb": "4377350",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Changing of the Guardian",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 519,
+  "external_ids": {
+    "tvdb_episode": 4377350,
+    "tmdb_episode": 62740
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.014/a-tuteur-tuteur-ennemi",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Changing_of_the_Guardian",

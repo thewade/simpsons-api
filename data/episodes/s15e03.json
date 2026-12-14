@@ -1,6 +1,5 @@
 {
   "id": "s15e03",
-  "tvdb": "55768",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The President Wore Pearls",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 316,
+  "external_ids": {
+    "tvdb_episode": 55768,
+    "tmdb_episode": 62542
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2655964.001/sois-belle-et-tais-toi-the-president-wore-perls",
     "wikipedia": "https://en.wikipedia.org/wiki/The_President_Wore_Pearls",

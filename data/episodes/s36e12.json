@@ -1,6 +1,5 @@
 {
   "id": "s36e12",
-  "tvdb": "10928598",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Flandshees of Innersimpson",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 783,
+  "external_ids": {
+    "tvdb_episode": 10928598,
+    "tmdb_episode": 5928120
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Flandshees_of_Innersimpson",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Flandshees_d'Innersimpson",

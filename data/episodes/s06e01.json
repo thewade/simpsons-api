@@ -1,6 +1,5 @@
 {
   "id": "s06e01",
-  "tvdb": "55555",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart of Darkness",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 104,
+  "external_ids": {
+    "tvdb_episode": 55555,
+    "tmdb_episode": 62337
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_28775.001/bart-des-tenebres",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F22.html",

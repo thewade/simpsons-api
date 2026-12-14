@@ -1,6 +1,5 @@
 {
   "id": "s20e19",
-  "tvdb": "420658",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Waverly Hills 9-0-2-1-D'oh",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 439,
+  "external_ids": {
+    "tvdb_episode": 420658,
+    "tmdb_episode": 62649
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4056296.001/une-adresse-chic",
     "wikipedia": "https://en.wikipedia.org/wiki/Waverly_Hills,_9-0-2-1-D'oh",

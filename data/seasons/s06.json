@@ -1,8 +1,10 @@
 {
   "id": "s06",
-  "tvdb": "2740",
   "titles": {
     "en": "Season Six"
+  },
+  "external_ids": {
+    "tvdb_season": 2740
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_6",

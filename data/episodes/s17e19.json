@@ -1,6 +1,5 @@
 {
   "id": "s17e19",
-  "tvdb": "307096",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Girls Just Want to Have Sums",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 375,
+  "external_ids": {
+    "tvdb_episode": 307096,
+    "tmdb_episode": 62590
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Girls_Just_Want_to_Have_Sums",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%89chec_et_math_pour_les_filles",

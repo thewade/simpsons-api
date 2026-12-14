@@ -1,6 +1,5 @@
 {
   "id": "s23e02",
-  "tvdb": "4160156",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart Stops to Smell the Roosevelts",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 488,
+  "external_ids": {
+    "tvdb_episode": 4160156,
+    "tmdb_episode": 62712
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4796606.001/l-important-c-est-les-roosevelt",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Stops_to_Smell_the_Roosevelts",

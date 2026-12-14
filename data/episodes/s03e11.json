@@ -1,6 +1,5 @@
 {
   "id": "s03e11",
-  "tvdb": "55497",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Burns Verkaufen der Kraftwerk",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 46,
+  "external_ids": {
+    "tvdb_episode": 55497,
+    "tmdb_episode": 62264
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Burns_Verkaufen_der_Kraftwerk",

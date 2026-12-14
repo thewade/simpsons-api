@@ -1,6 +1,5 @@
 {
   "id": "s31e18",
-  "tvdb": "7644961",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Incredible Lightness of Being a Baby",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 680,
+  "external_ids": {
+    "tvdb_episode": 7644961,
+    "tmdb_episode": 2188241
+  },
   "links": {
     "wikipedia": null,
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Incroyable_L%C3%A9g%C3%A8ret%C3%A9_d'%C3%AAtre_un_b%C3%A9b%C3%A9",

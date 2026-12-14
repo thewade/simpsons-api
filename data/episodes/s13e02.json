@@ -1,6 +1,5 @@
 {
   "id": "s13e02",
-  "tvdb": "55723",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Parent Rap",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 271,
+  "external_ids": {
+    "tvdb_episode": 55723,
+    "tmdb_episode": 62514
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2107127.001/les-parents-trinquent-the-parent-rap",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF22.html",

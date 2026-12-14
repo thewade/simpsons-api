@@ -1,8 +1,10 @@
 {
   "id": "s16",
-  "tvdb": "2734",
   "titles": {
     "en": "Season Sixteen"
+  },
+  "external_ids": {
+    "tvdb_season": 2734
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_16",

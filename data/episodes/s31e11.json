@@ -1,6 +1,5 @@
 {
   "id": "s31e11",
-  "tvdb": "7495019",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Hail to the Teeth",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 673,
+  "external_ids": {
+    "tvdb_episode": 7495019,
+    "tmdb_episode": 2017503
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Hail_to_the_Teeth",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Gloire_aux_dents",

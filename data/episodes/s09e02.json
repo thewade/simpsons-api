@@ -1,6 +1,5 @@
 {
   "id": "s09e02",
-  "tvdb": "55632",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Principal and the Pauper",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 180,
+  "external_ids": {
+    "tvdb_episode": 55632,
+    "tmdb_episode": 62414
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F23.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Principal_and_the_Pauper",

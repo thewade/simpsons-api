@@ -1,6 +1,5 @@
 {
   "id": "s18e17",
-  "tvdb": "313754",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Marge Gamer",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 395,
+  "external_ids": {
+    "tvdb_episode": 313754,
+    "tmdb_episode": 62604
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3450007.001/marge-piegee-par-le-net",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_Gamer",

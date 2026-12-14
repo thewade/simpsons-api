@@ -1,6 +1,5 @@
 {
   "id": "sdpe01",
-  "tvdb": "10854224",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "O C'mon All Ye Faithful",
@@ -28,6 +27,10 @@
     778,
     779
   ],
+  "external_ids": {
+    "tvdb_episode": 10854224,
+    "tmdb_movie": 1399914
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/O_C%27mon_All_Ye_Faithful",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_No%C3%ABl_sous_hypnose",

@@ -1,6 +1,5 @@
 {
   "id": "s16e07",
-  "tvdb": "55794",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mommie Beerest",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 342,
+  "external_ids": {
+    "tvdb_episode": 55794,
+    "tmdb_episode": 62563
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2925690.001/maman-de-bar",
     "wikipedia": "https://en.wikipedia.org/wiki/Mommie_Beerest",

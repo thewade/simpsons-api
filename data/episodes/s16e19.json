@@ -1,6 +1,5 @@
 {
   "id": "s16e19",
-  "tvdb": "55806",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Thank God, It's Doomsday",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 354,
+  "external_ids": {
+    "tvdb_episode": 55806,
+    "tmdb_episode": 62569
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2938667.001/le-jugement-dernier-thank-god-it-s-doomsday",
     "wikipedia": "https://en.wikipedia.org/wiki/Thank_God,_It's_Doomsday",

@@ -1,6 +1,5 @@
 {
   "id": "s22e05",
-  "tvdb": "2845761",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lisa Simpson, This Isn't Your Life",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 469,
+  "external_ids": {
+    "tvdb_episode": 2845761,
+    "tmdb_episode": 62692
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616260.001/pas-comme-ma-mere",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Simpson,_This_Isn't_Your_Life",

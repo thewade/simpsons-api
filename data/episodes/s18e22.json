@@ -1,6 +1,5 @@
 {
   "id": "s18e22",
-  "tvdb": "329107",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "You Kent Always Say What You Want",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 400,
+  "external_ids": {
+    "tvdb_episode": 329107,
+    "tmdb_episode": 62617
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3458325.001/info-sans-gros-mot",
     "wikipedia": "https://en.wikipedia.org/wiki/You_Kent_Always_Say_What_You_Want",

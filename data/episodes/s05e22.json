@@ -1,6 +1,5 @@
 {
   "id": "s05e22",
-  "tvdb": "55554",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Secrets of a Successful Marriage",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 103,
+  "external_ids": {
+    "tvdb_episode": 55554,
+    "tmdb_episode": 62328
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_19397.001/les-secrets-d-un-mariage-reussi",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F20.html",

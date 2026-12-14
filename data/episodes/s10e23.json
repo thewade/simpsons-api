@@ -1,6 +1,5 @@
 {
   "id": "s10e23",
-  "tvdb": "55678",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Thirty Minutes over Tokyo",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 226,
+  "external_ids": {
+    "tvdb_episode": 55678,
+    "tmdb_episode": 62437
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1346827.001/le-pire-du-soleil-levant",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF20.html",

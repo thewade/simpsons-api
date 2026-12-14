@@ -1,6 +1,5 @@
 {
   "id": "s28e13",
-  "tvdb": "5907332",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Great Phatsby: Part Two",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 609,
+  "external_ids": {
+    "tvdb_episode": 5907332,
+    "tmdb_episode": 1287482
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Phatsby",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Phatsby_le_Magnifique",

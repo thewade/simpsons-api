@@ -1,8 +1,10 @@
 {
   "id": "s19",
-  "tvdb": "28526",
   "titles": {
     "en": "Season Nineteen"
+  },
+  "external_ids": {
+    "tvdb_season": 28526
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_19",

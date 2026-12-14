@@ -1,6 +1,5 @@
 {
   "id": "s26e13",
-  "tvdb": "5102283",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Walking Big and Tall",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 565,
+  "external_ids": {
+    "tvdb_episode": 5102283,
+    "tmdb_episode": 1037294
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_737657.015/grand-et-fort",
     "wikipedia": "https://en.wikipedia.org/wiki/Walking_Big_&_Tall",

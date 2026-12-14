@@ -1,6 +1,5 @@
 {
   "id": "s03e02",
-  "tvdb": "55488",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mr. Lisa Goes to Washington",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 37,
+  "external_ids": {
+    "tvdb_episode": 55488,
+    "tmdb_episode": 62276
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mr._Lisa_Goes_to_Washington",

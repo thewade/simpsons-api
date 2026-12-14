@@ -1,6 +1,5 @@
 {
   "id": "s07e08",
-  "tvdb": "55588",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mother Simpson",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 136,
+  "external_ids": {
+    "tvdb_episode": 55588,
+    "tmdb_episode": 62368
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_517647.001/la-mere-d-homer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F06.html",

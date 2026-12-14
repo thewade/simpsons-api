@@ -1,6 +1,5 @@
 {
   "id": "s08e05",
-  "tvdb": "55610",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart After Dark",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 158,
+  "external_ids": {
+    "tvdb_episode": 55610,
+    "tmdb_episode": 62379
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_714833.001/bart-chez-les-dames",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F06.html",

@@ -1,6 +1,5 @@
 {
   "id": "s35e15",
-  "tvdb": "10429019",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Cremains of the Day",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 765,
+  "external_ids": {
+    "tvdb_episode": 10429019,
+    "tmdb_episode": 5222078
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Cremains_of_the_Day",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Jour_de_cr%C3%A9mation",

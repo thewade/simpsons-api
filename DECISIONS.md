@@ -10,6 +10,8 @@ Supporting publications use optional structured `sources` entries. `links` remai
 
 ## Canonical aired order and platform numbering
 
+TVDB and TMDB identifiers now reside in `external_ids` under type-specific keys. Former top-level `tvdb` values were moved to `tvdb_season` for seasons and `tvdb_episode` for episodes, shorts and the 2007 film's season-zero entry. The 2007 film also has a separate `tvdb_movie` ID. JSON values changed from strings to integers. Provider lookup endpoints retain string keys and continue to resolve the migrated IDs.
+
 Numbered television episodes follow the project's aired-order convention. Streaming platforms and external databases may group, omit, combine or reorder episodes. Keep platform numbering within provider metadata and external identifiers in their own fields. Do not renumber canonical episodes merely to match a platform.
 
 ## Full-length Disney+ exclusives and season 36

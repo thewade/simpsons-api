@@ -1,6 +1,5 @@
 {
   "id": "s08e08",
-  "tvdb": "55613",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Hurricane Neddy",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 161,
+  "external_ids": {
+    "tvdb_episode": 55613,
+    "tmdb_episode": 62402
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_719492.001/une-crise-de-ned",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F07.html",

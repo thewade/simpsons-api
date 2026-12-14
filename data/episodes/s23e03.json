@@ -1,6 +1,5 @@
 {
   "id": "s23e03",
-  "tvdb": "4164544",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XXII",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 489,
+  "external_ids": {
+    "tvdb_episode": 4164544,
+    "tmdb_episode": 62713
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4797944.001/simpsons-horror-show-xxii",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXII",

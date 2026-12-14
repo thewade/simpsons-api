@@ -1,6 +1,5 @@
 {
   "id": "s07e21",
-  "tvdb": "55601",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "22 Short Films About Springfield",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 149,
+  "external_ids": {
+    "tvdb_episode": 55601,
+    "tmdb_episode": 62367
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/22_Short_Films_About_Springfield",

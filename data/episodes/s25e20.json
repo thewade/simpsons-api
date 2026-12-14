@@ -1,6 +1,5 @@
 {
   "id": "s25e20",
-  "tvdb": "4835127",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Brick Like Me",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 550,
+  "external_ids": {
+    "tvdb_episode": 4835127,
+    "tmdb_episode": 973819
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.014/embrique-moi",
     "wikipedia": "https://en.wikipedia.org/wiki/Brick_Like_Me",

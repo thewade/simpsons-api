@@ -1,6 +1,5 @@
 {
   "id": "s36e15",
-  "tvdb": "11064373",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Abe League of Their Moe",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 787,
+  "external_ids": {
+    "tvdb_episode": 11064373,
+    "tmdb_episode": 6072207
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Abe_League_of_Their_Moe",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Ligue_Abe_de_leur_Moe",

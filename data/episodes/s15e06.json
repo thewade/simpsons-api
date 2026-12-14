@@ -1,6 +1,5 @@
 {
   "id": "s15e06",
-  "tvdb": "55771",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Today I Am a Clown",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 319,
+  "external_ids": {
+    "tvdb_episode": 55771,
+    "tmdb_episode": 62545
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2667039.001/ca-choune-ma-poule-today-i-am-a-clown",
     "wikipedia": "https://en.wikipedia.org/wiki/Today_I_Am_a_Clown",

@@ -1,6 +1,5 @@
 {
   "id": "s31e08",
-  "tvdb": "7435279",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Thanksgiving of Horror",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 670,
+  "external_ids": {
+    "tvdb_episode": 7435279,
+    "tmdb_episode": 1975375
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Thanksgiving_of_Horror",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Thanksgiving_de_l'horreur",

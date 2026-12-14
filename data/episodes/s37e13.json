@@ -1,6 +1,5 @@
 {
   "id": "s37e13",
-  "tvdb": "11464294",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Seperance",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 803,
+  "external_ids": {
+    "tvdb_episode": 11464294,
+    "tmdb_episode": 6742196
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Seperance",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/S%C3%A9parance"

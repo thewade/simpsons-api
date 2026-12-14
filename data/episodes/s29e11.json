@@ -1,6 +1,5 @@
 {
   "id": "s29e11",
-  "tvdb": "6420938",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Frink Gets Testy",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 629,
+  "external_ids": {
+    "tvdb_episode": 6420938,
+    "tmdb_episode": 1406766
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Frink_Gets_Testy",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Professeur_testeur",

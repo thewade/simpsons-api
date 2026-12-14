@@ -1,6 +1,5 @@
 {
   "id": "s16e20",
-  "tvdb": "55807",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Home Away from Homer",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 355,
+  "external_ids": {
+    "tvdb_episode": 55807,
+    "tmdb_episode": 62573
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Home_Away_from_Homer",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Diablesses_chez_Ned.com",

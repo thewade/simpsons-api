@@ -1,6 +1,5 @@
 {
   "id": "s04e06",
-  "tvdb": "55516",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Itchy & Scratchy: The Movie",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 65,
+  "external_ids": {
+    "tvdb_episode": 55516,
+    "tmdb_episode": 62306
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Itchy_&_Scratchy:_The_Movie",

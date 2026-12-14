@@ -1,6 +1,5 @@
 {
   "id": "s05e12",
-  "tvdb": "55544",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart Gets Famous",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 93,
+  "external_ids": {
+    "tvdb_episode": 55544,
+    "tmdb_episode": 62318
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Gets_Famous",

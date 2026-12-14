@@ -1,6 +1,5 @@
 {
   "id": "s21e15",
-  "tvdb": "1793861",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Stealing First Base",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 456,
+  "external_ids": {
+    "tvdb_episode": 1793861,
+    "tmdb_episode": 62683
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Stealing_First_Base",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Baiser_vol%C3%A9_(%C3%A9pisode_des_Simpson)",

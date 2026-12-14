@@ -1,6 +1,5 @@
 {
   "id": "s21e16",
-  "tvdb": "1793871",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Greatest Story Ever D'ohed",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 457,
+  "external_ids": {
+    "tvdb_episode": 1793871,
+    "tmdb_episode": 62687
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4371211.001/la-plus-grande-histoire-jamais-ratee",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Greatest_Story_Ever_D'ohed",

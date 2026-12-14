@@ -1,6 +1,5 @@
 {
   "id": "s25e09",
-  "tvdb": "4721164",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Steal This Episode",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 539,
+  "external_ids": {
+    "tvdb_episode": 4721164,
+    "tmdb_episode": 970232
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_715153.021/piratez-cet-episode",
     "wikipedia": "https://en.wikipedia.org/wiki/Steal_This_Episode",

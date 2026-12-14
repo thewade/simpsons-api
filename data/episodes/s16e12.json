@@ -1,6 +1,5 @@
 {
   "id": "s16e12",
-  "tvdb": "55799",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Goo Goo Gai Pan",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 347,
+  "external_ids": {
+    "tvdb_episode": 55799,
+    "tmdb_episode": 62565
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2928545.001/bebe-nem",
     "wikipedia": "https://en.wikipedia.org/wiki/Goo_Goo_Gai_Pan",

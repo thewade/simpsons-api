@@ -1,6 +1,5 @@
 {
   "id": "s17e08",
-  "tvdb": "302869",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Italian Bob",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 364,
+  "external_ids": {
+    "tvdb_episode": 302869,
+    "tmdb_episode": 62600
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Italian_Bob",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Vendetta_(Les_Simpson)",

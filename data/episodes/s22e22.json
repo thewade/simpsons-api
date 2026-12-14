@@ -1,6 +1,5 @@
 {
   "id": "s22e22",
-  "tvdb": "4095650",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Ned-Liest Catch",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 486,
+  "external_ids": {
+    "tvdb_episode": 4095650,
+    "tmdb_episode": 62707
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619667.001/la-peche-au-ned",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Ned-Liest_Catch",

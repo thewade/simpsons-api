@@ -1,6 +1,5 @@
 {
   "id": "s19e07",
-  "tvdb": "341083",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Husbands and Knives",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 407,
+  "external_ids": {
+    "tvdb_episode": 341083,
+    "tmdb_episode": 62630
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3711255.001/maris-et-larmes",
     "wikipedia": "https://en.wikipedia.org/wiki/Husbands_and_Knives",

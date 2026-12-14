@@ -1,6 +1,5 @@
 {
   "id": "s15e21",
-  "tvdb": "55786",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart-Mangled Banner",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 334,
+  "external_ids": {
+    "tvdb_episode": 55786,
+    "tmdb_episode": 62540
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2701314.001/le-drapeau-potin-de-bart-bart-mangled-banner",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart-Mangled_Banner",

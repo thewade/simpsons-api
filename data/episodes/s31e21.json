@@ -1,6 +1,5 @@
 {
   "id": "s31e21",
-  "tvdb": "7644964",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Hateful Eight-Year-Olds",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 683,
+  "external_ids": {
+    "tvdb_episode": 7644964,
+    "tmdb_episode": 2234007
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Hateful_Eight-Year-Olds",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Sales_Huit_ans",

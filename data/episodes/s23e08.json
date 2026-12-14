@@ -1,6 +1,5 @@
 {
   "id": "s23e08",
-  "tvdb": "4204792",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Ten-Per-Cent Solution",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 494,
+  "external_ids": {
+    "tvdb_episode": 4204792,
+    "tmdb_episode": 62732
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4802161.001/la-solution-a-10",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Ten-Per-Cent_Solution",

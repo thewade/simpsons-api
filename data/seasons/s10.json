@@ -1,8 +1,10 @@
 {
   "id": "s10",
-  "tvdb": "2728",
   "titles": {
     "en": "Season Ten"
+  },
+  "external_ids": {
+    "tvdb_season": 2728
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_10",

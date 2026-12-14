@@ -1,6 +1,5 @@
 {
   "id": "s11e06",
-  "tvdb": "55684",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Hello Gutter, Hello Fadder",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 232,
+  "external_ids": {
+    "tvdb_episode": 55684,
+    "tmdb_episode": 62471
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Hello_Gutter,_Hello_Fadder",

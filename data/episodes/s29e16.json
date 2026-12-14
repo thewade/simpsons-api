@@ -1,6 +1,5 @@
 {
   "id": "s29e16",
-  "tvdb": "6578966",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "King Leer",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 634,
+  "external_ids": {
+    "tvdb_episode": 6578966,
+    "tmdb_episode": 1460471
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_812168.014/punaise",
     "wikipedia": "https://en.wikipedia.org/wiki/King_Leer",

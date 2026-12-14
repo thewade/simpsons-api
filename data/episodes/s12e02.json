@@ -1,6 +1,5 @@
 {
   "id": "s12e02",
-  "tvdb": "55702",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "A Tale of Two Springfields",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 250,
+  "external_ids": {
+    "tvdb_episode": 55702,
+    "tmdb_episode": 62476
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1783970.003/la-bataille-des-deux-springfield-a-tale-of-two-springfields",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF20.html",

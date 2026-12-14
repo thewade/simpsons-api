@@ -1,6 +1,5 @@
 {
   "id": "s09e04",
-  "tvdb": "55634",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Treehouse of Horror VIII",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 182,
+  "external_ids": {
+    "tvdb_episode": 55634,
+    "tmdb_episode": 62405
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_VIII",

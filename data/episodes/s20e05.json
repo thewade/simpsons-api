@@ -1,6 +1,5 @@
 {
   "id": "s20e05",
-  "tvdb": "404890",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Dangerous Curves",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 425,
+  "external_ids": {
+    "tvdb_episode": 404890,
+    "tmdb_episode": 62656
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4041942.001/souvenirs-dangereux",
     "wikipedia": "https://en.wikipedia.org/wiki/Dangerous_Curves_(The_Simpsons)",

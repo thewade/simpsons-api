@@ -1,6 +1,5 @@
 {
   "id": "s25e05",
-  "tvdb": "4705661",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Labor Pains",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 535,
+  "external_ids": {
+    "tvdb_episode": 4705661,
+    "tmdb_episode": 966228
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_714215.014/l-instinct-paternel",
     "wikipedia": "https://en.wikipedia.org/wiki/Labor_Pains_(The_Simpsons)",

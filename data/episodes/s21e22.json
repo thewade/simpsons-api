@@ -1,6 +1,5 @@
 {
   "id": "s21e22",
-  "tvdb": "2052411",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Bob Next Door",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 463,
+  "external_ids": {
+    "tvdb_episode": 2052411,
+    "tmdb_episode": 62676
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4410304.001/mon-voisin-le-bob",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Bob_Next_Door",

@@ -1,6 +1,5 @@
 {
   "id": "s34e21",
-  "tvdb": "9624917",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Clown V. Board of Education",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 749,
+  "external_ids": {
+    "tvdb_episode": 9624917,
+    "tmdb_episode": 4220024
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Clown_V._Board_of_Education",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Clown_contre_minist%C3%A8re_de_l'%C3%89ducation",

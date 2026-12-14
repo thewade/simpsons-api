@@ -1,6 +1,5 @@
 {
   "id": "s34e10",
-  "tvdb": "9456541",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Game Done Changed",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 738,
+  "external_ids": {
+    "tvdb_episode": 9456541,
+    "tmdb_episode": 4057778
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Game_Done_Changed",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_jeu_a_chang%C3%A9",

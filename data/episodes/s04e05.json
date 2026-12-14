@@ -1,6 +1,5 @@
 {
   "id": "s04e05",
-  "tvdb": "55515",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Treehouse of Horror III",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 64,
+  "external_ids": {
+    "tvdb_episode": 55515,
+    "tmdb_episode": 62289
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_III",

@@ -1,6 +1,5 @@
 {
   "id": "s29e08",
-  "tvdb": "6387839",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Mr. Lisa's Opus",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 626,
+  "external_ids": {
+    "tvdb_episode": 6387839,
+    "tmdb_episode": 1395280
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mr._Lisa's_Opus",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Opus_de_Lisa",

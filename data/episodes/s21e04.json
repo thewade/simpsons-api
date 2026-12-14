@@ -1,6 +1,5 @@
 {
   "id": "s21e04",
-  "tvdb": "1129251",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XX",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 445,
+  "external_ids": {
+    "tvdb_episode": 1129251,
+    "tmdb_episode": 62689
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XX",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XX",

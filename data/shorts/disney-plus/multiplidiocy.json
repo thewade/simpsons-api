@@ -9,6 +9,9 @@
       "date": "2025-11-18"
     }
   ],
+  "external_ids": {
+    "tmdb_episode": 6649253
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Multiplidiocy"
   }

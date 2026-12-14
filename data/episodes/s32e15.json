@@ -1,6 +1,5 @@
 {
   "id": "s32e15",
-  "tvdb": "8041336",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Do Pizza Bots Dream of Electric Guitars",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 699,
+  "external_ids": {
+    "tvdb_episode": 8041336,
+    "tmdb_episode": 2528756
+  },
   "links": {
     "wikipedia": null,
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Est-ce_que_les_bots_de_pizza_r%C3%AAvent_de_guitare_%C3%A9lectrique_%3F",

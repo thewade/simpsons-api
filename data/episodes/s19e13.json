@@ -1,6 +1,5 @@
 {
   "id": "s19e13",
-  "tvdb": "352332",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Debarted",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 413,
+  "external_ids": {
+    "tvdb_episode": 352332,
+    "tmdb_episode": 62644
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3722619.001/l-infiltre",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Debarted",

@@ -1,8 +1,10 @@
 {
   "id": "s13",
-  "tvdb": "2731",
   "titles": {
     "en": "Season Thirteen"
+  },
+  "external_ids": {
+    "tvdb_season": 2731
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_13",

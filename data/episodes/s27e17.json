@@ -1,6 +1,5 @@
 {
   "id": "s27e17",
-  "tvdb": "5445684",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Burns Cage",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 591,
+  "external_ids": {
+    "tvdb_episode": 5445684,
+    "tmdb_episode": 1183520
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Burns_Cage",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Cage_au_fol",

@@ -1,6 +1,5 @@
 {
   "id": "MG32",
-  "tvdb": "4350211",
   "titles": {
     "en": "Home Hypnotism"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350211,
+    "tmdb_episode": 62195
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Home_Hypnotism"
   }

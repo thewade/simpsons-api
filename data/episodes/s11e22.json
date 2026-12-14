@@ -1,6 +1,5 @@
 {
   "id": "s11e22",
-  "tvdb": "55700",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Behind the Laughter",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 248,
+  "external_ids": {
+    "tvdb_episode": 55700,
+    "tmdb_episode": 62462
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1783834.004/derriere-les-rires-behind-the-laughter",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF19.html",

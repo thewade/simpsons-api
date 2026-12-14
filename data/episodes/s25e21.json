@@ -1,6 +1,5 @@
 {
   "id": "s25e21",
-  "tvdb": "4835128",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Pay Pal",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 551,
+  "external_ids": {
+    "tvdb_episode": 4835128,
+    "tmdb_episode": 975262
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.015/la-fete-de-quartier",
     "wikipedia": "https://en.wikipedia.org/wiki/Pay_Pal_(The_Simpsons)",

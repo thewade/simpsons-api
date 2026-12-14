@@ -1,6 +1,5 @@
 {
   "id": "s26e18",
-  "tvdb": "5137481",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Peeping Mom",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 570,
+  "external_ids": {
+    "tvdb_episode": 5137481,
+    "tmdb_episode": 1049363
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.016/maman-bulldozer",
     "wikipedia": "https://en.wikipedia.org/wiki/Peeping_Mom",

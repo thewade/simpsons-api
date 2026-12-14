@@ -1,6 +1,5 @@
 {
   "id": "s22e18",
-  "tvdb": "3286751",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Great Simpsina",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 482,
+  "external_ids": {
+    "tvdb_episode": 3286751,
+    "tmdb_episode": 62704
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4620374.001/la-grande-simpsina",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Simpsina",

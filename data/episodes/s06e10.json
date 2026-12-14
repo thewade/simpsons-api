@@ -1,6 +1,5 @@
 {
   "id": "s06e10",
-  "tvdb": "55564",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Grampa vs. Sexual Inadequacy",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 113,
+  "external_ids": {
+    "tvdb_episode": 55564,
+    "tmdb_episode": 62334
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_154051.001/la-potion-magique",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F07.html",

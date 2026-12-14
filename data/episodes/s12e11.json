@@ -1,6 +1,5 @@
 {
   "id": "s12e11",
-  "tvdb": "55711",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Worst Episode Ever",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 259,
+  "external_ids": {
+    "tvdb_episode": 55711,
+    "tmdb_episode": 62482
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1818877.003/le-pire-episode",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF08.html",

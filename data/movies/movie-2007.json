@@ -1,6 +1,5 @@
 {
   "id": "movie-2007",
-  "tvdb": "355231",
   "titles": {
     "en": "The Simpsons Movie",
     "fr-FR": "Les Simpson, le film",
@@ -33,11 +32,29 @@
       "network": "Theatrical"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 355231,
+    "tvdb_movie": 795,
+    "tmdb_movie": 35
+  },
   "links": {
     "tvdb_movie": "https://thetvdb.com/movies/the-simpsons-movie",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_Movie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson,_le_film"
   },
+  "sources": [
+    {
+      "publisher": "Wikidata",
+      "title": "The Simpsons Movie",
+      "type": "reference_database",
+      "url": "https://www.wikidata.org/wiki/Q65280379",
+      "accessed_at": "2026-12-13",
+      "supports": [
+        "TMDB movie ID",
+        "TVDB movie ID"
+      ]
+    }
+  ],
   "amazon_listings": [
     {
       "url": "https://www.amazon.ca/dp/B000WOQKAS",

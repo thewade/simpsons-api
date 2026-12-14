@@ -1,6 +1,5 @@
 {
   "id": "s37e06",
-  "tvdb": "11324999",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart 'N' Frink",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 796,
+  "external_ids": {
+    "tvdb_episode": 11324999,
+    "tmdb_episode": 6662002
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_'N'_Frink",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Donjons_et_Dragon_de_Komodo",

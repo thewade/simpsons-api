@@ -1,6 +1,5 @@
 {
   "id": "s06e12",
-  "tvdb": "55566",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer the Great",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 115,
+  "external_ids": {
+    "tvdb_episode": 55566,
+    "tmdb_episode": 62339
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_164627.001/homer-le-grand",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F09.html",

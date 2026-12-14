@@ -1,6 +1,5 @@
 {
   "id": "s31e14",
-  "tvdb": "7540186",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart the Bad Guy",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 676,
+  "external_ids": {
+    "tvdb_episode": 7540186,
+    "tmdb_episode": 2162537
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_the_Bad_Guy",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_le_m%C3%A9chant",

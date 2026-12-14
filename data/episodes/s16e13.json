@@ -1,6 +1,5 @@
 {
   "id": "s16e13",
-  "tvdb": "55800",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mobile Homer",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 348,
+  "external_ids": {
+    "tvdb_episode": 55800,
+    "tmdb_episode": 62577
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2931007.001/mobile-homer",
     "wikipedia": "https://en.wikipedia.org/wiki/Mobile_Homer",

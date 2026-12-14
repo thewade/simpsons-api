@@ -1,6 +1,5 @@
 {
   "id": "s18e10",
-  "tvdb": "313747",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Wife Aquatic",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 388,
+  "external_ids": {
+    "tvdb_episode": 313747,
+    "tmdb_episode": 62619
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3444626.001/les-aqua-tics",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Wife_Aquatic",

@@ -1,6 +1,5 @@
 {
   "id": "s36e02",
-  "tvdb": "10676058",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Yellow Lotus",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 770,
+  "external_ids": {
+    "tvdb_episode": 10676058,
+    "tmdb_episode": 5505009
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Yellow_Lotus",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Lotus_jaune",

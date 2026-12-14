@@ -1,6 +1,5 @@
 {
   "id": "s29e07",
-  "tvdb": "6380889",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Singin' in the Lane",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 625,
+  "external_ids": {
+    "tvdb_episode": 6380889,
+    "tmdb_episode": 1394949
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_800741.015/chantons-sur-la-piste",
     "wikipedia": "https://en.wikipedia.org/wiki/Singin'_in_the_Lane",

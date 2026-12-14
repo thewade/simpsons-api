@@ -1,6 +1,5 @@
 {
   "id": "s31e01",
-  "tvdb": "7250120",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Winter of Our Monetized Content",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 663,
+  "external_ids": {
+    "tvdb_episode": 7250120,
+    "tmdb_episode": 1905561
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Winter_of_Our_Monetized_Content",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Hiver_de_nos_contenus_mon%C3%A9tis%C3%A9s",

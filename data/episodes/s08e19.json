@@ -1,6 +1,5 @@
 {
   "id": "s08e19",
-  "tvdb": "55624",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Grade School Confidential",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 172,
+  "external_ids": {
+    "tvdb_episode": 55624,
+    "tmdb_episode": 62393
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_728882.001/l-amour-pedagogique",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F09.html",

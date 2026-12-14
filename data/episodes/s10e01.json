@@ -1,6 +1,5 @@
 {
   "id": "s10e01",
-  "tvdb": "55656",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lard of the Dance",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 204,
+  "external_ids": {
+    "tvdb_episode": 55656,
+    "tmdb_episode": 62445
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lard_of_the_Dance",

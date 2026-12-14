@@ -1,6 +1,5 @@
 {
   "id": "s24e20",
-  "tvdb": "4444267",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Fabulous Faker Boy",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 528,
+  "external_ids": {
+    "tvdb_episode": 4444267,
+    "tmdb_episode": 62749
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.018/un-talent-cache",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Fabulous_Faker_Boy",

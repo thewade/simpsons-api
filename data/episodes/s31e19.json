@@ -1,6 +1,5 @@
 {
   "id": "s31e19",
-  "tvdb": "7644962",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Warrin' Priests",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 681,
+  "external_ids": {
+    "tvdb_episode": 7644962,
+    "tmdb_episode": 2234005
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Warrin'_Priests",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pr%C3%AAtres_en_guerre",

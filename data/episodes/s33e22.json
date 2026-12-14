@@ -1,6 +1,5 @@
 {
   "id": "s33e22",
-  "tvdb": "9040325",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Poorhouse Rock",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 728,
+  "external_ids": {
+    "tvdb_episode": 9040325,
+    "tmdb_episode": 3680070
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Poorhouse_Rock",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Rock_%C3%A0_la_maison_des_pauvres",

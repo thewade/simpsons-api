@@ -1,6 +1,5 @@
 {
   "id": "s13e22",
-  "tvdb": "55743",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Papa's Got a Brand New Badge",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 291,
+  "external_ids": {
+    "tvdb_episode": 55743,
+    "tmdb_episode": 62509
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Poppa's_Got_a_Brand_New_Badge",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Flic_de_choc",

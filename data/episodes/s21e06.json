@@ -1,6 +1,5 @@
 {
   "id": "s21e06",
-  "tvdb": "420661",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Pranks and Greens",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 447,
+  "external_ids": {
+    "tvdb_episode": 420661,
+    "tmdb_episode": 62670
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4302177.001/farces-et-agapes",
     "wikipedia": "https://en.wikipedia.org/wiki/Pranks_and_Greens",

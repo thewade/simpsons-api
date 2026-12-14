@@ -1,6 +1,5 @@
 {
   "id": "s13e03",
-  "tvdb": "55724",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer the Moe",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 272,
+  "external_ids": {
+    "tvdb_episode": 55724,
+    "tmdb_episode": 62499
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Moe",

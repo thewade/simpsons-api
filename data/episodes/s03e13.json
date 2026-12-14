@@ -1,6 +1,5 @@
 {
   "id": "s03e13",
-  "tvdb": "55499",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Radio Bart",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 48,
+  "external_ids": {
+    "tvdb_episode": 55499,
+    "tmdb_episode": 62279
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Radio_Bart",

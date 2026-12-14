@@ -1,6 +1,5 @@
 {
   "id": "s21e17",
-  "tvdb": "1922461",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "American History X-cellent",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 458,
+  "external_ids": {
+    "tvdb_episode": 1922461,
+    "tmdb_episode": 62684
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4375437.001/a-tyran-tyran-et-demi",
     "wikipedia": "https://en.wikipedia.org/wiki/American_History_X-cellent",

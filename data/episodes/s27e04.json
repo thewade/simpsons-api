@@ -1,6 +1,5 @@
 {
   "id": "s27e04",
-  "tvdb": "5278964",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Halloween of Horror",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 578,
+  "external_ids": {
+    "tvdb_episode": 5278964,
+    "tmdb_episode": 1130983
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Halloween_of_Horror",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Halloween_d'horreur",

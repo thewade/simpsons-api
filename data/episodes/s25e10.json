@@ -1,6 +1,5 @@
 {
   "id": "s25e10",
-  "tvdb": "4721165",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Married to the Blob",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 540,
+  "external_ids": {
+    "tvdb_episode": 4721165,
+    "tmdb_episode": 970374
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_715153.022/le-mariage-du-blob",
     "wikipedia": "https://en.wikipedia.org/wiki/Married_to_the_Blob",

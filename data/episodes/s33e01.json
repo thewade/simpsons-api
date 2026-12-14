@@ -1,6 +1,5 @@
 {
   "id": "s33e01",
-  "tvdb": "8576051",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Star of the Backstage",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 707,
+  "external_ids": {
+    "tvdb_episode": 8576051,
+    "tmdb_episode": 2914234
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Star_of_the_Backstage",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Star_des_coulisses",

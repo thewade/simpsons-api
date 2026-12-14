@@ -1,6 +1,5 @@
 {
   "id": "MG48",
-  "tvdb": "4350220",
   "titles": {
     "en": "TV Simpsons"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350220,
+    "tmdb_episode": 62203
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/TV_Simpsons"
   }

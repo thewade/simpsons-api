@@ -1,6 +1,5 @@
 {
   "id": "s02e15",
-  "tvdb": "55479",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Oh Brother, Where Art Thou?",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 28,
+  "external_ids": {
+    "tvdb_episode": 55479,
+    "tmdb_episode": 62257
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F16.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Oh_Brother,_Where_Art_Thou%3F",

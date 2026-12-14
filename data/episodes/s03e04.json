@@ -1,6 +1,5 @@
 {
   "id": "s03e04",
-  "tvdb": "55490",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart the Murderer",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 39,
+  "external_ids": {
+    "tvdb_episode": 55490,
+    "tmdb_episode": 62262
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_the_Murderer",

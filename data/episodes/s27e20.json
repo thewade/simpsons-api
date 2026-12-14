@@ -1,6 +1,5 @@
 {
   "id": "s27e20",
-  "tvdb": "5445685",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "To Courier with Love",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 594,
+  "external_ids": {
+    "tvdb_episode": 5445685,
+    "tmdb_episode": 1189950
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/To_Courier_with_Love",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Souvenirs_de_Paris",

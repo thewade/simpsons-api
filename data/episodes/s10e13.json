@@ -1,6 +1,5 @@
 {
   "id": "s10e13",
-  "tvdb": "55668",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer to the Max",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 216,
+  "external_ids": {
+    "tvdb_episode": 55668,
+    "tmdb_episode": 62439
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_to_the_Max",

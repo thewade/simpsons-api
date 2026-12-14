@@ -1,6 +1,5 @@
 {
   "id": "s24e22",
-  "tvdb": "4457941",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Dangers on a Train",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 530,
+  "external_ids": {
+    "tvdb_episode": 4457941,
+    "tmdb_episode": 62753
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_709653.015/les-dangers-du-train",
     "wikipedia": "https://en.wikipedia.org/wiki/Dangers_on_a_Train",

@@ -1,6 +1,5 @@
 {
   "id": "s19e14",
-  "tvdb": "352333",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Dial 'N' for Nerder",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 414,
+  "external_ids": {
+    "tvdb_episode": 352333,
+    "tmdb_episode": 62636
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3721960.001/c-comme-cretin",
     "wikipedia": "https://en.wikipedia.org/wiki/Dial_'N'_for_Nerder",

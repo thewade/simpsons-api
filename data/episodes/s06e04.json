@@ -1,6 +1,5 @@
 {
   "id": "s06e04",
-  "tvdb": "55558",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Itchy & Scratchy Land",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 107,
+  "external_ids": {
+    "tvdb_episode": 55558,
+    "tmdb_episode": 62349
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Itchy_&_Scratchy_Land",

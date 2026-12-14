@@ -1,6 +1,5 @@
 {
   "id": "s20e15",
-  "tvdb": "420654",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Wedding for Disaster",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 435,
+  "external_ids": {
+    "tvdb_episode": 420654,
+    "tmdb_episode": 62661
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4051741.001/mariage-en-sinistre",
     "wikipedia": "https://en.wikipedia.org/wiki/Wedding_for_Disaster",

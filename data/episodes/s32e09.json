@@ -1,6 +1,5 @@
 {
   "id": "s32e09",
-  "tvdb": "7948522",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Sorry Not Sorry",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 693,
+  "external_ids": {
+    "tvdb_episode": 7948522,
+    "tmdb_episode": 2505404
+  },
   "links": {
     "wikipedia": null,
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pas_d'excuse",

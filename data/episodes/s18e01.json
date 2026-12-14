@@ -1,6 +1,5 @@
 {
   "id": "s18e01",
-  "tvdb": "308858",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Mook, the Chef, the Wife and Her Homer",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 379,
+  "external_ids": {
+    "tvdb_episode": 308858,
+    "tmdb_episode": 62621
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Mook,_the_Chef,_the_Wife_and_Her_Homer",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Parrain_par_int%C3%A9rim",

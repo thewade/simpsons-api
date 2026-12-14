@@ -1,6 +1,5 @@
 {
   "id": "s34e15",
-  "tvdb": "9551139",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bartless",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 743,
+  "external_ids": {
+    "tvdb_episode": 9551139,
+    "tmdb_episode": 4166361
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bartless",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sans_Bart",

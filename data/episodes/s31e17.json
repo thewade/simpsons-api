@@ -1,6 +1,5 @@
 {
   "id": "s31e17",
-  "tvdb": "7593158",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Highway to Well",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 679,
+  "external_ids": {
+    "tvdb_episode": 7593158,
+    "tmdb_episode": 2188240
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Highway_to_Well",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Droit_au_puits",

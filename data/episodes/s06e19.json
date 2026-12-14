@@ -1,6 +1,5 @@
 {
   "id": "s06e19",
-  "tvdb": "55573",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lisa's Wedding",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 122,
+  "external_ids": {
+    "tvdb_episode": 55573,
+    "tmdb_episode": 62340
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_188688.001/le-mariage-de-lisa",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F15.html",

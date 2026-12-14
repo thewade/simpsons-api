@@ -1,6 +1,5 @@
 {
   "id": "s04e16",
-  "tvdb": "55526",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Duffless",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 75,
+  "external_ids": {
+    "tvdb_episode": 55526,
+    "tmdb_episode": 62303
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F14.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Duffless",

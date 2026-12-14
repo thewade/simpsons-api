@@ -1,6 +1,5 @@
 {
   "id": "s25e18",
-  "tvdb": "4835124",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Days of Future Future",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 548,
+  "external_ids": {
+    "tvdb_episode": 4835124,
+    "tmdb_episode": 973983
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_718039.015/le-futur-avenir",
     "wikipedia": "https://en.wikipedia.org/wiki/Days_of_Future_Future",

@@ -1,6 +1,5 @@
 {
   "id": "s25e07",
-  "tvdb": "4717074",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Yellow Subterfuge",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 537,
+  "external_ids": {
+    "tvdb_episode": 4717074,
+    "tmdb_episode": 968808
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_714215.016/bart-se-fait-avoir",
     "wikipedia": "https://en.wikipedia.org/wiki/Yellow_Subterfuge",

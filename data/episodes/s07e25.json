@@ -1,6 +1,5 @@
 {
   "id": "s07e25",
-  "tvdb": "55605",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Summer of 4 Ft. 2",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 153,
+  "external_ids": {
+    "tvdb_episode": 55605,
+    "tmdb_episode": 62361
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_666693.001/la-bande-a-lisa",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F22.html",

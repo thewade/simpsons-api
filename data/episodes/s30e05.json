@@ -1,6 +1,5 @@
 {
   "id": "s30e05",
-  "tvdb": "6859016",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Baby You Can't Drive My Car",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 644,
+  "external_ids": {
+    "tvdb_episode": 6859016,
+    "tmdb_episode": 1601223
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Baby_You_Can't_Drive_My_Car",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Autonhomer",

@@ -1,6 +1,5 @@
 {
   "id": "s21e09",
-  "tvdb": "1129301",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Thursdays with Abie",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 450,
+  "external_ids": {
+    "tvdb_episode": 1129301,
+    "tmdb_episode": 62671
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4323137.001/une-lecon-de-vie",
     "wikipedia": "https://en.wikipedia.org/wiki/Thursdays_with_Abie",

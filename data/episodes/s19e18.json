@@ -1,6 +1,5 @@
 {
   "id": "s19e18",
-  "tvdb": "365752",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Any Given Sundance",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 418,
+  "external_ids": {
+    "tvdb_episode": 365752,
+    "tmdb_episode": 62631
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Any_Given_Sundance",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_fait_son_festival",

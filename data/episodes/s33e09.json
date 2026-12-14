@@ -1,6 +1,5 @@
 {
   "id": "s33e09",
-  "tvdb": "8766832",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Mothers and Other Strangers",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 715,
+  "external_ids": {
+    "tvdb_episode": 8766832,
+    "tmdb_episode": 3271556
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mothers_and_Other_Strangers",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_M%C3%A8res_et_les_Autres_%C3%89trangers",

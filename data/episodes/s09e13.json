@@ -1,6 +1,5 @@
 {
   "id": "s09e13",
-  "tvdb": "55643",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Joy of Sect",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 191,
+  "external_ids": {
+    "tvdb_episode": 55643,
+    "tmdb_episode": 62411
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F23.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Joy_of_Sect",

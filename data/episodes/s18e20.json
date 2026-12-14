@@ -1,6 +1,5 @@
 {
   "id": "s18e20",
-  "tvdb": "319718",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Stop or My Dog Will Shoot",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 398,
+  "external_ids": {
+    "tvdb_episode": 319718,
+    "tmdb_episode": 62611
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3454059.001/petit-papa-noel-superflic",
     "wikipedia": "https://en.wikipedia.org/wiki/Stop,_or_My_Dog_Will_Shoot!",

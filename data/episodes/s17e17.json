@@ -1,6 +1,5 @@
 {
   "id": "s17e17",
-  "tvdb": "302878",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Kiss Kiss, Bang Bangalore",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 373,
+  "external_ids": {
+    "tvdb_episode": 302878,
+    "tmdb_episode": 62599
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Kiss_Kiss,_Bang_Bangalore",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Notre_Homer_qui_%C3%AAtes_un_dieu",

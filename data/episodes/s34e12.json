@@ -1,6 +1,5 @@
 {
   "id": "s34e12",
-  "tvdb": "9491689",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "My Life as a Vlog",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 740,
+  "external_ids": {
+    "tvdb_episode": 9491689,
+    "tmdb_episode": 4090730
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/My_Life_as_a_Vlog",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ma_vie_en_vlog",

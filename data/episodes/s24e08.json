@@ -1,6 +1,5 @@
 {
   "id": "s24e08",
-  "tvdb": "4377348",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "To Cur with Love",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 516,
+  "external_ids": {
+    "tvdb_episode": 4377348,
+    "tmdb_episode": 62742
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_706839.016/nom-d-un-chien",
     "wikipedia": "https://en.wikipedia.org/wiki/To_Cur_with_Love",

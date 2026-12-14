@@ -1,6 +1,5 @@
 {
   "id": "s11e19",
-  "tvdb": "55697",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Kill the Alligator and Run",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 245,
+  "external_ids": {
+    "tvdb_episode": 55697,
+    "tmdb_episode": 62454
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1563632.001/folies-homeriques-kill-the-alligator-and-run",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF16.html",

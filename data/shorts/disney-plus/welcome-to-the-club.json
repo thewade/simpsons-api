@@ -1,6 +1,5 @@
 {
   "id": "welcome-to-the-club",
-  "tvdb": "9342175",
   "titles": {
     "en": "Welcome to the Club",
     "fr": "Bienvenue au club"
@@ -20,6 +19,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 9342175,
+    "tmdb_movie": 1015602
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Welcome_to_the_Club_(2022_film)"
   },

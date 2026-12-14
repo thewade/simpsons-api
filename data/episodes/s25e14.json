@@ -1,6 +1,5 @@
 {
   "id": "s25e14",
-  "tvdb": "4771200",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Winter of His Content",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 544,
+  "external_ids": {
+    "tvdb_episode": 4771200,
+    "tmdb_episode": 972972
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_717106.014/un-hiver-de-reve",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Winter_of_His_Content",

@@ -1,6 +1,5 @@
 {
   "id": "s11e10",
-  "tvdb": "55688",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Little Big Mom",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 236,
+  "external_ids": {
+    "tvdb_episode": 55688,
+    "tmdb_episode": 62464
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1513081.001/big-mama-lisa-little-big-mom",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF04.html",

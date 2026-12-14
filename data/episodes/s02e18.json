@@ -1,6 +1,5 @@
 {
   "id": "s02e18",
-  "tvdb": "55482",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Brush with Greatness",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 31,
+  "external_ids": {
+    "tvdb_episode": 55482,
+    "tmdb_episode": 62260
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Brush_with_Greatness",

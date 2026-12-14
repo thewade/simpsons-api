@@ -1,6 +1,5 @@
 {
   "id": "s08e09",
-  "tvdb": "55614",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "El Viaje Misterioso de Nuestro Jomer",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 162,
+  "external_ids": {
+    "tvdb_episode": 55614,
+    "tmdb_episode": 62403
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_698920.001/le-mysterieux-voyage-d-homer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F24.html",

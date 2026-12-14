@@ -1,6 +1,5 @@
 {
   "id": "s20e20",
-  "tvdb": "420659",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Four Great Women and a Manicure",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 440,
+  "external_ids": {
+    "tvdb_episode": 420659,
+    "tmdb_episode": 62650
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Four_Great_Women_and_a_Manicure",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Manucure_pour_4_femmes",

@@ -1,6 +1,5 @@
 {
   "id": "s26e08",
-  "tvdb": "5032293",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Covercraft",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 560,
+  "external_ids": {
+    "tvdb_episode": 5032293,
+    "tmdb_episode": 1004856
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_722705.015/covercraft",
     "wikipedia": "https://en.wikipedia.org/wiki/Covercraft",

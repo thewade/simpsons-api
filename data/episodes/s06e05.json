@@ -1,6 +1,5 @@
 {
   "id": "s06e05",
-  "tvdb": "55559",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Sideshow Bob Roberts",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 108,
+  "external_ids": {
+    "tvdb_episode": 55559,
+    "tmdb_episode": 62332
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_137474.001/le-maire-est-amer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F02.html",

@@ -1,6 +1,5 @@
 {
   "id": "s26e17",
-  "tvdb": "5135251",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Waiting for Duffman",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 569,
+  "external_ids": {
+    "tvdb_episode": 5135251,
+    "tmdb_episode": 1043390
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Waiting_for_Duffman",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Nouveau_Duffman",

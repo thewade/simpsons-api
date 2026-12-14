@@ -1,6 +1,5 @@
 {
   "id": "s33e19",
-  "tvdb": "9040322",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Girls Just Shauna Have Fun",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 725,
+  "external_ids": {
+    "tvdb_episode": 9040322,
+    "tmdb_episode": 3680067
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Girls_Just_Shauna_Have_Fun",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_filles_veulent_s'amuser",

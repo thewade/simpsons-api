@@ -1,6 +1,5 @@
 {
   "id": "s27e21",
-  "tvdb": "5445687",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Simprovised",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 595,
+  "external_ids": {
+    "tvdb_episode": 5445687,
+    "tmdb_episode": 1189951
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Simprovised",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simprovise",

@@ -1,6 +1,5 @@
 {
   "id": "s12e21",
-  "tvdb": "55721",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Simpsons Tall Tales",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 269,
+  "external_ids": {
+    "tvdb_episode": 55721,
+    "tmdb_episode": 62480
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1861872.001/histoires-de-clochard-tall-tales",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF17.html",

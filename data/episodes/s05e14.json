@@ -1,6 +1,5 @@
 {
   "id": "s05e14",
-  "tvdb": "55546",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lisa vs. Malibu Stacy",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 95,
+  "external_ids": {
+    "tvdb_episode": 55546,
+    "tmdb_episode": 62320
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F12.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_vs._Malibu_Stacy",

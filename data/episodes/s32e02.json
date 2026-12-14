@@ -1,6 +1,5 @@
 {
   "id": "s32e02",
-  "tvdb": "7859510",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "I, Carumbus",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 686,
+  "external_ids": {
+    "tvdb_episode": 7859510,
+    "tmdb_episode": 2445645
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/I,_Carumbus",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/A%C3%AFe,_Carumbus",

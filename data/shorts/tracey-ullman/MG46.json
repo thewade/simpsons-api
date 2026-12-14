@@ -1,6 +1,5 @@
 {
   "id": "MG46",
-  "tvdb": "4350216",
   "titles": {
     "en": "Bart of the Jungle"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350216,
+    "tmdb_episode": 62198
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Bart_of_the_Jungle"
   }

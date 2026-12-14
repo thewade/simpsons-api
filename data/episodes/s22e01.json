@@ -1,6 +1,5 @@
 {
   "id": "s22e01",
-  "tvdb": "2240091",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Elementary School Musical",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 465,
+  "external_ids": {
+    "tvdb_episode": 2240091,
+    "tmdb_episode": 62690
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4615063.001/cours-elementaire-musical",
     "wikipedia": "https://en.wikipedia.org/wiki/Elementary_School_Musical_(The_Simpsons)",

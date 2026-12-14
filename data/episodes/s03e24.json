@@ -1,6 +1,5 @@
 {
   "id": "s03e24",
-  "tvdb": "55510",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Brother, Can You Spare Two Dimes?",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 59,
+  "external_ids": {
+    "tvdb_episode": 55510,
+    "tmdb_episode": 62278
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F23.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Brother,_Can_You_Spare_Two_Dimes%3F",

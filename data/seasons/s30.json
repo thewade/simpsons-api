@@ -1,8 +1,10 @@
 {
   "id": "s30",
-  "tvdb": "765447",
   "titles": {
     "en": "Season Thirty"
+  },
+  "external_ids": {
+    "tvdb_season": 765447
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_30",

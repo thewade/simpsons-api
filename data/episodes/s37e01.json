@@ -1,6 +1,5 @@
 {
   "id": "s37e01",
-  "tvdb": "11264702",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Thrifty Ways to Thieve Your Mother",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 791,
+  "external_ids": {
+    "tvdb_episode": 11264702,
+    "tmdb_episode": 6524120
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Thrifty_Ways_to_Thieve_Your_Mother",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Victimes_de_la_mode",

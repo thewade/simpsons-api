@@ -1,8 +1,10 @@
 {
   "id": "s38",
-  "tvdb": "2263964",
   "titles": {
     "en": "Season Thirty-Eight"
+  },
+  "external_ids": {
+    "tvdb_season": 2263964
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_38",

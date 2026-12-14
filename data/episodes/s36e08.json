@@ -1,6 +1,5 @@
 {
   "id": "s36e08",
-  "tvdb": "10834806",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Convenience Airways",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 776,
+  "external_ids": {
+    "tvdb_episode": 10834806,
+    "tmdb_episode": 5782593
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Convenience_Airways",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Air_Confort",

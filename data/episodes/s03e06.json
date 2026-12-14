@@ -1,6 +1,5 @@
 {
   "id": "s03e06",
-  "tvdb": "55492",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Like Father, Like Clown",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 41,
+  "external_ids": {
+    "tvdb_episode": 55492,
+    "tmdb_episode": 62267
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F05.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Like_Father,_Like_Clown",

@@ -1,6 +1,5 @@
 {
   "id": "s18e12",
-  "tvdb": "313749",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Little Big Girl",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 390,
+  "external_ids": {
+    "tvdb_episode": 313749,
+    "tmdb_episode": 62614
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Little_Big_Girl",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Little_Big_Lisa",

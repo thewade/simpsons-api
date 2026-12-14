@@ -1,6 +1,5 @@
 {
   "id": "s31e02",
-  "tvdb": "7363499",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Go Big or Go Homer",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 664,
+  "external_ids": {
+    "tvdb_episode": 7363499,
+    "tmdb_episode": 1942102
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Go_Big_or_Go_Homer",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Vise_haut_ou_vise_Homer",

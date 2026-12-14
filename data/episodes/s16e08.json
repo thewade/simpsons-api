@@ -1,6 +1,5 @@
 {
   "id": "s16e08",
-  "tvdb": "55795",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer and Ned's Hail Mary Pass",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 343,
+  "external_ids": {
+    "tvdb_episode": 55795,
+    "tmdb_episode": 62572
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_and_Ned's_Hail_Mary_Pass",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/D%C3%A9luge_au_stade",

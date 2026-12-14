@@ -1,6 +1,5 @@
 {
   "id": "s13e15",
-  "tvdb": "55736",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Blame It on Lisa",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 284,
+  "external_ids": {
+    "tvdb_episode": 55736,
+    "tmdb_episode": 62495
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Blame_It_on_Lisa",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Aventures_au_Br%C3%A9sil",

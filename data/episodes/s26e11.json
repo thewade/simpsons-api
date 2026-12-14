@@ -1,6 +1,5 @@
 {
   "id": "s26e11",
-  "tvdb": "5044938",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart's New Friend",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 563,
+  "external_ids": {
+    "tvdb_episode": 5044938,
+    "tmdb_episode": 1004855
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.016/le-nouvel-ami-de-bart",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_New_Friend",

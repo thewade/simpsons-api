@@ -1,6 +1,5 @@
 {
   "id": "s17e20",
-  "tvdb": "307097",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Regarding Margie",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 376,
+  "external_ids": {
+    "tvdb_episode": 307097,
+    "tmdb_episode": 62595
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3251820.001/a-propos-de-marge",
     "wikipedia": "https://en.wikipedia.org/wiki/Regarding_Margie",

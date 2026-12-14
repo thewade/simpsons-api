@@ -1,6 +1,5 @@
 {
   "id": "s29e05",
-  "tvdb": "6355042",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Grampy Can Ya Hear Me",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 623,
+  "external_ids": {
+    "tvdb_episode": 6355042,
+    "tmdb_episode": 1382761
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_800741.013/grand-pere-tu-m-entends",
     "wikipedia": "https://en.wikipedia.org/wiki/Grampy_Can_Ya_Hear_Me",

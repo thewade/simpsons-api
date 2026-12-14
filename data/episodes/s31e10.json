@@ -1,6 +1,5 @@
 {
   "id": "s31e10",
-  "tvdb": "7460303",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bobby, It's Cold Outside",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 672,
+  "external_ids": {
+    "tvdb_episode": 7460303,
+    "tmdb_episode": 1987529
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bobby,_It's_Cold_Outside",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bobby,_il_fait_froid_dehors",

@@ -1,6 +1,5 @@
 {
   "id": "s01e08",
-  "tvdb": "55459",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Telltale Head",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 8,
+  "external_ids": {
+    "tvdb_episode": 55459,
+    "tmdb_episode": 62229
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G07.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Telltale_Head",

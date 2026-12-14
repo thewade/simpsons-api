@@ -1,6 +1,5 @@
 {
   "id": "s17e01",
-  "tvdb": "302862",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bonfire of the Manatees",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 357,
+  "external_ids": {
+    "tvdb_episode": 302862,
+    "tmdb_episode": 62603
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3172188.001/ma-femme-s-appelle-reviens",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Bonfire_of_the_Manatees",

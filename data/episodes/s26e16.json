@@ -1,6 +1,5 @@
 {
   "id": "s26e16",
-  "tvdb": "5127520",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Sky Police",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 568,
+  "external_ids": {
+    "tvdb_episode": 5127520,
+    "tmdb_episode": 1043141
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.015/police-du-ciel",
     "wikipedia": "https://en.wikipedia.org/wiki/Sky_Police",

@@ -1,6 +1,5 @@
 {
   "id": "s15e22",
-  "tvdb": "55787",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Fraudcast News",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 335,
+  "external_ids": {
+    "tvdb_episode": 55787,
+    "tmdb_episode": 62541
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Fraudcast_News",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Canard_d%C3%A9cha%C3%AEn%C3%A9_(Les_Simpson)",

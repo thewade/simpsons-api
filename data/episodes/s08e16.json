@@ -1,6 +1,5 @@
 {
   "id": "s08e16",
-  "tvdb": "55621",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Brother from Another Series",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 169,
+  "external_ids": {
+    "tvdb_episode": 55621,
+    "tmdb_episode": 62400
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_760483.001/les-freres-ennemis",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F14.html",

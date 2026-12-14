@@ -1,8 +1,10 @@
 {
   "id": "s14",
-  "tvdb": "2732",
   "titles": {
     "en": "Season Fourteen"
+  },
+  "external_ids": {
+    "tvdb_season": 2732
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_14",

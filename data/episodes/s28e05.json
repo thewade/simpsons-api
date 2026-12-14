@@ -1,6 +1,5 @@
 {
   "id": "s28e05",
-  "tvdb": "5745491",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Trust but Clarify",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 601,
+  "external_ids": {
+    "tvdb_episode": 5745491,
+    "tmdb_episode": 1233504
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Trust_but_Clarify",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Faites_confiance_mais_clarifiez",

@@ -1,6 +1,5 @@
 {
   "id": "MG27",
-  "tvdb": "4350199",
   "titles": {
     "en": "The Money Jar"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350199,
+    "tmdb_episode": 62182
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Money_Jar"
   }

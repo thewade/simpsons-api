@@ -1,6 +1,5 @@
 {
   "id": "s37e04",
-  "tvdb": "11324997",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Men Behaving Manly",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 794,
+  "external_ids": {
+    "tvdb_episode": 11324997,
+    "tmdb_episode": 6413990
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Men_Behaving_Manly",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Des_hommes_virils",

@@ -1,6 +1,5 @@
 {
   "id": "s03e03",
-  "tvdb": "55489",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "When Flanders Failed",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 38,
+  "external_ids": {
+    "tvdb_episode": 55489,
+    "tmdb_episode": 62261
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F23.html",
     "wikipedia": "https://en.wikipedia.org/wiki/When_Flanders_Failed",

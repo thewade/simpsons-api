@@ -1,6 +1,5 @@
 {
   "id": "s22e16",
-  "tvdb": "2845781",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "A Midsummer's Nice Dream",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 480,
+  "external_ids": {
+    "tvdb_episode": 2845781,
+    "tmdb_episode": 62702
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618767.001/songe-d-un-ennui-d-ete",
     "wikipedia": "https://en.wikipedia.org/wiki/A_Midsummer's_Nice_Dream",

@@ -1,6 +1,5 @@
 {
   "id": "s29e12",
-  "tvdb": "6497759",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homer Is Where the Art Isn't",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 630,
+  "external_ids": {
+    "tvdb_episode": 6497759,
+    "tmdb_episode": 1423672
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Is_Where_the_Art_Isn't",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_est_l%C3%A0_o%C3%B9_n'est_pas_l'art",

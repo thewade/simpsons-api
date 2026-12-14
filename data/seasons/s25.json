@@ -1,8 +1,10 @@
 {
   "id": "s25",
-  "tvdb": "523483",
   "titles": {
     "en": "Season Twenty-Five"
+  },
+  "external_ids": {
+    "tvdb_season": 523483
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_25",

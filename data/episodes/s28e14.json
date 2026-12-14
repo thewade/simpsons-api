@@ -1,6 +1,5 @@
 {
   "id": "s28e14",
-  "tvdb": "5927671",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Fatzcarraldo",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 610,
+  "external_ids": {
+    "tvdb_episode": 5927671,
+    "tmdb_episode": 1273069
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Fatzcarraldo",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fastcarraldo",

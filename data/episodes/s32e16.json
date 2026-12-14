@@ -1,6 +1,5 @@
 {
   "id": "s32e16",
-  "tvdb": "8041337",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Manger Things",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 700,
+  "external_ids": {
+    "tvdb_episode": 8041337,
+    "tmdb_episode": 2528757
+  },
   "links": {
     "wikipedia": null,
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ph%C3%A9nom%C3%A8nes_paranormaux_(Les_Simpson)",

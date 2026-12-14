@@ -1,6 +1,5 @@
 {
   "id": "s34e16",
-  "tvdb": "9624912",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Hostile Kirk Place",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 744,
+  "external_ids": {
+    "tvdb_episode": 9624912,
+    "tmdb_episode": 4166364
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Hostile_Kirk_Place",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Kirk_la_Menace",

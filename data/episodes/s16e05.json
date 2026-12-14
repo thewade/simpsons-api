@@ -1,6 +1,5 @@
 {
   "id": "s16e05",
-  "tvdb": "55792",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Fat Man and Little Boy",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 340,
+  "external_ids": {
+    "tvdb_episode": 55792,
+    "tmdb_episode": 62564
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2921880.001/business-bart",
     "wikipedia": "https://en.wikipedia.org/wiki/Fat_Man_and_Little_Boy_(The_Simpsons)",

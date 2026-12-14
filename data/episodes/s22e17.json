@@ -1,6 +1,5 @@
 {
   "id": "s22e17",
-  "tvdb": "3286691",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Love Is a Many Strangled Thing",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 481,
+  "external_ids": {
+    "tvdb_episode": 3286691,
+    "tmdb_episode": 62708
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618787.001/l-amour-a-couper-le-souffle",
     "wikipedia": "https://en.wikipedia.org/wiki/Love_Is_a_Many_Strangled_Thing",

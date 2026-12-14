@@ -1,6 +1,5 @@
 {
   "id": "s05e01",
-  "tvdb": "55533",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer's Barbershop Quartet",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 82,
+  "external_ids": {
+    "tvdb_episode": 55533,
+    "tmdb_episode": 62307
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F21.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer's_Barbershop_Quartet",

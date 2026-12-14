@@ -1,6 +1,5 @@
 {
   "id": "s01e09",
-  "tvdb": "55460",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Life on the Fast Lane",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 9,
+  "external_ids": {
+    "tvdb_episode": 55460,
+    "tmdb_episode": 62236
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Life_on_the_Fast_Lane",

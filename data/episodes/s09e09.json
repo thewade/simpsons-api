@@ -1,6 +1,5 @@
 {
   "id": "s09e09",
-  "tvdb": "55639",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Realty Bites",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 187,
+  "external_ids": {
+    "tvdb_episode": 55639,
+    "tmdb_episode": 62419
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Realty_Bites",

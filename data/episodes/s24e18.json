@@ -1,6 +1,5 @@
 {
   "id": "s24e18",
-  "tvdb": "4504895",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Pulpit Friction",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 526,
+  "external_ids": {
+    "tvdb_episode": 4504895,
+    "tmdb_episode": 62748
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.016/pinaise-fiction",
     "wikipedia": "https://en.wikipedia.org/wiki/Pulpit_Friction",

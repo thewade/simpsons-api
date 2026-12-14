@@ -1,6 +1,5 @@
 {
   "id": "s28e10",
-  "tvdb": "5823172",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Nightmare After Krustmas",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 606,
+  "external_ids": {
+    "tvdb_episode": 5823172,
+    "tmdb_episode": 1243898
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Nightmare_After_Krustmas",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'%C3%89trange_No%C3%ABl_de_Krusty",

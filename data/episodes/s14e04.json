@@ -1,6 +1,5 @@
 {
   "id": "s14e04",
-  "tvdb": "55747",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Large Marge",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 295,
+  "external_ids": {
+    "tvdb_episode": 55747,
+    "tmdb_episode": 62529
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2410828.001/la-nouvelle-marge",
     "wikipedia": "https://en.wikipedia.org/wiki/Large_Marge",

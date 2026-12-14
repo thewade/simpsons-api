@@ -1,6 +1,5 @@
 {
   "id": "s12e17",
-  "tvdb": "55717",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Simpson Safari",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 265,
+  "external_ids": {
+    "tvdb_episode": 55717,
+    "tmdb_episode": 62486
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1811415.002/le-safari-des-simpson-simpson-safary",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF13.html",

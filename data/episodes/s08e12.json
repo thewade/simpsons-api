@@ -1,6 +1,5 @@
 {
   "id": "s08e12",
-  "tvdb": "55617",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mountain of Madness",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 165,
+  "external_ids": {
+    "tvdb_episode": 55617,
+    "tmdb_episode": 62382
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_735389.001/la-montagne-en-folie",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F10.html",

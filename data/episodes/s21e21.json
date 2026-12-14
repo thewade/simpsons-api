@@ -1,6 +1,5 @@
 {
   "id": "s21e21",
-  "tvdb": "1793891",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Moe Letter Blues",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 462,
+  "external_ids": {
+    "tvdb_episode": 1793891,
+    "tmdb_episode": 62675
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4405992.001/le-mot-de-moe",
     "wikipedia": "https://en.wikipedia.org/wiki/Moe_Letter_Blues",

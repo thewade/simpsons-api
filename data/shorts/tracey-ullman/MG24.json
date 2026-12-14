@@ -1,6 +1,5 @@
 {
   "id": "MG24",
-  "tvdb": "4350196",
   "titles": {
     "en": "The Aquarium"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350196,
+    "tmdb_episode": 62178
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Aquarium"
   }

@@ -1,6 +1,5 @@
 {
   "id": "s38e01",
-  "tvdb": "11927935",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Children's Book Job",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 810,
+  "external_ids": {
+    "tvdb_episode": 11927935,
+    "tmdb_episode": 7530182
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Children%27s_Book_Job"
   },

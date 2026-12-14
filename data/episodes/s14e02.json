@@ -1,6 +1,5 @@
 {
   "id": "s14e02",
-  "tvdb": "55745",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "How I Spent My Strummer Vacation",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 293,
+  "external_ids": {
+    "tvdb_episode": 55745,
+    "tmdb_episode": 62525
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2437896.001/homer-like-a-rolling-stone",
     "wikipedia": "https://en.wikipedia.org/wiki/How_I_Spent_My_Strummer_Vacation",

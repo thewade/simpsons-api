@@ -1,6 +1,5 @@
 {
   "id": "s38e02",
-  "tvdb": "11972265",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Diary of a Chimpy Kid",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 811,
+  "external_ids": {
+    "tvdb_episode": 11972265,
+    "tmdb_episode": 7797727
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Diary_of_a_Chimpy_Kid"
   },

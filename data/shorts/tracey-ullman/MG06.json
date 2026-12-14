@@ -1,6 +1,5 @@
 {
   "id": "MG06",
-  "tvdb": "4350178",
   "titles": {
     "en": "Burp Contest"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350178,
+    "tmdb_episode": 62208
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Burp_Contest"
   }

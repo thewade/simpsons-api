@@ -48,6 +48,21 @@ class ApiBuildTests(unittest.TestCase):
             self.assertTrue(all(key == record["id"] for key, record in records.items()))
             datasets[dataset] = records
         self.assertEqual(count, sum(map(len, datasets.values())))
+        self.assertEqual(datasets["movies"]["movie-2007"]["external_ids"],
+                         {"tvdb_episode": 355231, "tvdb_movie": 795, "tmdb_movie": 35})
+        self.assertEqual(datasets["movies"]["movie-2027"]["external_ids"],
+                         {"tmdb_movie": 1554353})
+        self.assertEqual(datasets["episodes"]["s01e01"]["external_ids"]["tmdb_episode"], 62228)
+        self.assertEqual(datasets["disney-plus-episodes"]["sdpe01"]["external_ids"]["tmdb_movie"], 1399914)
+        self.assertEqual(datasets["specials"]["the-simpsons-yule-log"]["external_ids"]["tmdb_movie"], 1603284)
+        for short_id, episode_id in {
+            "apocalypse-doh": 6646899, "sugar-high": 6649251,
+            "multiplidiocy": 6649253, "the-incredible-bulk": 6649255,
+        }.items():
+            self.assertEqual(datasets["shorts/disney-plus"][short_id]["external_ids"]["tmdb_episode"],
+                             episode_id)
+        self.assertNotIn("tmdb_episode", datasets["shorts/disney-plus"]["te-deseo-lo-mejor"]["external_ids"])
+        self.assertNotIn("tmdb_movie", datasets["shorts/disney-plus"]["te-deseo-lo-mejor"]["external_ids"])
 
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["api_version"], 1)
@@ -62,7 +77,10 @@ class ApiBuildTests(unittest.TestCase):
                 for record in records.values():
                     values = (record.get("production_codes", []) +
                               ([record["production_code"]] if "production_code" in record else [])
-                              if scheme == "production" else [record.get(scheme)])
+                              if scheme == "production" else
+                              [record.get("imdb")] if scheme == "imdb" else
+                              [str(value) for key, value in record.get("external_ids", {}).items()
+                               if key.startswith(scheme + "_")])
                     for value in filter(None, values):
                         self.assertNotIn(value, expected)
                         expected[value] = {"dataset": dataset, "id": record["id"]}
@@ -73,6 +91,7 @@ class ApiBuildTests(unittest.TestCase):
         self.assertEqual(set(openapi["paths"]),
                          {f"/v1/{filename}" for filename in V1_FILES | {"manifest.json"}})
         schemas = openapi["components"]["schemas"]
+        self.assertEqual(set(schemas["ExternalIds"]["properties"]), build.EXTERNAL_ID_KEYS)
         self.assertIn("Source", schemas)
         self.assertIn("Release", schemas)
         self.assertNotIn("status", schemas["Release"]["properties"])
@@ -90,7 +109,7 @@ class ApiBuildTests(unittest.TestCase):
             }),
             ("episodes", {
                 "id": "s01e01", "titles": {"en": "First"}, "production_code": "CODE-A",
-                "tvdb": "TV-1", "tmdb": "TM-1", "imdb": "IM-1",
+                "external_ids": {"tvdb_episode": 123, "tmdb_episode": 456}, "imdb": "IM-1",
                 "sources": [{"publisher": "Example Gazette", "title": "First announced",
                              "type": "news_article", "url": "https://example.org/first",
                              "accessed_at": "2026-12-13", "published_at": "2025-05",
@@ -121,7 +140,7 @@ class ApiBuildTests(unittest.TestCase):
                          {"dataset": "disney-plus-episodes", "id": "sdpe01"})
         self.assertEqual(production["SYN-1"],
                          {"dataset": "shorts/tracey-ullman", "id": "SYN-1"})
-        for scheme, key in (("tvdb", "TV-1"), ("tmdb", "TM-1"), ("imdb", "IM-1")):
+        for scheme, key in (("tvdb", "123"), ("tmdb", "456"), ("imdb", "IM-1")):
             self.assertEqual(json.loads((out / f"{scheme}.json").read_text(encoding="utf-8"))[key],
                              {"dataset": "episodes", "id": "s01e01"})
         first = {p.relative_to(out.parent).as_posix(): p.read_bytes()
@@ -131,12 +150,14 @@ class ApiBuildTests(unittest.TestCase):
                                  for p in out.parent.rglob("*") if p.is_file()})
 
     def test_duplicate_external_ids_fail_before_output_is_replaced(self):
-        for scheme, field in (("production", "production_code"), ("tvdb", "tvdb"),
-                              ("tmdb", "tmdb"), ("imdb", "imdb")):
+        for scheme, field in (("production", "production_code"), ("tvdb", "tvdb_episode"),
+                              ("tmdb", "tmdb_episode"), ("imdb", "imdb")):
             with self.subTest(scheme=scheme):
+                duplicate = ({field: "SAME"} if scheme in ("production", "imdb") else
+                             {"external_ids": {field: 999}})
                 source = self.source([
-                    ("episodes", {"id": "s01e01", "titles": {"en": "A"}, field: "SAME"}),
-                    ("episodes", {"id": "s01e02", "titles": {"en": "B"}, field: "SAME"}),
+                    ("episodes", {"id": "s01e01", "titles": {"en": "A"}, **duplicate}),
+                    ("episodes", {"id": "s01e02", "titles": {"en": "B"}, **duplicate}),
                 ], name=f"duplicate-{scheme}")
                 out = self.work / f"output-{scheme}" / "v1"
                 out.mkdir(parents=True)
@@ -157,6 +178,12 @@ class ApiBuildTests(unittest.TestCase):
             ({**base, "original_aspect_ratio": "1.85:0"}, "episodes", None, "positive ratio"),
             ({**base, "original_aspect_ratio": 1.5}, "episodes", None, "positive ratio"),
             ({**base, "original_air_date": "2025-05-01"}, "episodes", None, "derived"),
+            ({**base, "external_ids": {}}, "episodes", None, "external_ids"),
+            ({**base, "external_ids": {"tmdb_episode": "123"}}, "episodes", None, "positive integer"),
+            ({**base, "external_ids": {"tmdb_episode": True}}, "episodes", None, "positive integer"),
+            ({**base, "external_ids": {"tmdb_episode": 0}}, "episodes", None, "positive integer"),
+            ({**base, "external_ids": {"tmdb": 123}}, "episodes", None, "unsupported external_ids"),
+            ({**base, "tvdb": "123"}, "episodes", None, "move tvdb"),
             ({"id": "SYN-1", "titles": {"en": "Short"}}, "shorts/tracey-ullman", None,
              "production_code"),
             ({"id": "movie-2030", "titles": {"en": "Film"},
@@ -187,8 +214,6 @@ class ApiBuildTests(unittest.TestCase):
             ({**base, "releases": [{"language": "en", "unknown": 1}]}, "unsupported"),
             ({**base, "links": {"wikipedia": "http://example.org"}}, "HTTPS"),
             ({**base, "links": {"news_article": "https://example.org"}}, "invalid link name"),
-            ({**base, "tvdb": "TV-1", "links": {"tvdb": "https://example.org"}},
-             "redundant"),
             ({**base, "streaming": {"disney_plus": {
                 "content_id": "abc", "url": "https://www.disneyplus.com/play/xyz"}}},
              "disagree"),

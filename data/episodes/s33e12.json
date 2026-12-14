@@ -1,6 +1,5 @@
 {
   "id": "s33e12",
-  "tvdb": "8847383",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Pixelated and Afraid",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 718,
+  "external_ids": {
+    "tvdb_episode": 8847383,
+    "tmdb_episode": 3409200
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Pixelated_and_Afraid",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Seuls_et_tous_pix%C3%A9lis%C3%A9s",

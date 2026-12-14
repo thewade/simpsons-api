@@ -1,6 +1,5 @@
 {
   "id": "s15e02",
-  "tvdb": "55767",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "My Mother the Carjacker",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 315,
+  "external_ids": {
+    "tvdb_episode": 55767,
+    "tmdb_episode": 62552
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2650204.001/une-mamie-hors-la-loi",
     "wikipedia": "https://en.wikipedia.org/wiki/My_Mother_the_Carjacker",

@@ -1,6 +1,5 @@
 {
   "id": "s10e09",
-  "tvdb": "55664",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mayored to the Mob",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 212,
+  "external_ids": {
+    "tvdb_episode": 55664,
+    "tmdb_episode": 62438
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF05.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Mayored_to_the_Mob",

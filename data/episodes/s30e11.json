@@ -1,6 +1,5 @@
 {
   "id": "s30e11",
-  "tvdb": "6937149",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Mad About the Toy",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 650,
+  "external_ids": {
+    "tvdb_episode": 6937149,
+    "tmdb_episode": 1662599
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mad_About_the_Toy",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Petit_Soldat_de_plomb_(Les_Simpson)",

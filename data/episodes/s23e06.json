@@ -1,6 +1,5 @@
 {
   "id": "s23e06",
-  "tvdb": "4195097",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Book Job",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 492,
+  "external_ids": {
+    "tvdb_episode": 4195097,
+    "tmdb_episode": 62715
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4800911.001/le-coup-du-bouquin",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Book_Job",

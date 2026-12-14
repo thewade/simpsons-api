@@ -1,6 +1,5 @@
 {
   "id": "s34e05",
-  "tvdb": "9371325",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Not It",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 733,
+  "external_ids": {
+    "tvdb_episode": 9371325,
+    "tmdb_episode": 3983575
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Not_It",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pas_%C3%A7a",

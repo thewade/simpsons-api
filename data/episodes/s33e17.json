@@ -1,6 +1,5 @@
 {
   "id": "s33e17",
-  "tvdb": "9040318",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Sound of Bleeding Gums",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 723,
+  "external_ids": {
+    "tvdb_episode": 9040318,
+    "tmdb_episode": 3608736
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Sound_of_Bleeding_Gums",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Musique_de_Gingivite",

@@ -49,6 +49,8 @@ Identifier lookups: [production](https://api.simpsonseh.com/v1/production.json),
 ## Understanding the data
 
 - Canonical episode identifiers use the project's aired-order convention, not streaming-provider numbering.
+- `external_ids` groups typed TVDB and TMDB IDs, such as `tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode` and `tmdb_movie`. Values are positive integers; provider lookup files use their decimal strings as keys.
+- TMDB IDs are optional identity references; an episode ID can belong to a separate TMDB series, and a short or special can carry a TMDB movie ID. The API has no runtime dependency on TMDB and does not adopt its episode order, classification or descriptive metadata.
 - Language and release territory are distinct: `fr-CA` and `fr-FR` identify language variants, while `CA`, `FR` and `BE` identify markets.
 - Release dates describe premieres, not every subsequent broadcast. Each supported language version has a designated home market; its home-market release is retained, and earlier out-of-market releases of the same version may also be listed. See [release coverage](DECISIONS.md#home-market-and-earlier-out-of-market-releases).
 - Historical and officially announced dates share the `releases` structure. Compare a date with the current date to identify upcoming releases; announced schedules may change and remain subject to correction.

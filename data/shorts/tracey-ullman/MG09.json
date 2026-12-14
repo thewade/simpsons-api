@@ -1,6 +1,5 @@
 {
   "id": "MG09",
-  "tvdb": "4350180",
   "titles": {
     "en": "Making Faces"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350180,
+    "tmdb_episode": 62211
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Making_Faces"
   }

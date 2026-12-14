@@ -1,6 +1,5 @@
 {
   "id": "s07e17",
-  "tvdb": "55597",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer the Smithers",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 145,
+  "external_ids": {
+    "tvdb_episode": 55597,
+    "tmdb_episode": 62370
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_558615.001/homer-fait-son-smithers",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F14.html",

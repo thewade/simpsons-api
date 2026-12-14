@@ -1,6 +1,5 @@
 {
   "id": "s37e08",
-  "tvdb": "11421156",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Day of the Jack-up",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 798,
+  "external_ids": {
+    "tvdb_episode": 11421156,
+    "tmdb_episode": 6662004
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Day_of_the_Jack-up",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Emporte-places",

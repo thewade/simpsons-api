@@ -1,6 +1,5 @@
 {
   "id": "s26e15",
-  "tvdb": "5119267",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Princess Guide",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 567,
+  "external_ids": {
+    "tvdb_episode": 5119267,
+    "tmdb_episode": 1041446
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.014/le-baby-sitter",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Princess_Guide_(The_Simpsons)",

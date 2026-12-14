@@ -1,6 +1,5 @@
 {
   "id": "s30e01",
-  "tvdb": "6695838",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart's Not Dead",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 640,
+  "external_ids": {
+    "tvdb_episode": 6695838,
+    "tmdb_episode": 1582216
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Not_Dead",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_n'est_pas_mort",

@@ -1,6 +1,5 @@
 {
   "id": "s37e15",
-  "tvdb": "11464297",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homer? A Cracker Bro?",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 805,
+  "external_ids": {
+    "tvdb_episode": 11464297,
+    "tmdb_episode": 6883535
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer%3F_A_Cracker_Bro%3F",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Rois_du_cracker"

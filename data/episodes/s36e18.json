@@ -1,6 +1,5 @@
 {
   "id": "s36e18",
-  "tvdb": "11107794",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Estranger Things",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 790,
+  "external_ids": {
+    "tvdb_episode": 11107794,
+    "tmdb_episode": 6210189
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Estranger_Things",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Des_choses_%C3%A9tranges",

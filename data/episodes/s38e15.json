@@ -1,6 +1,9 @@
 {
   "id": "s38e15",
-  "tvdb": "12038464",
+  "external_ids": {
+    "tvdb_episode": 12038464,
+    "tmdb_episode": 8011206
+  },
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lenny Goes Squiggy"

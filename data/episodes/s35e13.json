@@ -1,6 +1,5 @@
 {
   "id": "s35e13",
-  "tvdb": "10360064",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Clan of the Cave Mom",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 763,
+  "external_ids": {
+    "tvdb_episode": 10360064,
+    "tmdb_episode": 5134341
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Clan_of_the_Cave_Mom",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Clan_de_la_maman_des_cavernes",

@@ -1,6 +1,5 @@
 {
   "id": "s23e05",
-  "tvdb": "4186617",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Food Wife",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 491,
+  "external_ids": {
+    "tvdb_episode": 4186617,
+    "tmdb_episode": 62716
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4799693.001/la-gourmette",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Food_Wife",

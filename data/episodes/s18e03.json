@@ -1,6 +1,5 @@
 {
   "id": "s18e03",
-  "tvdb": "308860",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Please Homer, Don't Hammer 'Em",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 381,
+  "external_ids": {
+    "tvdb_episode": 308860,
+    "tmdb_episode": 62624
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Please_Homer,_Don't_Hammer_'Em",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/C'est_moi_qui_l'ai_fait_!",

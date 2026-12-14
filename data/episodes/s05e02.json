@@ -1,6 +1,5 @@
 {
   "id": "s05e02",
-  "tvdb": "55534",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Cape Feare",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 83,
+  "external_ids": {
+    "tvdb_episode": 55534,
+    "tmdb_episode": 62308
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Cape_Feare",

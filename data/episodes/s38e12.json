@@ -1,6 +1,9 @@
 {
   "id": "s38e12",
-  "tvdb": "12038461",
+  "external_ids": {
+    "tvdb_episode": 12038461,
+    "tmdb_episode": 8011202
+  },
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Offendables"

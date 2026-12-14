@@ -1,6 +1,5 @@
 {
   "id": "MG04",
-  "tvdb": "4350176",
   "titles": {
     "en": "Babysitting Maggie"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350176,
+    "tmdb_episode": 62166
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Babysitting_Maggie"
   }

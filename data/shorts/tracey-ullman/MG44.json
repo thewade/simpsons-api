@@ -1,6 +1,5 @@
 {
   "id": "MG44",
-  "tvdb": "4350214",
   "titles": {
     "en": "Bathtime"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350214,
+    "tmdb_episode": 62196
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Bathtime"
   }

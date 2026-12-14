@@ -1,6 +1,5 @@
 {
   "id": "s07e20",
-  "tvdb": "55600",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart on the Road",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 148,
+  "external_ids": {
+    "tvdb_episode": 55600,
+    "tmdb_episode": 62373
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F17.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_on_the_Road",

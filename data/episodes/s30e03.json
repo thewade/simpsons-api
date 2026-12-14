@@ -1,6 +1,5 @@
 {
   "id": "s30e03",
-  "tvdb": "6822713",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "My Way or the Highway to Heaven",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 642,
+  "external_ids": {
+    "tvdb_episode": 6822713,
+    "tmdb_episode": 1582218
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/My_Way_or_the_Highway_to_Heaven",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Autoroute_pour_le_paradis",

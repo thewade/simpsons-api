@@ -1,6 +1,5 @@
 {
   "id": "s19e02",
-  "tvdb": "335965",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer of Seville",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 402,
+  "external_ids": {
+    "tvdb_episode": 335965,
+    "tmdb_episode": 62628
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3710649.001/le-barbier-de-springfield",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Homer_of_Seville",

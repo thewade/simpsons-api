@@ -1,6 +1,5 @@
 {
   "id": "s05e06",
-  "tvdb": "55538",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Marge on the Lam",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 87,
+  "external_ids": {
+    "tvdb_episode": 55538,
+    "tmdb_episode": 62312
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_on_the_Lam",

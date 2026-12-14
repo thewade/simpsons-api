@@ -1,6 +1,5 @@
 {
   "id": "s09e22",
-  "tvdb": "55652",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Trash of the Titans",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 200,
+  "external_ids": {
+    "tvdb_episode": 55652,
+    "tmdb_episode": 62421
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1041423.001/vive-les-eboueurs",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F09.html",

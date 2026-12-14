@@ -1,6 +1,5 @@
 {
   "id": "s03e20",
-  "tvdb": "55506",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Colonel Homer",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 55,
+  "external_ids": {
+    "tvdb_episode": 55506,
+    "tmdb_episode": 62263
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F19.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Colonel_Homer",

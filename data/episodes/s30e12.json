@@ -1,6 +1,5 @@
 {
   "id": "s30e12",
-  "tvdb": "6937151",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Girl on the Bus",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 651,
+  "external_ids": {
+    "tvdb_episode": 6937151,
+    "tmdb_episode": 1662600
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Girl_on_the_Bus",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Fille_dans_le_bus",

@@ -1,6 +1,5 @@
 {
   "id": "MG13",
-  "tvdb": "4350186",
   "titles": {
     "en": "Space Patrol"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350186,
+    "tmdb_episode": 62170
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Space_Patrol"
   }

@@ -1,6 +1,5 @@
 {
   "id": "s23e18",
-  "tvdb": "4289343",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Beware My Cheating Bart",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 504,
+  "external_ids": {
+    "tvdb_episode": 4289343,
+    "tmdb_episode": 62727
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Beware_My_Cheating_Bart",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_enfant_%C3%A7a_trompe_%C3%A9norm%C3%A9ment",

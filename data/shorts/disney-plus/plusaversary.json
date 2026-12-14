@@ -1,6 +1,5 @@
 {
   "id": "plusaversary",
-  "tvdb": "8835460",
   "titles": {
     "en": "Plusaversary",
     "fr": "Le Plusanniversary des Simpson"
@@ -20,6 +19,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 8835460,
+    "tmdb_movie": 877183
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Plusaversary"
   },

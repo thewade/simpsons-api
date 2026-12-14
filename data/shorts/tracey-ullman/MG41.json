@@ -1,6 +1,5 @@
 {
   "id": "MG41",
-  "tvdb": "4350209",
   "titles": {
     "en": "Bart's Little Fantasy"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350209,
+    "tmdb_episode": 62193
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Bart%27s_Little_Fantasy"
   }

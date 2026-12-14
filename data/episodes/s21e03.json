@@ -1,6 +1,5 @@
 {
   "id": "s21e03",
-  "tvdb": "1129241",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Great Wife Hope",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 444,
+  "external_ids": {
+    "tvdb_episode": 1129241,
+    "tmdb_episode": 62668
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Wife_Hope",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Insurg%C3%A9e_(Les_Simpson)",

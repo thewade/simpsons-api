@@ -1,6 +1,5 @@
 {
   "id": "s33e14",
-  "tvdb": "9013595",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "You Won't Believe What This Episode is About - Act Three Will Shock You!",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 720,
+  "external_ids": {
+    "tvdb_episode": 9013595,
+    "tmdb_episode": 3529696
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/You_Won't_Believe_What_This_Episode_Is_About_–_Act_Three_Will_Shock_You!",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Vous_ne_devinez_pas_de_quoi_parle_cet_%C3%A9pisode_-_L'acte_trois_vous_choquera",

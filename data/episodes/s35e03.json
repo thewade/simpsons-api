@@ -1,6 +1,5 @@
 {
   "id": "s35e03",
-  "tvdb": "10068302",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "McMansion and Wife",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 753,
+  "external_ids": {
+    "tvdb_episode": 10068302,
+    "tmdb_episode": 4777197
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/McMansion_&_Wife",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Maison_de_ma%C3%AEtre_et_femme",

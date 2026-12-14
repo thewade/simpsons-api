@@ -1,6 +1,5 @@
 {
   "id": "when-billie-met-lisa",
-  "tvdb": "9129573",
   "titles": {
     "en": "When Billie Met Lisa",
     "fr-CA": "Quand Billie a rencontré Lisa",
@@ -13,6 +12,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 9129573,
+    "tmdb_movie": 962659
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/When_Billie_Met_Lisa"
   },

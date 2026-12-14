@@ -1,6 +1,5 @@
 {
   "id": "s28e18",
-  "tvdb": "5978612",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "A Father's Watch",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 614,
+  "external_ids": {
+    "tvdb_episode": 5978612,
+    "tmdb_episode": 1281176
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/A_Father's_Watch",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Montre_paternelle",

@@ -1,6 +1,5 @@
 {
   "id": "s04e08",
-  "tvdb": "55518",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "New Kid on the Block",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 67,
+  "external_ids": {
+    "tvdb_episode": 55518,
+    "tmdb_episode": 62302
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/New_Kid_on_the_Block",

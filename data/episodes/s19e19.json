@@ -1,6 +1,5 @@
 {
   "id": "s19e19",
-  "tvdb": "365753",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mona Leaves-a",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 419,
+  "external_ids": {
+    "tvdb_episode": 365753,
+    "tmdb_episode": 62632
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mona_Leaves-a",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mona_de_l'au-del%C3%A0",

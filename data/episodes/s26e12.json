@@ -1,6 +1,5 @@
 {
   "id": "s26e12",
-  "tvdb": "4970656",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Musk Who Fell to Earth",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 564,
+  "external_ids": {
+    "tvdb_episode": 4970656,
+    "tmdb_episode": 1017851
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_737657.014/le-musk-qui-venait-d-ailleurs",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Musk_Who_Fell_to_Earth",

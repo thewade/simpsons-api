@@ -1,6 +1,5 @@
 {
   "id": "s07e12",
-  "tvdb": "55592",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Team Homer",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 140,
+  "external_ids": {
+    "tvdb_episode": 55592,
+    "tmdb_episode": 62356
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_538804.001/une-partie-homerique",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F10.html",

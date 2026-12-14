@@ -1,6 +1,5 @@
 {
   "id": "s18e18",
-  "tvdb": "319716",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Boys of Bummer",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 396,
+  "external_ids": {
+    "tvdb_episode": 319716,
+    "tmdb_episode": 62610
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3452227.001/l-equipe-des-nuls",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Boys_of_Bummer",

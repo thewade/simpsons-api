@@ -1,6 +1,5 @@
 {
   "id": "s23e10",
-  "tvdb": "4220304",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Politically Inept, with Homer Simpson",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 496,
+  "external_ids": {
+    "tvdb_episode": 4220304,
+    "tmdb_episode": 62719
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4806478.001/politiquement-inepte",
     "wikipedia": "https://en.wikipedia.org/wiki/Politically_Inept,_with_Homer_Simpson",

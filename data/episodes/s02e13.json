@@ -1,6 +1,5 @@
 {
   "id": "s02e13",
-  "tvdb": "55477",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer vs. Lisa and the 8th Commandment",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 26,
+  "external_ids": {
+    "tvdb_episode": 55477,
+    "tmdb_episode": 62254
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_vs._Lisa_and_the_8th_Commandment",

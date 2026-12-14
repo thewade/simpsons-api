@@ -1,6 +1,5 @@
 {
   "id": "s11e05",
-  "tvdb": "55683",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "E-I-E-I-(Annoyed Grunt)",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 231,
+  "external_ids": {
+    "tvdb_episode": 55683,
+    "tmdb_episode": 62473
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF19.html",
     "wikipedia": "https://en.wikipedia.org/wiki/E-I-E-I-(Annoyed_Grunt)",

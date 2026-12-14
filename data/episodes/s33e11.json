@@ -1,6 +1,5 @@
 {
   "id": "s33e11",
-  "tvdb": "8847382",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Longest Marge",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 717,
+  "external_ids": {
+    "tvdb_episode": 8847382,
+    "tmdb_episode": 3329780
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Longest_Marge",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_Marge_interminable",

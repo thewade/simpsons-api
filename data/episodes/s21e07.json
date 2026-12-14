@@ -1,6 +1,5 @@
 {
   "id": "s21e07",
-  "tvdb": "1129271",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Rednecks and Broomsticks",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 448,
+  "external_ids": {
+    "tvdb_episode": 1129271,
+    "tmdb_episode": 62678
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Rednecks_and_Broomsticks",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Apprenties_sorci%C3%A8res",

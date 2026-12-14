@@ -1,6 +1,5 @@
 {
   "id": "s23e09",
-  "tvdb": "4203051",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Holidays of Future Passed",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 495,
+  "external_ids": {
+    "tvdb_episode": 4203051,
+    "tmdb_episode": 62718
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Holidays_of_Future_Passed",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Futur_pass%C3%A9",

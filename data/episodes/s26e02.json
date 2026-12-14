@@ -1,6 +1,5 @@
 {
   "id": "s26e02",
-  "tvdb": "4955009",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Wreck of the Relationship",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 554,
+  "external_ids": {
+    "tvdb_episode": 4955009,
+    "tmdb_episode": 1001514
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_719894.015/le-naufrage-des-relations",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Wreck_of_the_Relationship",

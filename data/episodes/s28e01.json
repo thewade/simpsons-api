@@ -1,6 +1,5 @@
 {
   "id": "s28e01",
-  "tvdb": "5632574",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Monty Burns' Fleeing Circus",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 597,
+  "external_ids": {
+    "tvdb_episode": 5632574,
+    "tmdb_episode": 1225236
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Monty_Burns'_Fleeing_Circus",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Souvenirs_d'enfance_(Les_Simpson)",

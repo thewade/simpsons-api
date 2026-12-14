@@ -1,6 +1,5 @@
 {
   "id": "s16e15",
-  "tvdb": "55802",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Future-Drama",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 350,
+  "external_ids": {
+    "tvdb_episode": 55802,
+    "tmdb_episode": 62568
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Future-Drama",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Future_Drama",

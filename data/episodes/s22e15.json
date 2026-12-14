@@ -1,6 +1,5 @@
 {
   "id": "s22e15",
-  "tvdb": "3286791",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Scorpion's Tale",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 479,
+  "external_ids": {
+    "tvdb_episode": 3286791,
+    "tmdb_episode": 62709
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619843.001/les-langues-du-scorpion",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Scorpion's_Tale",

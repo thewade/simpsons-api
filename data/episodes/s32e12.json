@@ -1,6 +1,5 @@
 {
   "id": "s32e12",
-  "tvdb": "8007362",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Diary Queen",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 696,
+  "external_ids": {
+    "tvdb_episode": 8007362,
+    "tmdb_episode": 2528753
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Diary_Queen",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Reine_du_journal_intime",

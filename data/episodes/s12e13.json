@@ -1,6 +1,5 @@
 {
   "id": "s12e13",
-  "tvdb": "55713",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Day of the Jackanapes",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 261,
+  "external_ids": {
+    "tvdb_episode": 55713,
+    "tmdb_episode": 62487
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1825508.001/la-vengeance-du-clown-day-the-jacknapes",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF10.html",

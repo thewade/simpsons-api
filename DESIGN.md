@@ -29,11 +29,18 @@ Keep identifiers stable across title changes, rescheduling and provider renumber
 | `production_codes` | Multiple production parts of a single combined record |
 | `overall_number` / `overall_numbers` | Series numbering, where established |
 | `original_aspect_ratio` | Original presentation format, not platform playback format |
-| `tvdb`, `tmdb`, `imdb` | External IDs stored as strings |
+| `external_ids` | Typed TVDB and TMDB IDs stored as positive integers |
+| `imdb` | IMDb ID stored as a string |
 | `releases` | Known premieres and officially scheduled territorial releases |
 | `links` | First-class external reference records, or explicitly checked absence |
 | `sources` | Optional supporting publications and archival citations |
 | `streaming` | Provider-specific observations |
+
+`external_ids` accepts `tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode` and `tmdb_movie`. Use the external database's record type, which may differ from this project's dataset. The 2007 film, for example, has both a TVDB episode entry and a TVDB movie entry. Omit unknown IDs. Provider lookup files (`tvdb.json`, `tmdb.json`) keep decimal-string keys for JSON compatibility and point to the canonical dataset and ID.
+
+An external `tmdb_episode` may belong to a TMDB series other than series 456. Disney+ shorts catalogued by TMDB as movies use `tmdb_movie`, even when this project groups them with shorts, specials or Disney+ exclusive episodes. These identifiers never imply a change to the local classification.
+
+TMDB identifiers are optional external identity references. They do not determine canonical record IDs, episode order, classifications, titles or release dates. Do not store TMDB season or episode sequence numbers, descriptions, artwork or ratings in these records.
 
 Tracey Ullman shorts and commercials use their production code as ID. Do not assign speculative production codes. Where a verified external identifier legitimately represents a combined item, preserve the relationship without silently creating an ambiguous lookup. Consult the validator and existing combined records before altering them.
 

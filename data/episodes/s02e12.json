@@ -1,6 +1,5 @@
 {
   "id": "s02e12",
-  "tvdb": "55476",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Way We Was",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 25,
+  "external_ids": {
+    "tvdb_episode": 55476,
+    "tmdb_episode": 62250
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F12.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Way_We_Was",

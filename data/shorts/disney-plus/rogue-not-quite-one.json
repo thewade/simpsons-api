@@ -1,6 +1,5 @@
 {
   "id": "rogue-not-quite-one",
-  "tvdb": "9773649",
   "titles": {
     "en": "Rogue Not Quite One",
     "fr-CA": "Maggie Simpson dans « une histoire pas tout à fait rogue »",
@@ -13,6 +12,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 9773649,
+    "tmdb_movie": 1121116
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Rogue_Not_Quite_One"
   },

@@ -1,6 +1,5 @@
 {
   "id": "s22e14",
-  "tvdb": "3286771",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Angry Dad: The Movie",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 478,
+  "external_ids": {
+    "tvdb_episode": 3286771,
+    "tmdb_episode": 62699
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619822.001/papa-furax-le-film",
     "wikipedia": "https://en.wikipedia.org/wiki/Angry_Dad:_The_Movie",

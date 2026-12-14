@@ -1,8 +1,10 @@
 {
   "id": "s35",
-  "tvdb": "2072852",
   "titles": {
     "en": "Season Thirty-Five"
+  },
+  "external_ids": {
+    "tvdb_season": 2072852
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_35",

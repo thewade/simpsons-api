@@ -1,6 +1,5 @@
 {
   "id": "s08e25",
-  "tvdb": "55630",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Secret War of Lisa Simpson",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 178,
+  "external_ids": {
+    "tvdb_episode": 55630,
+    "tmdb_episode": 62384
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F21.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Secret_War_of_Lisa_Simpson",

@@ -1,6 +1,5 @@
 {
   "id": "MG36",
-  "tvdb": "4350213",
   "titles": {
     "en": "Echo Canyon"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350213,
+    "tmdb_episode": 62197
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Echo_Canyon"
   }

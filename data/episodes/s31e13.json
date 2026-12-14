@@ -1,6 +1,5 @@
 {
   "id": "s31e13",
-  "tvdb": "7540185",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Frinkcoin",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 675,
+  "external_ids": {
+    "tvdb_episode": 7540185,
+    "tmdb_episode": 2162536
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Frinkcoin",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Frinkcoin",

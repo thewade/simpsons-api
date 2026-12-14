@@ -1,6 +1,5 @@
 {
   "id": "s23e19",
-  "tvdb": "4289350",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "A Totally Fun Thing That Bart Will Never Do Again",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 505,
+  "external_ids": {
+    "tvdb_episode": 4289350,
+    "tmdb_episode": 62726
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/A_Totally_Fun_Thing_Bart_Will_Never_Do_Again",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_truc_super_%C3%A0_ne_jamais_refaire",

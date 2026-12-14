@@ -1,6 +1,5 @@
 {
   "id": "s36e04",
-  "tvdb": "10742754",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Shoddy Heat",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 772,
+  "external_ids": {
+    "tvdb_episode": 10742754,
+    "tmdb_episode": 5474939
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Shoddy_Heat",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Chaleur_intenable",

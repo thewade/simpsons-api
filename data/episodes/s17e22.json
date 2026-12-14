@@ -1,6 +1,5 @@
 {
   "id": "s17e22",
-  "tvdb": "307099",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Marge and Homer Turn a Couple Play",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 378,
+  "external_ids": {
+    "tvdb_episode": 307099,
+    "tmdb_episode": 62594
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3253064.001/les-experts-ami-ami",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_and_Homer_Turn_a_Couple_Play",

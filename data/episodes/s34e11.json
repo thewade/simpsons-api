@@ -1,6 +1,5 @@
 {
   "id": "s34e11",
-  "tvdb": "9456688",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Top Goon",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 739,
+  "external_ids": {
+    "tvdb_episode": 9456688,
+    "tmdb_episode": 4058911
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Top_Goon",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Crise_de_hockey",

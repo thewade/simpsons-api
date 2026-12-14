@@ -1,6 +1,5 @@
 {
   "id": "s05e21",
-  "tvdb": "55553",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lady Bouvier's Lover",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 102,
+  "external_ids": {
+    "tvdb_episode": 55553,
+    "tmdb_episode": 62327
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_20614.001/l-amoureux-de-grand-mere",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F21.html",

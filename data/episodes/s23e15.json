@@ -1,6 +1,5 @@
 {
   "id": "s23e15",
-  "tvdb": "4245849",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Exit Through the Kwik-E-Mart",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 501,
+  "external_ids": {
+    "tvdb_episode": 4245849,
+    "tmdb_episode": 62725
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Exit_Through_the_Kwik-E-Mart",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_pose_un_lapin",

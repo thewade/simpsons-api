@@ -1,6 +1,5 @@
 {
   "id": "s26e01",
-  "tvdb": "4905889",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Clown in the Dumps",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 553,
+  "external_ids": {
+    "tvdb_episode": 4905889,
+    "tmdb_episode": 1001513
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_719894.014/le-cafard-du-clown",
     "wikipedia": "https://en.wikipedia.org/wiki/Clown_in_the_Dumps",

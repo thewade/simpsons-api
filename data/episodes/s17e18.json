@@ -1,6 +1,5 @@
 {
   "id": "s17e18",
-  "tvdb": "302879",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Wettest Stories Ever Told",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 374,
+  "external_ids": {
+    "tvdb_episode": 302879,
+    "tmdb_episode": 62592
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3249732.001/histoire-d-eau",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Wettest_Stories_Ever_Told",

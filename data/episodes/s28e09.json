@@ -1,6 +1,5 @@
 {
   "id": "s28e09",
-  "tvdb": "5822388",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Last Traction Hero",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 605,
+  "external_ids": {
+    "tvdb_episode": 5822388,
+    "tmdb_episode": 1241321
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Last_Traction_Hero",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_journ%C3%A9e_particuli%C3%A8re_(Les_Simpson)",

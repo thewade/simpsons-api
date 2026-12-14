@@ -1,6 +1,5 @@
 {
   "id": "s11e04",
-  "tvdb": "55682",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Treehouse of Horror X",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 230,
+  "external_ids": {
+    "tvdb_episode": 55682,
+    "tmdb_episode": 62453
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_X",

@@ -1,6 +1,5 @@
 {
   "id": "s34e03",
-  "tvdb": "9352168",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lisa the Boy Scout",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 731,
+  "external_ids": {
+    "tvdb_episode": 9352168,
+    "tmdb_episode": 3961036
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_the_Boy_Scout",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_la_scout",

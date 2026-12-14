@@ -1,6 +1,5 @@
 {
   "id": "s37e05",
-  "tvdb": "11324998",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bad Boys...For Life?",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 795,
+  "external_ids": {
+    "tvdb_episode": 11324998,
+    "tmdb_episode": 6540949
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bad_Boys..._for_Life%3F",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mauvais_Gar%C3%A7on_pour_la_vie",

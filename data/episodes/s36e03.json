@@ -1,6 +1,5 @@
 {
   "id": "s36e03",
-  "tvdb": "10730779",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Desperately Seeking Lisa",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 771,
+  "external_ids": {
+    "tvdb_episode": 10730779,
+    "tmdb_episode": 5474938
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Desperately_Seeking_Lisa",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Recherche_Lisa_d%C3%A9sesp%C3%A9r%C3%A9ment",

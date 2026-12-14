@@ -1,6 +1,5 @@
 {
   "id": "s35e12",
-  "tvdb": "10301609",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lisa Gets an F1",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 762,
+  "external_ids": {
+    "tvdb_episode": 10301609,
+    "tmdb_episode": 4977098
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Gets_an_F1",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_pro_de_la_F1",

@@ -1,6 +1,5 @@
 {
   "id": "s02e08",
-  "tvdb": "55472",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart the Daredevil",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 21,
+  "external_ids": {
+    "tvdb_episode": 55472,
+    "tmdb_episode": 62240
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_the_Daredevil",

@@ -1,6 +1,5 @@
 {
   "id": "s21e18",
-  "tvdb": "1962611",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Chief of Hearts",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 459,
+  "external_ids": {
+    "tvdb_episode": 1962611,
+    "tmdb_episode": 62685
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Chief_of_Hearts",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Chef_de_c%C5%93ur",

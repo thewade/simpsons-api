@@ -1,6 +1,5 @@
 {
   "id": "s17e21",
-  "tvdb": "307098",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Monkey Suit",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 377,
+  "external_ids": {
+    "tvdb_episode": 307098,
+    "tmdb_episode": 62601
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Monkey_Suit",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Vrai_Descendant_du_singe",

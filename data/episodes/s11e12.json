@@ -1,6 +1,5 @@
 {
   "id": "s11e12",
-  "tvdb": "55690",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Mansion Family",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 238,
+  "external_ids": {
+    "tvdb_episode": 55690,
+    "tmdb_episode": 62470
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1554253.001/la-grande-vie",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF08.html",

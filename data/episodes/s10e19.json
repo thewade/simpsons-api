@@ -1,6 +1,5 @@
 {
   "id": "s10e19",
-  "tvdb": "55674",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mom and Pop Art",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 222,
+  "external_ids": {
+    "tvdb_episode": 55674,
+    "tmdb_episode": 62431
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1309710.001/le-chef-d-oeuvre-d-homer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF15.html",

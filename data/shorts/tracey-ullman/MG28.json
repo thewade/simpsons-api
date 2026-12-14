@@ -1,6 +1,5 @@
 {
   "id": "MG28",
-  "tvdb": "4350201",
   "titles": {
     "en": "Zoo Story"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350201,
+    "tmdb_episode": 62183
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Zoo_Story"
   }

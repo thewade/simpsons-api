@@ -1,6 +1,5 @@
 {
   "id": "s26e09",
-  "tvdb": "4970655",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "I Won't Be Home for Christmas",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 561,
+  "external_ids": {
+    "tvdb_episode": 4970655,
+    "tmdb_episode": 1001519
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_724660.014/pas-chez-soi-pour-noel",
     "wikipedia": "https://en.wikipedia.org/wiki/I_Won't_Be_Home_for_Christmas_(The_Simpsons)",

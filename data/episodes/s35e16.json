@@ -1,6 +1,5 @@
 {
   "id": "s35e16",
-  "tvdb": "10449411",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Tell-Tale Pants",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 766,
+  "external_ids": {
+    "tvdb_episode": 10449411,
+    "tmdb_episode": 5258145
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Tell-Tale_Pants",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Culotte_r%C3%A9v%C3%A9latrice",

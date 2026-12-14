@@ -1,6 +1,5 @@
 {
   "id": "s13e07",
-  "tvdb": "6101717",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Brawl in the Family",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 276,
+  "external_ids": {
+    "tvdb_episode": 6101717,
+    "tmdb_episode": 62506
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2157704.001/un-homme-et-deux-femmes-brawl-in-the-family",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/DABF01.html",

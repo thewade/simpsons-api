@@ -1,6 +1,5 @@
 {
   "id": "s06e23",
-  "tvdb": "55577",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Springfield Connection",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 126,
+  "external_ids": {
+    "tvdb_episode": 55577,
+    "tmdb_episode": 62350
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F21.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Springfield_Connection",

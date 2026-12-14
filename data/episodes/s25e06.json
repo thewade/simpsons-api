@@ -1,6 +1,5 @@
 {
   "id": "s25e06",
-  "tvdb": "4715358",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Kid Is All Right",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 536,
+  "external_ids": {
+    "tvdb_episode": 4715358,
+    "tmdb_episode": 968360
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_714215.015/belle-lisa-ou-isabelle",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Kid_Is_All_Right",

@@ -1,6 +1,5 @@
 {
   "id": "MG10",
-  "tvdb": "4350182",
   "titles": {
     "en": "Maggie's Brain"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350182,
+    "tmdb_episode": 62213
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/What_Maggie%27s_Thinking"
   }

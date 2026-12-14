@@ -1,6 +1,5 @@
 {
   "id": "s30e04",
-  "tvdb": "6822716",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XXIX",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 643,
+  "external_ids": {
+    "tvdb_episode": 6822716,
+    "tmdb_episode": 1582219
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXIX",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XXIX",

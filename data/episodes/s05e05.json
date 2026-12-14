@@ -1,6 +1,5 @@
 {
   "id": "s05e05",
-  "tvdb": "55537",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Treehouse of Horror IV",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 86,
+  "external_ids": {
+    "tvdb_episode": 55537,
+    "tmdb_episode": 62311
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F04.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_IV",

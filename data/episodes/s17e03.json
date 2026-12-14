@@ -1,6 +1,5 @@
 {
   "id": "s17e03",
-  "tvdb": "302864",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Milhouse of Sand and Fog",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 359,
+  "external_ids": {
+    "tvdb_episode": 302864,
+    "tmdb_episode": 62591
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3181255.001/serial-piegeurs",
     "wikipedia": "https://en.wikipedia.org/wiki/Milhouse_of_Sand_and_Fog",

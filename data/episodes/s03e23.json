@@ -1,6 +1,5 @@
 {
   "id": "s03e23",
-  "tvdb": "55509",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart's Friend Falls in Love",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 58,
+  "external_ids": {
+    "tvdb_episode": 55509,
+    "tmdb_episode": 62283
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Friend_Falls_in_Love",

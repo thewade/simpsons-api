@@ -1,6 +1,5 @@
 {
   "id": "s35e01",
-  "tvdb": "9892010",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homer's Crossing",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 751,
+  "external_ids": {
+    "tvdb_episode": 9892010,
+    "tmdb_episode": 4349600
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer's_Crossing",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_passeur_scolaire",

@@ -1,6 +1,5 @@
 {
   "id": "s28e04",
-  "tvdb": "5709097",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XXVII",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 600,
+  "external_ids": {
+    "tvdb_episode": 5709097,
+    "tmdb_episode": 1231937
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXVII",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XXVII",

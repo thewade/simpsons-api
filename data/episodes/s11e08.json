@@ -1,6 +1,5 @@
 {
   "id": "s11e08",
-  "tvdb": "55686",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Take My Wife, Sleaze",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 234,
+  "external_ids": {
+    "tvdb_episode": 55686,
+    "tmdb_episode": 62461
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1553917.001/homer-et-sa-bande-take-my-wife-slize",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF05.html",

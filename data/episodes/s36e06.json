@@ -1,6 +1,5 @@
 {
   "id": "s36e06",
-  "tvdb": "10775538",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Women in Shorts",
@@ -30,6 +29,10 @@
     }
   ],
   "overall_number": 774,
+  "external_ids": {
+    "tvdb_episode": 10775538,
+    "tmdb_episode": 5652042
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Women_in_Shorts",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Courts_M%C3%A9trages_au_f%C3%A9minin",

@@ -1,6 +1,5 @@
 {
   "id": "s20e10",
-  "tvdb": "420648",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Take My Life, Please",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 430,
+  "external_ids": {
+    "tvdb_episode": 420648,
+    "tmdb_episode": 62665
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4044874.001/prenez-ma-vie-je-vous-en-prie",
     "wikipedia": "https://en.wikipedia.org/wiki/Take_My_Life,_Please",

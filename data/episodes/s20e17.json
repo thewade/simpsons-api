@@ -1,6 +1,5 @@
 {
   "id": "s20e17",
-  "tvdb": "420656",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Good, the Sad and the Drugly",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 437,
+  "external_ids": {
+    "tvdb_episode": 420656,
+    "tmdb_episode": 62663
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4055612.001/le-bon-le-triste-et-la-camee",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Good,_the_Sad_and_the_Drugly",

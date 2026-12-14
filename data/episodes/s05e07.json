@@ -1,6 +1,5 @@
 {
   "id": "s05e07",
-  "tvdb": "55539",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart's Inner Child",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 88,
+  "external_ids": {
+    "tvdb_episode": 55539,
+    "tmdb_episode": 62313
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F05.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Inner_Child",

@@ -1,6 +1,5 @@
 {
   "id": "MG22",
-  "tvdb": "4350194",
   "titles": {
     "en": "The Pagans"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350194,
+    "tmdb_episode": 62177
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Pagans"
   }

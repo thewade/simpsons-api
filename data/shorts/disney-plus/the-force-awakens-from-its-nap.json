@@ -1,6 +1,5 @@
 {
   "id": "the-force-awakens-from-its-nap",
-  "tvdb": "8410359",
   "titles": {
     "en": "The Force Awakens from Its Nap",
     "fr": "Maggie Simpson dans « Le Réveil de la Force après la sieste »"
@@ -20,6 +19,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 8410359,
+    "tmdb_movie": 825597
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Force_Awakens_from_Its_Nap"
   },

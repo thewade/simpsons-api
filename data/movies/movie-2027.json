@@ -22,11 +22,24 @@
       "country": "CA"
     }
   ],
+  "external_ids": {
+    "tmdb_movie": 1554353
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_vs._The_Future:_The_Movie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson_contre_le_futur,_le_film"
   },
   "sources": [
+    {
+      "publisher": "Filmoria",
+      "title": "The Simpsons vs. the Future: The Movie (2027) - Cast, Trailer & Where to Watch",
+      "type": "reference_database",
+      "url": "https://www.filmoria.co.uk/movie-list/the-simpsons-vs-the-future-the-movie-mv01554353",
+      "accessed_at": "2026-12-13",
+      "supports": [
+        "TMDB movie ID"
+      ]
+    },
     {
       "publisher": "The Walt Disney Company",
       "title": "‘The Simpsons vs. The Future: The Movie’ Officially Announced",

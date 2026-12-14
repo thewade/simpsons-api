@@ -1,6 +1,5 @@
 {
   "id": "s07e22",
-  "tvdb": "55602",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Raging Abe Simpson and His Grumbling Grandson",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 150,
+  "external_ids": {
+    "tvdb_episode": 55602,
+    "tmdb_episode": 62378
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_606251.001/grand-pere-simpson-et-le-tresor-maudit",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F19.html",

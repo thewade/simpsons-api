@@ -1,6 +1,5 @@
 {
   "id": "s09e12",
-  "tvdb": "55642",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart Carny",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 190,
+  "external_ids": {
+    "tvdb_episode": 55642,
+    "tmdb_episode": 62424
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_985058.001/un-drole-de-manege",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F08.html",

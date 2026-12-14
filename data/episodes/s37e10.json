@@ -1,6 +1,5 @@
 {
   "id": "s37e10",
-  "tvdb": "11442562",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Guess Who's Coming to Skinner",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 800,
+  "external_ids": {
+    "tvdb_episode": 11442562,
+    "tmdb_episode": 6670895
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Guess_Who's_Coming_to_Skinner",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Devine_qui_vient_chez_Skinner"

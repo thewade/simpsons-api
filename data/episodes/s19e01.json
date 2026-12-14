@@ -1,6 +1,5 @@
 {
   "id": "s19e01",
-  "tvdb": "335964",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "He Loves to Fly and He D'ohs",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 401,
+  "external_ids": {
+    "tvdb_episode": 335964,
+    "tmdb_episode": 62645
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3709458.001/prive-de-jet-prive",
     "wikipedia": "https://en.wikipedia.org/wiki/He_Loves_to_Fly_and_He_D'ohs",

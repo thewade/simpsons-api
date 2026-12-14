@@ -1,6 +1,5 @@
 {
   "id": "s28e20",
-  "tvdb": "6028560",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Looking for Mr. Goodbart",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 616,
+  "external_ids": {
+    "tvdb_episode": 6028560,
+    "tmdb_episode": 1310664
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Looking_for_Mr._Goodbart",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_la_recherche_de_Mister_Goodbart",

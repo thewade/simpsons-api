@@ -1,6 +1,5 @@
 {
   "id": "playdate-with-destiny",
-  "tvdb": "7678633",
   "titles": {
     "en": "Maggie Simpson in Playdate with Destiny",
     "fr-CA": "Maggie Simpson dans « Le Jeu du Destin »",
@@ -18,6 +17,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 7678633,
+    "tmdb_movie": 673595
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Playdate_with_Destiny"
   },

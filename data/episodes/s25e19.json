@@ -1,6 +1,5 @@
 {
   "id": "s25e19",
-  "tvdb": "4835126",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "What to Expect When Bart's Expecting",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 549,
+  "external_ids": {
+    "tvdb_episode": 4835126,
+    "tmdb_episode": 974707
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_718039.016/bart-fait-des-bebes",
     "wikipedia": "https://en.wikipedia.org/wiki/What_to_Expect_When_Bart's_Expecting",

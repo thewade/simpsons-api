@@ -1,6 +1,5 @@
 {
   "id": "s18e07",
-  "tvdb": "313744",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Ice Cream of Margie (with the Light Blue Hair)",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 385,
+  "external_ids": {
+    "tvdb_episode": 313744,
+    "tmdb_episode": 62608
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3438824.001/marge-reste-de-glace",
     "wikipedia": "https://en.wikipedia.org/wiki/Ice_Cream_of_Margie_(with_the_Light_Blue_Hair)",

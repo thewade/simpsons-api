@@ -1,6 +1,5 @@
 {
   "id": "s23e07",
-  "tvdb": "4203050",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Man in the Blue Flannel Pants",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 493,
+  "external_ids": {
+    "tvdb_episode": 4203050,
+    "tmdb_episode": 62717
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4801209.001/homer-homme-d-affaires",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Man_in_the_Blue_Flannel_Pants",

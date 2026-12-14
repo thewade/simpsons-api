@@ -1,6 +1,5 @@
 {
   "id": "MG03",
-  "tvdb": "4350175",
   "titles": {
     "en": "Bart Jumps"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350175,
+    "tmdb_episode": 62207
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Bart_Jumps"
   }

@@ -1,6 +1,5 @@
 {
   "id": "s25e02",
-  "tvdb": "4661174",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XXIV",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 532,
+  "external_ids": {
+    "tvdb_episode": 4661174,
+    "tmdb_episode": 62755
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_710701.014/simpson-horror-show-xxiv",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXIV",

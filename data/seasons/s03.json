@@ -1,8 +1,10 @@
 {
   "id": "s03",
-  "tvdb": "2737",
   "titles": {
     "en": "Season Three"
+  },
+  "external_ids": {
+    "tvdb_season": 2737
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_3",

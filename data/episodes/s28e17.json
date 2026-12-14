@@ -1,6 +1,5 @@
 {
   "id": "s28e17",
-  "tvdb": "5971116",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "22 for 30",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 613,
+  "external_ids": {
+    "tvdb_episode": 5971116,
+    "tmdb_episode": 1260638
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/22_for_30",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/22_pour_30",

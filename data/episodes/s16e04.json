@@ -1,6 +1,5 @@
 {
   "id": "s16e04",
-  "tvdb": "55791",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "She Used to Be My Girl",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 339,
+  "external_ids": {
+    "tvdb_episode": 55791,
+    "tmdb_episode": 62576
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/She_Used_to_Be_My_Girl",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Mal_de_m%C3%A8re",

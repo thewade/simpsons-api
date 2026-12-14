@@ -1,6 +1,5 @@
 {
   "id": "s20e01",
-  "tvdb": "390418",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Sex, Pies and Idiot Scrapes",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 421,
+  "external_ids": {
+    "tvdb_episode": 390418,
+    "tmdb_episode": 62653
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4036175.001/sexe-mensonges-et-gateaux",
     "wikipedia": "https://en.wikipedia.org/wiki/Sex,_Pies_and_Idiot_Scrapes",

@@ -1,6 +1,5 @@
 {
   "id": "MG30",
-  "tvdb": "4350202",
   "titles": {
     "en": "Shut Up Simpsons"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350202,
+    "tmdb_episode": 62185
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Shut_Up_Simpsons"
   }

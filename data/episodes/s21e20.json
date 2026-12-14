@@ -1,6 +1,5 @@
 {
   "id": "s21e20",
-  "tvdb": "1793901",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "To Surveil With Love",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 461,
+  "external_ids": {
+    "tvdb_episode": 1793901,
+    "tmdb_episode": 62677
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4400759.001/l-oeil-sur-la-ville",
     "wikipedia": "https://en.wikipedia.org/wiki/To_Surveil_with_Love",

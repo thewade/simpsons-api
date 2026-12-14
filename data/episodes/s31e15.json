@@ -1,6 +1,5 @@
 {
   "id": "s31e15",
-  "tvdb": "7593008",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Screenless",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 677,
+  "external_ids": {
+    "tvdb_episode": 7593008,
+    "tmdb_episode": 2174858
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Screenless_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sans_%C3%A9cran_(Les_Simpson)",

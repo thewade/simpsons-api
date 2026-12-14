@@ -1,6 +1,5 @@
 {
   "id": "s31e03",
-  "tvdb": "7379984",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Fat Blue Line",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 665,
+  "external_ids": {
+    "tvdb_episode": 7379984,
+    "tmdb_episode": 1942103
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Fat_Blue_Line",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Grosse_Ligne_bleue",

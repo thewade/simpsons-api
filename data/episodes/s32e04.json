@@ -1,6 +1,5 @@
 {
   "id": "s32e04",
-  "tvdb": "7891635",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XXXI",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 688,
+  "external_ids": {
+    "tvdb_episode": 7891635,
+    "tmdb_episode": 2445655
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXXI",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XXXI",

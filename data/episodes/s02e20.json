@@ -1,6 +1,5 @@
 {
   "id": "s02e20",
-  "tvdb": "55484",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The War of the Simpsons",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 33,
+  "external_ids": {
+    "tvdb_episode": 55484,
+    "tmdb_episode": 62248
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_War_of_the_Simpsons",

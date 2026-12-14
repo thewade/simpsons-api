@@ -1,6 +1,5 @@
 {
   "id": "s25e04",
-  "tvdb": "4705660",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "YOLO",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 534,
+  "external_ids": {
+    "tvdb_episode": 4705660,
+    "tmdb_episode": 966227
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_710701.016/on-ne-vit-qu-une-fois",
     "wikipedia": "https://en.wikipedia.org/wiki/YOLO_(The_Simpsons)",

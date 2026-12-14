@@ -1,6 +1,5 @@
 {
   "id": "s30e17",
-  "tvdb": "7053240",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "E My Sports",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 656,
+  "external_ids": {
+    "tvdb_episode": 7053240,
+    "tmdb_episode": 1730443
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_985456.015/sports-d-e-quipe",
     "wikipedia": "https://en.wikipedia.org/wiki/E_My_Sports",

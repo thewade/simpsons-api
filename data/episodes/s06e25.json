@@ -1,6 +1,5 @@
 {
   "id": "s06e25",
-  "tvdb": "55579",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Who Shot Mr. Burns? Part 1",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 128,
+  "external_ids": {
+    "tvdb_episode": 55579,
+    "tmdb_episode": 62343
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F16.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Who_Shot_Mr._Burns%3F#Part_One",

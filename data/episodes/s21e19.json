@@ -1,6 +1,5 @@
 {
   "id": "s21e19",
-  "tvdb": "1793911",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Squirt and the Whale",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 460,
+  "external_ids": {
+    "tvdb_episode": 1793911,
+    "tmdb_episode": 62674
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4396775.001/eolienne-et-cetace",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Squirt_and_the_Whale",

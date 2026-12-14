@@ -1,6 +1,5 @@
 {
   "id": "s04e17",
-  "tvdb": "55527",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Last Exit to Springfield",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 76,
+  "external_ids": {
+    "tvdb_episode": 55527,
+    "tmdb_episode": 62297
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Last_Exit_to_Springfield",

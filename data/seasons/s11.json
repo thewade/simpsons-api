@@ -1,8 +1,10 @@
 {
   "id": "s11",
-  "tvdb": "2729",
   "titles": {
     "en": "Season Eleven"
+  },
+  "external_ids": {
+    "tvdb_season": 2729
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_11",

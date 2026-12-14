@@ -1,6 +1,5 @@
 {
   "id": "s30e18",
-  "tvdb": "7063660",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart vs. Itchy and Scratchy",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 657,
+  "external_ids": {
+    "tvdb_episode": 7063660,
+    "tmdb_episode": 1737343
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_985456.016/bart-contre-itchy-et-scratchy",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_vs._Itchy_&_Scratchy",

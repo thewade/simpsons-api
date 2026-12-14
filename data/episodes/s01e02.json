@@ -1,6 +1,5 @@
 {
   "id": "s01e02",
-  "tvdb": "55453",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart the Genius",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 2,
+  "external_ids": {
+    "tvdb_episode": 55453,
+    "tmdb_episode": 62227
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_the_Genius",

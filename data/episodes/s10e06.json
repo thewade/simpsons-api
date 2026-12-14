@@ -1,6 +1,5 @@
 {
   "id": "s10e06",
-  "tvdb": "55661",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "D'oh-in in the Wind",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 209,
+  "external_ids": {
+    "tvdb_episode": 55661,
+    "tmdb_episode": 62449
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/D'oh-in'_in_the_Wind",

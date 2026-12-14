@@ -1,6 +1,5 @@
 {
   "id": "s10e12",
-  "tvdb": "55667",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Sunday, Cruddy Sunday",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 215,
+  "external_ids": {
+    "tvdb_episode": 55667,
+    "tmdb_episode": 62429
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1324749.001/les-prisonniers-du-stade",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF08.html",

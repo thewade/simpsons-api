@@ -1,8 +1,10 @@
 {
   "id": "s20",
-  "tvdb": "35484",
   "titles": {
     "en": "Season Twenty"
+  },
+  "external_ids": {
+    "tvdb_season": 35484
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_20",

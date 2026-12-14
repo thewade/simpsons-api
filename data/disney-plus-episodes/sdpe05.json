@@ -1,6 +1,5 @@
 {
   "id": "sdpe05",
-  "tvdb": "11853415",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Simpsley",
@@ -22,6 +21,10 @@
     }
   ],
   "overall_number": 808,
+  "external_ids": {
+    "tvdb_episode": 11853415,
+    "tmdb_movie": 1725116
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Simpsley",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpsley"

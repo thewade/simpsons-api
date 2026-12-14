@@ -1,6 +1,5 @@
 {
   "id": "s09e17",
-  "tvdb": "55647",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lisa the Simpson",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 195,
+  "external_ids": {
+    "tvdb_episode": 55647,
+    "tmdb_episode": 62416
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F24.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_the_Simpson",

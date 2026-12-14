@@ -1,6 +1,5 @@
 {
   "id": "s27e14",
-  "tvdb": "5278968",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Gal of Constant Sorrow",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 588,
+  "external_ids": {
+    "tvdb_episode": 5278968,
+    "tmdb_episode": 1161120
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Gal_of_Constant_Sorrow",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Chagrin_constant",

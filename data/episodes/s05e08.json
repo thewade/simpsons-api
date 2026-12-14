@@ -1,6 +1,5 @@
 {
   "id": "s05e08",
-  "tvdb": "55540",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Boy-Scoutz 'n the Hood",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 89,
+  "external_ids": {
+    "tvdb_episode": 55540,
+    "tmdb_episode": 62314
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Boy-Scoutz_'n_the_Hood",

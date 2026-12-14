@@ -1,6 +1,5 @@
 {
   "id": "MG08",
-  "tvdb": "4350183",
   "titles": {
     "en": "Football"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350183,
+    "tmdb_episode": 62212
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Football"
   }

@@ -1,6 +1,5 @@
 {
   "id": "s25e03",
-  "tvdb": "4678046",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Four Regrettings and a Funeral",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 533,
+  "external_ids": {
+    "tvdb_episode": 4678046,
+    "tmdb_episode": 966226
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_710701.015/4-regrets-et-un-enterrement",
     "wikipedia": "https://en.wikipedia.org/wiki/Four_Regrettings_and_a_Funeral",

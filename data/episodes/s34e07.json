@@ -1,6 +1,5 @@
 {
   "id": "s34e07",
-  "tvdb": "9376508",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "From Beer to Paternity",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 735,
+  "external_ids": {
+    "tvdb_episode": 9376508,
+    "tmdb_episode": 3983577
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/From_Beer_to_Paternity",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/De_la_bi%C3%A8re_%C3%A0_la_paternit%C3%A9",

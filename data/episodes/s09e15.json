@@ -1,6 +1,5 @@
 {
   "id": "s09e15",
-  "tvdb": "55645",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Last Temptation of Krust",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 193,
+  "external_ids": {
+    "tvdb_episode": 55645,
+    "tmdb_episode": 62413
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Last_Temptation_of_Krust",

@@ -24,6 +24,8 @@ DATASETS = {
     "specials": "specials.json",
 }
 SCHEMES = ("production", "tvdb", "tmdb", "imdb")
+EXTERNAL_ID_KEYS = {"tvdb_episode", "tvdb_season", "tvdb_movie",
+                    "tmdb_episode", "tmdb_movie"}
 # Pragmatic subset of BCP 47: common language, script, region and variant tags.
 LANG_TAG = re.compile(r"^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?(?:-[a-zA-Z0-9]{4,8})*$")
 EPISODE_ID = re.compile(r"^s[0-9]{2,}e[0-9]{2,}$")
@@ -153,9 +155,20 @@ def parse_record(path, dataset, as_of=None):
     for lang, title in titles.items():
         if not LANG_TAG.fullmatch(lang) or not isinstance(title, str) or not title.strip():
             raise ValidationError(f"{path}: invalid language tag/title {lang!r}")
-    for field in ("production_code", "tvdb", "tmdb", "imdb"):
+    for field in ("production_code", "imdb"):
         if field in record and (not isinstance(record[field], str) or not record[field].strip()):
             raise ValidationError(f"{path}: {field} must be a nonempty string when present")
+    if "tvdb" in record or "tmdb" in record:
+        raise ValidationError(f"{path}: move tvdb and tmdb IDs into external_ids with a type-specific key")
+    if "external_ids" in record:
+        external_ids = record["external_ids"]
+        if not isinstance(external_ids, dict) or not external_ids:
+            raise ValidationError(f"{path}: external_ids must be a nonempty object")
+        if set(external_ids) - EXTERNAL_ID_KEYS:
+            raise ValidationError(f"{path}: unsupported external_ids keys: {sorted(set(external_ids) - EXTERNAL_ID_KEYS)}")
+        for key, value in external_ids.items():
+            if type(value) is not int or value <= 0:
+                raise ValidationError(f"{path}: external_ids.{key} must be a positive integer")
     for singular, plural in (("production_code", "production_codes"),
                              ("overall_number", "overall_numbers")):
         if plural in record:
@@ -172,8 +185,6 @@ def parse_record(path, dataset, as_of=None):
         links = record["links"]
         if not isinstance(links, dict) or not links:
             raise ValidationError(f"{path}: links must be a nonempty object")
-        if "tvdb" in record and "tvdb" in links:
-            raise ValidationError(f"{path}: links.tvdb is redundant when tvdb is present")
         for site, url in links.items():
             if site not in LINK_KEYS:
                 raise ValidationError(f"{path}: invalid link name {site!r}")
@@ -331,13 +342,18 @@ def collect(source, as_of=None):
             catalog[dataset][ident] = record
             target = {"dataset": dataset, "id": ident}
             for scheme in SCHEMES:
-                field = "production_code" if scheme == "production" else scheme
-                values = record.get("production_codes", []) if scheme == "production" else []
-                if field in record:
-                    values = [record[field]]
+                if scheme == "production":
+                    values = record.get("production_codes", [])
+                    if "production_code" in record:
+                        values = [record["production_code"]]
+                elif scheme == "imdb":
+                    values = [record["imdb"]] if "imdb" in record else []
+                else:
+                    values = [str(value) for key, value in record.get("external_ids", {}).items()
+                              if key.startswith(scheme + "_")]
                 for value in values:
                     if value in index[scheme] and index[scheme][value] != target:
-                        raise ValidationError(f"Duplicate {field} {value!r}: {index[scheme][value]} and {target}")
+                        raise ValidationError(f"Duplicate {scheme} ID {value!r}: {index[scheme][value]} and {target}")
                     index[scheme][value] = target
     return catalog, index
 
@@ -389,6 +405,7 @@ def openapi_document():
                 "type": "object",
                 "description": "Canonical metadata record. Other fields depend on the dataset; sources are optional.",
                 "properties": {
+                    "external_ids": {"$ref": "#/components/schemas/ExternalIds"},
                     "links": {"$ref": "#/components/schemas/ExternalReferences"},
                     "sources": {"type": "array", "minItems": 1,
                                 "items": {"$ref": "#/components/schemas/Source"}},
@@ -401,6 +418,13 @@ def openapi_document():
                                           "description": "Derived earliest nonfuture recorded release as of the UTC build date. Announced dates may later be corrected."},
                 },
                 "additionalProperties": True,
+            },
+            "ExternalIds": {
+                "type": "object", "minProperties": 1,
+                "description": "Type-specific external database IDs. Values are positive integers.",
+                "properties": {key: {"type": "integer", "minimum": 1}
+                               for key in sorted(EXTERNAL_ID_KEYS)},
+                "additionalProperties": False,
             },
             "ExternalReferences": {
                 "type": "object", "minProperties": 1,

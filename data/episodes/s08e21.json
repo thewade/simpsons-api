@@ -1,6 +1,5 @@
 {
   "id": "s08e21",
-  "tvdb": "55626",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Old Man and the Lisa",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 174,
+  "external_ids": {
+    "tvdb_episode": 55626,
+    "tmdb_episode": 62401
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_779538.001/le-vieil-homme-et-lisa",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F17.html",

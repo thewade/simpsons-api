@@ -1,6 +1,5 @@
 {
   "id": "s32e07",
-  "tvdb": "8007355",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Three Dreams Denied",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 691,
+  "external_ids": {
+    "tvdb_episode": 8007355,
+    "tmdb_episode": 2500165
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Three_Dreams_Denied",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Trois_r%C3%AAves_qui_s'effondrent",

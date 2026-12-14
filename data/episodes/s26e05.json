@@ -1,6 +1,5 @@
 {
   "id": "s26e05",
-  "tvdb": "5011820",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Opposites A-Frack",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 557,
+  "external_ids": {
+    "tvdb_episode": 5011820,
+    "tmdb_episode": 1001517
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_721810.014/fric-frack",
     "wikipedia": "https://en.wikipedia.org/wiki/Opposites_A-Frack",

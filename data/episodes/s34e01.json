@@ -1,6 +1,5 @@
 {
   "id": "s34e01",
-  "tvdb": "9202501",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Habeas Tortoise",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 729,
+  "external_ids": {
+    "tvdb_episode": 9202501,
+    "tmdb_episode": 3776335
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Habeas_Tortoise",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Habeas_Tortue",

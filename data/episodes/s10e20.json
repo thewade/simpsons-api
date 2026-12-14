@@ -1,6 +1,5 @@
 {
   "id": "s10e20",
-  "tvdb": "55675",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Old Man and the \"C\" Student",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 223,
+  "external_ids": {
+    "tvdb_episode": 55675,
+    "tmdb_episode": 62440
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1314614.001/les-vieux-sont-tombes-sur-la-tete",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF16.html",

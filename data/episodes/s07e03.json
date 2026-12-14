@@ -1,6 +1,5 @@
 {
   "id": "s07e03",
-  "tvdb": "55583",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Home Sweet Homediddly-Dum-Doodily",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 131,
+  "external_ids": {
+    "tvdb_episode": 55583,
+    "tmdb_episode": 62354
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_493288.001/le-foyer-de-la-revolte",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F01.html",

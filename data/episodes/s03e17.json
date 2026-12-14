@@ -1,6 +1,5 @@
 {
   "id": "s03e17",
-  "tvdb": "55503",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer at the Bat",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 52,
+  "external_ids": {
+    "tvdb_episode": 55503,
+    "tmdb_episode": 62284
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_at_the_Bat",

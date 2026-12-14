@@ -1,6 +1,5 @@
 {
   "id": "s27e07",
-  "tvdb": "5278962",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lisa with an 'S'",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 581,
+  "external_ids": {
+    "tvdb_episode": 5278962,
+    "tmdb_episode": 1132941
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_with_an_'S'",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_avec_un_s",

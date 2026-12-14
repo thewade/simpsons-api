@@ -1,6 +1,5 @@
 {
   "id": "s24e09",
-  "tvdb": "4377347",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homer Goes to Prep School",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 517,
+  "external_ids": {
+    "tvdb_episode": 4377347,
+    "tmdb_episode": 62743
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_706839.017/homer-entre-en-prepa",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Goes_to_Prep_School",

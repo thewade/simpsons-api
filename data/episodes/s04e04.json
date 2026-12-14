@@ -1,6 +1,5 @@
 {
   "id": "s04e04",
-  "tvdb": "55514",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lisa the Beauty Queen",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 63,
+  "external_ids": {
+    "tvdb_episode": 55514,
+    "tmdb_episode": 62296
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_the_Beauty_Queen",

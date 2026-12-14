@@ -1,6 +1,5 @@
 {
   "id": "s16e10",
-  "tvdb": "55797",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "There's Something About Marrying",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 345,
+  "external_ids": {
+    "tvdb_episode": 55797,
+    "tmdb_episode": 62571
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/There's_Something_About_Marrying",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mariage_%C3%A0_tout_prix",

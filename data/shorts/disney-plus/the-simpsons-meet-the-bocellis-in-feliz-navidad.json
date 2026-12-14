@@ -1,6 +1,5 @@
 {
   "id": "the-simpsons-meet-the-bocellis-in-feliz-navidad",
-  "tvdb": "9507531",
   "titles": {
     "en": "The Simpsons Meet the Bocellis in 'Feliz Navidad'",
     "fr-CA": "Les Simpson rencontrent la famille Bocellis dans Feliz Navidad",
@@ -13,6 +12,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 9507531,
+    "tmdb_movie": 1058732
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_Meet_the_Bocellis_in_%22Feliz_Navidad%22"
   },

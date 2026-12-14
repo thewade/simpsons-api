@@ -1,6 +1,5 @@
 {
   "id": "s34e22",
-  "tvdb": "9624918",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homer's Adventures Through the Windshield Glass",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 750,
+  "external_ids": {
+    "tvdb_episode": 9624918,
+    "tmdb_episode": 4220025
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer's_Adventures_Through_the_Windshield_Glass",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Aventures_d'Homer_%C3%A0_travers_le_pare-brise",

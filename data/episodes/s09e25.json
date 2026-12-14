@@ -1,6 +1,5 @@
 {
   "id": "s09e25",
-  "tvdb": "55655",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Natural Born Kissers",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 203,
+  "external_ids": {
+    "tvdb_episode": 55655,
+    "tmdb_episode": 62418
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1058852.001/cheri-fais-moi-peur",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F18.html",

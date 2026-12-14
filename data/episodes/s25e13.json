@@ -1,6 +1,5 @@
 {
   "id": "s25e13",
-  "tvdb": "4771201",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Man Who Grew Too Much",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 543,
+  "external_ids": {
+    "tvdb_episode": 4771201,
+    "tmdb_episode": 972605
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_716104.016/l-homme-qui-en-voulait-trop",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Man_Who_Grew_Too_Much",

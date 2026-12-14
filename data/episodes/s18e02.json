@@ -1,6 +1,5 @@
 {
   "id": "s18e02",
-  "tvdb": "308859",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Jazzy and the Pussycats",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 380,
+  "external_ids": {
+    "tvdb_episode": 308859,
+    "tmdb_episode": 62615
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3432194.001/les-baguettes-magiques",
     "wikipedia": "https://en.wikipedia.org/wiki/Jazzy_and_the_Pussycats",

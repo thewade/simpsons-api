@@ -1,6 +1,5 @@
 {
   "id": "s20e12",
-  "tvdb": "420651",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "No Loan Again, Naturally",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 432,
+  "external_ids": {
+    "tvdb_episode": 420651,
+    "tmdb_episode": 62651
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4046782.001/le-malheur-est-dans-le-pret",
     "wikipedia": "https://en.wikipedia.org/wiki/No_Loan_Again,_Naturally",

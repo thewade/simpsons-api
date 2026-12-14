@@ -1,6 +1,5 @@
 {
   "id": "s16e21",
-  "tvdb": "55808",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Father, the Son, and the Holy Guest Star",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 356,
+  "external_ids": {
+    "tvdb_episode": 55808,
+    "tmdb_episode": 62566
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Father,_the_Son,_and_the_Holy_Guest_Star",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_P%C3%A8re,_le_Fils_et_le_Saint_d'esprit",

@@ -1,6 +1,5 @@
 {
   "id": "s35e09",
-  "tvdb": "10173864",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Murder, She Boat",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 759,
+  "external_ids": {
+    "tvdb_episode": 10173864,
+    "tmdb_episode": 4901173
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Murder,_She_Boat",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Meurtre_en_eaux_troubles",

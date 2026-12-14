@@ -1,6 +1,5 @@
 {
   "id": "s21e11",
-  "tvdb": "1155961",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Million Dollar Maybe",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 452,
+  "external_ids": {
+    "tvdb_episode": 1155961,
+    "tmdb_episode": 62679
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4335907.001/million-dollar-ma-biche",
     "wikipedia": "https://en.wikipedia.org/wiki/Million_Dollar_Maybe",

@@ -1,6 +1,5 @@
 {
   "id": "s15e20",
-  "tvdb": "55785",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Way We Weren't",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 333,
+  "external_ids": {
+    "tvdb_episode": 55785,
+    "tmdb_episode": 62547
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2700063.001/ma-plus-belle-histoire-d-amour-c-est-toi-the-way-we-weren-t",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Way_We_Weren't",

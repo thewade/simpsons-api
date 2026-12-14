@@ -1,6 +1,5 @@
 {
   "id": "s26e20",
-  "tvdb": "5137483",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Let's Go Fly a Coot",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 572,
+  "external_ids": {
+    "tvdb_episode": 5137483,
+    "tmdb_episode": 1050973
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_759746.015/les-vieux-coucous",
     "wikipedia": "https://en.wikipedia.org/wiki/Let's_Go_Fly_a_Coot",

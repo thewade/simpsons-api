@@ -1,6 +1,5 @@
 {
   "id": "s35e18",
-  "tvdb": "10480024",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart's Brain",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 768,
+  "external_ids": {
+    "tvdb_episode": 10480024,
+    "tmdb_episode": 5290118
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Brain",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Cerveau_de_Bart",

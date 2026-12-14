@@ -1,6 +1,5 @@
 {
   "id": "s22e03",
-  "tvdb": "2831711",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "MoneyBART",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 467,
+  "external_ids": {
+    "tvdb_episode": 2831711,
+    "tmdb_episode": 62693
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616024.001/bart-ball",
     "wikipedia": "https://en.wikipedia.org/wiki/MoneyBart",

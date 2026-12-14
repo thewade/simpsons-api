@@ -1,6 +1,5 @@
 {
   "id": "s19e04",
-  "tvdb": "338436",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "I Don't Wanna Know Why the Caged Bird Sings",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 404,
+  "external_ids": {
+    "tvdb_episode": 338436,
+    "tmdb_episode": 62629
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3715042.001/la-marge-et-le-prisonnier",
     "wikipedia": "https://en.wikipedia.org/wiki/I_Don't_Wanna_Know_Why_the_Caged_Bird_Sings",

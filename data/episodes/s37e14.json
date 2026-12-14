@@ -1,6 +1,5 @@
 {
   "id": "s37e14",
-  "tvdb": "11464298",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Irrational Treasure",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 804,
+  "external_ids": {
+    "tvdb_episode": 11464298,
+    "tmdb_episode": 6878206
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Irrational_Treasure",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Tr%C3%A9sor_de_Pitit_Papa_No%C3%ABl"

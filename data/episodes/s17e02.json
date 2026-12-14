@@ -1,6 +1,5 @@
 {
   "id": "s17e02",
-  "tvdb": "302863",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Girl Who Slept Too Little",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 358,
+  "external_ids": {
+    "tvdb_episode": 302863,
+    "tmdb_episode": 62584
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3174698.001/voyage-au-bout-de-la-peur",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Girl_Who_Slept_Too_Little",

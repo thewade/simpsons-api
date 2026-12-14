@@ -1,6 +1,5 @@
 {
   "id": "s24e21",
-  "tvdb": "4457940",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Saga of Carl",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 529,
+  "external_ids": {
+    "tvdb_episode": 4457940,
+    "tmdb_episode": 62751
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_709653.014/la-saga-de-carl",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Saga_of_Carl",

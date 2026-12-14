@@ -1,6 +1,5 @@
 {
   "id": "s17e05",
-  "tvdb": "302866",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Marge's Son Poisoning",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 361,
+  "external_ids": {
+    "tvdb_episode": 302866,
+    "tmdb_episode": 62602
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Marge's_Son_Poisoning",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Fils_%C3%A0_maman",

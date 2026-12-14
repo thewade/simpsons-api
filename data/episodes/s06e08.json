@@ -1,6 +1,5 @@
 {
   "id": "s06e08",
-  "tvdb": "55562",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lisa on Ice",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 111,
+  "external_ids": {
+    "tvdb_episode": 55562,
+    "tmdb_episode": 62342
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_145508.001/le-hockey-qui-tue",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F05.html",

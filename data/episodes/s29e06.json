@@ -1,6 +1,5 @@
 {
   "id": "s29e06",
-  "tvdb": "6369848",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Old Blue Mayor She Ain't What She Used to Be",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 624,
+  "external_ids": {
+    "tvdb_episode": 6369848,
+    "tmdb_episode": 1382762
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_800741.014/la-maire-est-bleue",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Old_Blue_Mayor_She_Ain't_What_She_Used_to_Be",

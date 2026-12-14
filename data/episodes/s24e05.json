@@ -1,6 +1,5 @@
 {
   "id": "s24e05",
-  "tvdb": "4377340",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Penny-Wiseguys",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 513,
+  "external_ids": {
+    "tvdb_episode": 4377340,
+    "tmdb_episode": 62737
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.018/dan-le-bouclier",
     "wikipedia": "https://en.wikipedia.org/wiki/Penny-Wiseguys",

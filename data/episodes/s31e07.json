@@ -1,6 +1,5 @@
 {
   "id": "s31e07",
-  "tvdb": "7435277",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Livin' la Pura Vida",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 669,
+  "external_ids": {
+    "tvdb_episode": 7435277,
+    "tmdb_episode": 1970821
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Livin_La_Pura_Vida",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Vivre_la_pura_vida",

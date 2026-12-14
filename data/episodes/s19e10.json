@@ -1,6 +1,5 @@
 {
   "id": "s19e10",
-  "tvdb": "347441",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "E Pluribus Wiggum",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 410,
+  "external_ids": {
+    "tvdb_episode": 347441,
+    "tmdb_episode": 62643
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/E_Pluribus_Wiggum",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_pour_tous,_tous_pour_Wiggum",

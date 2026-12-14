@@ -1,6 +1,5 @@
 {
   "id": "s34e17",
-  "tvdb": "9624913",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Pin Gal",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 745,
+  "external_ids": {
+    "tvdb_episode": 9624913,
+    "tmdb_episode": 4166369
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Pin_Gal",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Jeu_de_quilles_(Les_Simpson)",

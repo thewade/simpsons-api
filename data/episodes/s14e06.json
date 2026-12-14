@@ -1,6 +1,5 @@
 {
   "id": "s14e06",
-  "tvdb": "55749",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Great Louse Detective",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 297,
+  "external_ids": {
+    "tvdb_episode": 55749,
+    "tmdb_episode": 62533
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Louse_Detective",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Qui_veut_tuer_Homer_%3F",

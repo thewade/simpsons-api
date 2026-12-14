@@ -1,6 +1,5 @@
 {
   "id": "s13e04",
-  "tvdb": "55725",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "A Hunka Hunka Burns in Love",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 273,
+  "external_ids": {
+    "tvdb_episode": 55725,
+    "tmdb_episode": 62503
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2124779.001/aphrodite-burns",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF18.html",

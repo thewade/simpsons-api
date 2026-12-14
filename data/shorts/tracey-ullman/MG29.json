@@ -1,6 +1,5 @@
 {
   "id": "MG29",
-  "tvdb": "4350200",
   "titles": {
     "en": "The Art Museum"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350200,
+    "tmdb_episode": 62184
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Art_Museum"
   }

@@ -1,6 +1,5 @@
 {
   "id": "s20e21",
-  "tvdb": "445724",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Coming to Homerica",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 441,
+  "external_ids": {
+    "tvdb_episode": 445724,
+    "tmdb_episode": 62659
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4061066.001/un-prince-a-new-orge",
     "wikipedia": "https://en.wikipedia.org/wiki/Coming_to_Homerica",

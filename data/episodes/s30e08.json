@@ -1,6 +1,5 @@
 {
   "id": "s30e08",
-  "tvdb": "6877869",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Krusty the Clown",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 647,
+  "external_ids": {
+    "tvdb_episode": 6877869,
+    "tmdb_episode": 1617015
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Krusty_the_Clown_(The_Simpsons_episode)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Krusty_le_clown_(Les_Simpson,_saison_30)",

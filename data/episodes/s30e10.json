@@ -1,6 +1,5 @@
 {
   "id": "s30e10",
-  "tvdb": "6877886",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "'Tis the 30th Season",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 649,
+  "external_ids": {
+    "tvdb_episode": 6877886,
+    "tmdb_episode": 1638543
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/'Tis_the_30th_Season",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/C'est_la_trenti%C3%A8me_saison_!",

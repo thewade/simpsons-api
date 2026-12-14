@@ -1,6 +1,5 @@
 {
   "id": "s32e06",
-  "tvdb": "8007354",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Podcast News",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 690,
+  "external_ids": {
+    "tvdb_episode": 8007354,
+    "tmdb_episode": 2470481
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Podcast_News",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Podcast_News",

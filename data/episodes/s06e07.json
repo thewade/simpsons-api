@@ -1,6 +1,5 @@
 {
   "id": "s06e07",
-  "tvdb": "55561",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart's Girlfriend",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 110,
+  "external_ids": {
+    "tvdb_episode": 55561,
+    "tmdb_episode": 62331
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_139563.001/la-petite-amie-de-bart",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F04.html",

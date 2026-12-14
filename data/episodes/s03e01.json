@@ -1,6 +1,5 @@
 {
   "id": "s03e01",
-  "tvdb": "55487",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Stark Raving Dad",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 36,
+  "external_ids": {
+    "tvdb_episode": 55487,
+    "tmdb_episode": 62282
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F24.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Stark_Raving_Dad",

@@ -1,6 +1,5 @@
 {
   "id": "s08e20",
-  "tvdb": "55625",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Canine Mutiny",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 173,
+  "external_ids": {
+    "tvdb_episode": 55625,
+    "tmdb_episode": 62396
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_774802.001/un-chien-de-ma-chienne",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F16.html",

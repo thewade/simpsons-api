@@ -1,6 +1,5 @@
 {
   "id": "s24e12",
-  "tvdb": "4377351",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Love is a Many-Splintered Thing",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 520,
+  "external_ids": {
+    "tvdb_episode": 4377351,
+    "tmdb_episode": 62745
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.015/les-aleas-de-l-amour",
     "wikipedia": "https://en.wikipedia.org/wiki/Love_Is_a_Many-Splintered_Thing",

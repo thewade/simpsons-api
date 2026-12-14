@@ -1,6 +1,5 @@
 {
   "id": "MG37",
-  "tvdb": "4350210",
   "titles": {
     "en": "Scary Movie"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350210,
+    "tmdb_episode": 62192
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Scary_Movie"
   }

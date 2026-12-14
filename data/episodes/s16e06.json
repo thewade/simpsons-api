@@ -1,6 +1,5 @@
 {
   "id": "s16e06",
-  "tvdb": "55793",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Midnight Rx",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 341,
+  "external_ids": {
+    "tvdb_episode": 55793,
+    "tmdb_episode": 62579
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2924841.001/papy-fait-de-la-contrebande",
     "wikipedia": "https://en.wikipedia.org/wiki/Midnight_Rx",

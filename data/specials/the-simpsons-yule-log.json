@@ -5,6 +5,9 @@
     "fr": "The Simpsons Yule Log"
   },
   "original_air_date": "2025-12-22",
+  "external_ids": {
+    "tmdb_movie": 1603284
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Simpsons_Yule_Log"
   },

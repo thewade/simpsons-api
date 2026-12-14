@@ -1,6 +1,5 @@
 {
   "id": "s11e01",
-  "tvdb": "55679",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Beyond Blunderdome",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 227,
+  "external_ids": {
+    "tvdb_episode": 55679,
+    "tmdb_episode": 62458
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF23.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Beyond_Blunderdome",

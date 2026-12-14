@@ -1,6 +1,5 @@
 {
   "id": "s34e08",
-  "tvdb": "9376509",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Step Brother from the Same Planet",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 736,
+  "external_ids": {
+    "tvdb_episode": 9376509,
+    "tmdb_episode": 3983579
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Step_Brother_from_the_Same_Planet",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Demi-fr%C3%A8re_de_la_m%C3%AAme_plan%C3%A8te",

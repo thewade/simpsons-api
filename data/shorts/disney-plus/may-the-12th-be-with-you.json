@@ -1,6 +1,5 @@
 {
   "id": "may-the-12th-be-with-you",
-  "tvdb": "10485584",
   "titles": {
     "en": "May the 12th Be with You",
     "fr": "Que la fête des Mères soit avec vous"
@@ -12,6 +11,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 10485584,
+    "tmdb_movie": 1284004
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/May_the_12th_Be_with_You"
   },

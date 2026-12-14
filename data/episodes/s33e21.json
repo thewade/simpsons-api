@@ -1,6 +1,5 @@
 {
   "id": "s33e21",
-  "tvdb": "9040324",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Meat Is Murder",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 727,
+  "external_ids": {
+    "tvdb_episode": 9040324,
+    "tmdb_episode": 3680069
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Meat_Is_Murder_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Viande_=_Meurtre",

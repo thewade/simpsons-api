@@ -1,6 +1,5 @@
 {
   "id": "s08e10",
-  "tvdb": "55615",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Springfield Files",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 163,
+  "external_ids": {
+    "tvdb_episode": 55615,
+    "tmdb_episode": 62392
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_680859.001/aux-frontieres-du-reel-springfield-files",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3G01.html",

@@ -1,6 +1,5 @@
 {
   "id": "s11e18",
-  "tvdb": "55696",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Days of Wine and D'oh'ses",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 244,
+  "external_ids": {
+    "tvdb_episode": 55696,
+    "tmdb_episode": 62455
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF14.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Days_of_Wine_and_D'oh'ses",

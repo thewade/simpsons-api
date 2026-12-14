@@ -1,6 +1,5 @@
 {
   "id": "s33e02",
-  "tvdb": "8653000",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart's In Jail",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 708,
+  "external_ids": {
+    "tvdb_episode": 8653000,
+    "tmdb_episode": 3143787
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_in_Jail!",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bart_est_en_prison",

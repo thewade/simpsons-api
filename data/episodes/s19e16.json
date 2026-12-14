@@ -1,6 +1,5 @@
 {
   "id": "s19e16",
-  "tvdb": "361350",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Papa Don't Leech",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 416,
+  "external_ids": {
+    "tvdb_episode": 361350,
+    "tmdb_episode": 62642
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3748885.001/colonel-homer",
     "wikipedia": "https://en.wikipedia.org/wiki/Papa_Don't_Leech",

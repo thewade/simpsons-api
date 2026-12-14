@@ -1,6 +1,5 @@
 {
   "id": "s32e19",
-  "tvdb": "8175280",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Panic on the Streets of Springfield",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 703,
+  "external_ids": {
+    "tvdb_episode": 8175280,
+    "tmdb_episode": 2753204
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Panic_on_the_Streets_of_Springfield",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Panique_dans_les_rues_de_Springfield",

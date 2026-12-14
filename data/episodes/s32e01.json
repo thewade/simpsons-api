@@ -1,6 +1,5 @@
 {
   "id": "s32e01",
-  "tvdb": "7827227",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Undercover Burns",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 685,
+  "external_ids": {
+    "tvdb_episode": 7827227,
+    "tmdb_episode": 2354524
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Undercover_Burns",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Burns_infiltr%C3%A9",

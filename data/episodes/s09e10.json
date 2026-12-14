@@ -1,6 +1,5 @@
 {
   "id": "s09e10",
-  "tvdb": "55640",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Miracle on Evergreen Terrace",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 188,
+  "external_ids": {
+    "tvdb_episode": 55640,
+    "tmdb_episode": 62404
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1033160.001/noel-d-enfer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F07.html",

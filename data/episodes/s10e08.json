@@ -1,6 +1,5 @@
 {
   "id": "s10e08",
-  "tvdb": "55663",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer Simpson in: \"Kidney Trouble\"",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 211,
+  "external_ids": {
+    "tvdb_episode": 55663,
+    "tmdb_episode": 62448
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1240043.001/touche-pas-a-mon-rein",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF04.html",

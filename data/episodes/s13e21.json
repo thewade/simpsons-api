@@ -1,6 +1,5 @@
 {
   "id": "s13e21",
-  "tvdb": "55742",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Frying Game",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 290,
+  "external_ids": {
+    "tvdb_episode": 55742,
+    "tmdb_episode": 62496
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Frying_Game",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_chaise_pour_deux",

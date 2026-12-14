@@ -1,6 +1,5 @@
 {
   "id": "s26e21",
-  "tvdb": "5137484",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bull-E",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 573,
+  "external_ids": {
+    "tvdb_episode": 5137484,
+    "tmdb_episode": 1053244
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_759746.013/brute-de-brute",
     "wikipedia": "https://en.wikipedia.org/wiki/Bull-E",

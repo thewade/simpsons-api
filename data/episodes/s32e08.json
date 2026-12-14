@@ -1,6 +1,5 @@
 {
   "id": "s32e08",
-  "tvdb": "7891636",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Road to Cincinnati",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 692,
+  "external_ids": {
+    "tvdb_episode": 7891636,
+    "tmdb_episode": 2505401
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Road_to_Cincinnati",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Route_de_Cincinnati",

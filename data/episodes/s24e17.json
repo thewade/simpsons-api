@@ -1,6 +1,5 @@
 {
   "id": "s24e17",
-  "tvdb": "4377355",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "What Animated Women Want",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 525,
+  "external_ids": {
+    "tvdb_episode": 4377355,
+    "tmdb_episode": 62746
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.015/ce-que-veulent-les-femmes-animees",
     "wikipedia": "https://en.wikipedia.org/wiki/What_Animated_Women_Want",

@@ -1,6 +1,5 @@
 {
   "id": "s13e06",
-  "tvdb": "55727",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "She of Little Faith",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 275,
+  "external_ids": {
+    "tvdb_episode": 55727,
+    "tmdb_episode": 62497
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2138658.001/sans-foi-ni-toit-she-of-little-faith",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/DABF02.html",

@@ -1,6 +1,5 @@
 {
   "id": "s21e12",
-  "tvdb": "1618371",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Boy Meets Curl",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 453,
+  "external_ids": {
+    "tvdb_episode": 1618371,
+    "tmdb_episode": 62680
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4341994.001/la-reine-du-balai",
     "wikipedia": "https://en.wikipedia.org/wiki/Boy_Meets_Curl",

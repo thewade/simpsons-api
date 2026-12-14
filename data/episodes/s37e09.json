@@ -1,6 +1,5 @@
 {
   "id": "s37e09",
-  "tvdb": "11091020",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Aunt Misbehavin'",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 799,
+  "external_ids": {
+    "tvdb_episode": 11091020,
+    "tmdb_episode": 6663887
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Aunt_Misbehavin'",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Absolument_crapuleux"

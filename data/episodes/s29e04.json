@@ -1,6 +1,5 @@
 {
   "id": "s29e04",
-  "tvdb": "6336109",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XXVIII",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 622,
+  "external_ids": {
+    "tvdb_episode": 6336109,
+    "tmdb_episode": 1347492
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXVIII",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Simpson_Horror_Show_XXVIII",

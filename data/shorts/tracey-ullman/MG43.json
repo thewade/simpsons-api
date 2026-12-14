@@ -1,6 +1,5 @@
 {
   "id": "MG43",
-  "tvdb": "4350219",
   "titles": {
     "en": "Maggie In Peril: The Thrilling Conclusion"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350219,
+    "tmdb_episode": 62202
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Maggie_in_Peril_(The_Thrilling_Conclusion)"
   }

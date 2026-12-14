@@ -1,6 +1,5 @@
 {
   "id": "s29e14",
-  "tvdb": "6544900",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Fears of a Clown",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 632,
+  "external_ids": {
+    "tvdb_episode": 6544900,
+    "tmdb_episode": 1460466
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Fears_of_a_Clown",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Peur_du_clown",

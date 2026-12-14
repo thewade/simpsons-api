@@ -1,6 +1,5 @@
 {
   "id": "MG47",
-  "tvdb": "4350217",
   "titles": {
     "en": "Family Therapy"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350217,
+    "tmdb_episode": 62200
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Family_Therapy"
   }

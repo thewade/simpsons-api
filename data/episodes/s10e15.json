@@ -1,6 +1,5 @@
 {
   "id": "s10e15",
-  "tvdb": "55670",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Marge Simpson in: \"Screaming Yellow Honkers\"",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 218,
+  "external_ids": {
+    "tvdb_episode": 55670,
+    "tmdb_episode": 62451
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_Simpson_in%3A_%22Screaming_Yellow_Honkers%22",

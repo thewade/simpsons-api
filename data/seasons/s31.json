@@ -1,8 +1,10 @@
 {
   "id": "s31",
-  "tvdb": "816026",
   "titles": {
     "en": "Season Thirty-One"
+  },
+  "external_ids": {
+    "tvdb_season": 816026
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_31",

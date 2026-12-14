@@ -1,6 +1,5 @@
 {
   "id": "s38e07",
-  "tvdb": "12038466",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Dream Scenari-Moe"
@@ -15,6 +14,10 @@
     }
   ],
   "overall_number": 816,
+  "external_ids": {
+    "tvdb_episode": 12038466,
+    "tmdb_episode": 7970233
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Dream_Scenari-Moe"
   },

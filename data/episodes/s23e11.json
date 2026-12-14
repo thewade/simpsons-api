@@ -1,6 +1,5 @@
 {
   "id": "s23e11",
-  "tvdb": "4240300",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The D'oh-cial Network",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 497,
+  "external_ids": {
+    "tvdb_episode": 4240300,
+    "tmdb_episode": 62720
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4806960.001/le-rest-oh-social",
     "wikipedia": "https://en.wikipedia.org/wiki/The_D'oh-cial_Network",

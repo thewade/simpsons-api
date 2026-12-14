@@ -1,6 +1,5 @@
 {
   "id": "s36e17",
-  "tvdb": "11091019",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Full Heart, Empty Pool",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 789,
+  "external_ids": {
+    "tvdb_episode": 11091019,
+    "tmdb_episode": 6140319
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Full_Heart,_Empty_Pool",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/C%C5%93ur_plein,_piscine_vide",

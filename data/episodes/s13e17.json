@@ -1,6 +1,5 @@
 {
   "id": "s13e17",
-  "tvdb": "55738",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Gump Roast",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 286,
+  "external_ids": {
+    "tvdb_episode": 55738,
+    "tmdb_episode": 62507
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Gump_Roast",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tout_sur_Homer",

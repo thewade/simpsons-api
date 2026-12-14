@@ -1,6 +1,5 @@
 {
   "id": "s20e14",
-  "tvdb": "420653",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "In the Name of the Grandfather",
@@ -41,6 +40,10 @@
     }
   ],
   "overall_number": 434,
+  "external_ids": {
+    "tvdb_episode": 420653,
+    "tmdb_episode": 62658
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4049280.001/au-nom-du-grand-pere",
     "wikipedia": "https://en.wikipedia.org/wiki/In_the_Name_of_the_Grandfather",

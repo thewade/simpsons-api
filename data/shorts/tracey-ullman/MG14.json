@@ -1,6 +1,5 @@
 {
   "id": "MG14",
-  "tvdb": "4350181",
   "titles": {
     "en": "The Funeral"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350181,
+    "tmdb_episode": 62214
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Funeral"
   }

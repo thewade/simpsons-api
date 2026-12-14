@@ -1,6 +1,5 @@
 {
   "id": "s26e03",
-  "tvdb": "4955010",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Super Franchise Me",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 555,
+  "external_ids": {
+    "tvdb_episode": 4955010,
+    "tmdb_episode": 1001515
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_720900.014/super-franchise-moi",
     "wikipedia": "https://en.wikipedia.org/wiki/Super_Franchise_Me",

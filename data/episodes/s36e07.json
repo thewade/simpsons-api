@@ -1,6 +1,5 @@
 {
   "id": "s36e07",
-  "tvdb": "10796759",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror Presents: Simpsons Wicked This Way Comes",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 775,
+  "external_ids": {
+    "tvdb_episode": 10796759,
+    "tmdb_episode": 5652045
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_Presents:_Simpsons_Wicked_This_Way_Comes",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Simpson_Horror_Show_:_Quelque_chose_de_mal%C3%A9fique_approche",

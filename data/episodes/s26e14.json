@@ -1,6 +1,5 @@
 {
   "id": "s26e14",
-  "tvdb": "5107782",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "My Fare Lady",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 566,
+  "external_ids": {
+    "tvdb_episode": 5107782,
+    "tmdb_episode": 1038253
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_737657.016/taxi-girl",
     "wikipedia": "https://en.wikipedia.org/wiki/My_Fare_Lady",

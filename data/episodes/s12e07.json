@@ -1,6 +1,5 @@
 {
   "id": "s12e07",
-  "tvdb": "55707",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Great Money Caper",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 255,
+  "external_ids": {
+    "tvdb_episode": 55707,
+    "tmdb_episode": 62477
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1803853.003/les-escrocs",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF03.html",

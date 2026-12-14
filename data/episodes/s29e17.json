@@ -1,6 +1,5 @@
 {
   "id": "s29e17",
-  "tvdb": "6614297",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lisa Gets the Blues",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 635,
+  "external_ids": {
+    "tvdb_episode": 6614297,
+    "tmdb_episode": 1472123
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_812168.015/lisa-a-le-blues",
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Gets_the_Blues",

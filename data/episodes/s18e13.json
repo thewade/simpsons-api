@@ -1,6 +1,5 @@
 {
   "id": "s18e13",
-  "tvdb": "313750",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Springfield Up",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 391,
+  "external_ids": {
+    "tvdb_episode": 313750,
+    "tmdb_episode": 62622
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Springfield_Up",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tous_les_huit_ans",

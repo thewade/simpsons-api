@@ -1,6 +1,5 @@
 {
   "id": "s04e03",
-  "tvdb": "55513",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer the Heretic",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 62,
+  "external_ids": {
+    "tvdb_episode": 55513,
+    "tmdb_episode": 62305
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Heretic",

@@ -1,6 +1,9 @@
 {
   "id": "s38e10",
-  "tvdb": "12038459",
+  "external_ids": {
+    "tvdb_episode": 12038459,
+    "tmdb_episode": 8011200
+  },
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Don't Marge with Texas"

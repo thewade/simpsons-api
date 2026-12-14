@@ -1,6 +1,5 @@
 {
   "id": "s22e12",
-  "tvdb": "3286711",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homer the Father",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 476,
+  "external_ids": {
+    "tvdb_episode": 3286711,
+    "tmdb_episode": 62701
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618256.001/homer-le-pere",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Father",

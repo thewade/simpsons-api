@@ -1,6 +1,5 @@
 {
   "id": "s17e13",
-  "tvdb": "302874",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Seemingly Never-Ending Story",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 369,
+  "external_ids": {
+    "tvdb_episode": 302874,
+    "tmdb_episode": 62583
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3228727.001/l-histoire-apparemment-sans-fin",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Seemingly_Never-Ending_Story",

@@ -1,6 +1,5 @@
 {
   "id": "s08e22",
-  "tvdb": "55627",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "In Marge We Trust",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 175,
+  "external_ids": {
+    "tvdb_episode": 55627,
+    "tmdb_episode": 62397
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_784894.001/je-crois-en-marge",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F18.html",

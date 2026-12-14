@@ -1,6 +1,5 @@
 {
   "id": "s20e02",
-  "tvdb": "392135",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lost Verizon",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 422,
+  "external_ids": {
+    "tvdb_episode": 392135,
+    "tmdb_episode": 62654
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4036898.001/fiston-perdu",
     "wikipedia": "https://en.wikipedia.org/wiki/Lost_Verizon",

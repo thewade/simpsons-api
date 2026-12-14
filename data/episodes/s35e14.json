@@ -1,6 +1,5 @@
 {
   "id": "s35e14",
-  "tvdb": "10400294",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Night of the Living Wage",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 764,
+  "external_ids": {
+    "tvdb_episode": 10400294,
+    "tmdb_episode": 5196481
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Night_of_the_Living_Wage",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Nuit_du_salaire_minimum_vital",

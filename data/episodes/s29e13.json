@@ -1,6 +1,5 @@
 {
   "id": "s29e13",
-  "tvdb": "6524902",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "3 Scenes Plus a Tag from a Marriage",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 631,
+  "external_ids": {
+    "tvdb_episode": 6524902,
+    "tmdb_episode": 1460128
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/3_Scenes_Plus_a_Tag_from_a_Marriage",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sans_titre_(Les_Simpson)",

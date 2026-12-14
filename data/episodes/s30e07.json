@@ -1,6 +1,5 @@
 {
   "id": "s30e07",
-  "tvdb": "6875316",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Werking Mom",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 646,
+  "external_ids": {
+    "tvdb_episode": 6875316,
+    "tmdb_episode": 1617014
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Werking_Mom",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Maman_travaille",

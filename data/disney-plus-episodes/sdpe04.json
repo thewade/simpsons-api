@@ -1,6 +1,5 @@
 {
   "id": "sdpe04",
-  "tvdb": "11849270",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Extreme Makeover: Homer Edition",
@@ -28,6 +27,10 @@
     806,
     807
   ],
+  "external_ids": {
+    "tvdb_episode": 11849270,
+    "tmdb_movie": 1716513
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Extreme_Makeover:_Homer_Edition",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Extreme_Makeover:_Homer_Edition"

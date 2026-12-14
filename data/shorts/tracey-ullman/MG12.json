@@ -1,6 +1,5 @@
 {
   "id": "MG12",
-  "tvdb": "4350184",
   "titles": {
     "en": "House of Cards"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350184,
+    "tmdb_episode": 62215
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/House_of_Cards"
   }

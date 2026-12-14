@@ -1,6 +1,5 @@
 {
   "id": "s17e14",
-  "tvdb": "302875",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart Has Two Mommies",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 370,
+  "external_ids": {
+    "tvdb_episode": 302875,
+    "tmdb_episode": 62598
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3226119.001/bart-a-deux-mamans",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Has_Two_Mommies",

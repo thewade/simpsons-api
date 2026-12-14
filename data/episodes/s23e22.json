@@ -1,6 +1,5 @@
 {
   "id": "s23e22",
-  "tvdb": "4289352",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lisa Goes Gaga",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 508,
+  "external_ids": {
+    "tvdb_episode": 4289352,
+    "tmdb_episode": 62730
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Goes_Gaga",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_devient_Gaga",

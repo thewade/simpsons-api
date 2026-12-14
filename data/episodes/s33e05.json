@@ -1,6 +1,5 @@
 {
   "id": "s33e05",
-  "tvdb": "8748721",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Lisa's Belly",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 711,
+  "external_ids": {
+    "tvdb_episode": 8748721,
+    "tmdb_episode": 3271550
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa's_Belly",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Ventre_de_Lisa",

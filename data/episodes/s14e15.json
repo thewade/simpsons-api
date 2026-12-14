@@ -1,6 +1,5 @@
 {
   "id": "s14e15",
-  "tvdb": "55758",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "C.E. D'oh",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 306,
+  "external_ids": {
+    "tvdb_episode": 55758,
+    "tmdb_episode": 62522
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2470382.001/homer-patron-de-la-centrale",
     "wikipedia": "https://en.wikipedia.org/wiki/C.E.D'oh",

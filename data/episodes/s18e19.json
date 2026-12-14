@@ -1,6 +1,5 @@
 {
   "id": "s18e19",
-  "tvdb": "319717",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Crook and Ladder",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 397,
+  "external_ids": {
+    "tvdb_episode": 319717,
+    "tmdb_episode": 62607
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3453002.001/escroc-a-grande-echelle",
     "wikipedia": "https://en.wikipedia.org/wiki/Crook_and_Ladder",

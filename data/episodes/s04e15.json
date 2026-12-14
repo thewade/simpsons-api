@@ -1,6 +1,5 @@
 {
   "id": "s04e15",
-  "tvdb": "55525",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "I Love Lisa",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 74,
+  "external_ids": {
+    "tvdb_episode": 55525,
+    "tmdb_episode": 62290
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/I_Love_Lisa",

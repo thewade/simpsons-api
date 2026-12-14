@@ -1,6 +1,5 @@
 {
   "id": "s38e06",
-  "tvdb": "12035043",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Kosmic Kruiser"
@@ -15,6 +14,10 @@
     }
   ],
   "overall_number": 815,
+  "external_ids": {
+    "tvdb_episode": 12035043,
+    "tmdb_episode": 7871604
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Kosmic_Kruiser"
   },

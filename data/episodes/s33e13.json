@@ -1,6 +1,5 @@
 {
   "id": "s33e13",
-  "tvdb": "8999439",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Boyz N the Highlands",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 719,
+  "external_ids": {
+    "tvdb_episode": 8999439,
+    "tmdb_episode": 3529695
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Boyz_N_the_Highlands",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Hauteurs_de_l'horreur",

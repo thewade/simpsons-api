@@ -1,6 +1,5 @@
 {
   "id": "s22e10",
-  "tvdb": "3286781",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Moms I'd Like to Forget",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 474,
+  "external_ids": {
+    "tvdb_episode": 3286781,
+    "tmdb_episode": 62697
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4617420.001/faux-amis",
     "wikipedia": "https://en.wikipedia.org/wiki/Moms_I'd_Like_to_Forget",

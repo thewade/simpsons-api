@@ -1,6 +1,5 @@
 {
   "id": "s35e04",
-  "tvdb": "10085083",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Thirst Trap: A Corporate Love Story",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 754,
+  "external_ids": {
+    "tvdb_episode": 10085083,
+    "tmdb_episode": 4777198
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Thirst_Trap:_A_Corporate_Love_Story",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Pi%C3%A8ge_de_la_soif_:_Une_histoire_d'amour_en_entreprise",

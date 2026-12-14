@@ -1,6 +1,5 @@
 {
   "id": "MG31",
-  "tvdb": "4350212",
   "titles": {
     "en": "Shoplifting"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350212,
+    "tmdb_episode": 62194
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Shoplifting"
   }

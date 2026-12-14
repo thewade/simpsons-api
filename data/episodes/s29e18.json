@@ -1,6 +1,5 @@
 {
   "id": "s29e18",
-  "tvdb": "6569627",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Forgive and Regret",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 636,
+  "external_ids": {
+    "tvdb_episode": 6569627,
+    "tmdb_episode": 1472124
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Forgive_and_Regret",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pardon_et_Regret",

@@ -1,6 +1,5 @@
 {
   "id": "s18e05",
-  "tvdb": "308862",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "G.I. (Annoyed Grunt)",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 383,
+  "external_ids": {
+    "tvdb_episode": 308862,
+    "tmdb_episode": 62606
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3443611.001/homer-s-engage",
     "wikipedia": "https://en.wikipedia.org/wiki/G.I._(Annoyed_Grunt)",

@@ -1,6 +1,5 @@
 {
   "id": "s32e20",
-  "tvdb": "8295096",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Mother and Child Reunion",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 704,
+  "external_ids": {
+    "tvdb_episode": 8295096,
+    "tmdb_episode": 2804133
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mother_and_Child_Reunion_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Retrouvailles_m%C3%A8re-fille",

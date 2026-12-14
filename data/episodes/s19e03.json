@@ -1,6 +1,5 @@
 {
   "id": "s19e03",
-  "tvdb": "335966",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Midnight Towboy",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 403,
+  "external_ids": {
+    "tvdb_episode": 335966,
+    "tmdb_episode": 62627
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3716187.001/le-cow-boy-des-rues",
     "wikipedia": "https://en.wikipedia.org/wiki/Midnight_Towboy",

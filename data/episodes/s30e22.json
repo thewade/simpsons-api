@@ -1,6 +1,5 @@
 {
   "id": "s30e22",
-  "tvdb": "7114028",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Woo-Hoo Dunnit?",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 661,
+  "external_ids": {
+    "tvdb_episode": 7114028,
+    "tmdb_episode": 1773907
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_988711.016/ki-ka-fe-ca",
     "wikipedia": "https://en.wikipedia.org/wiki/Woo-Hoo_Dunnit%3F",

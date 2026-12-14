@@ -1,6 +1,5 @@
 {
   "id": "s24e15",
-  "tvdb": "4377349",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Black Eyed, Please",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 523,
+  "external_ids": {
+    "tvdb_episode": 4377349,
+    "tmdb_episode": 62747
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.018/au-beurre-noir",
     "wikipedia": "https://en.wikipedia.org/wiki/Black_Eyed,_Please",

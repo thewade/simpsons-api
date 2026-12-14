@@ -1,6 +1,5 @@
 {
   "id": "s32e10",
-  "tvdb": "7948524",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "A Springfield Summer Christmas for Christmas",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 694,
+  "external_ids": {
+    "tvdb_episode": 7948524,
+    "tmdb_episode": 2518994
+  },
   "links": {
     "wikipedia": null,
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Un_No%C3%ABl_d'%C3%A9t%C3%A9_%C3%A0_Springfield",

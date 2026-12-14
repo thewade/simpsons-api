@@ -1,6 +1,5 @@
 {
   "id": "s20e07",
-  "tvdb": "406855",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Mypods and Boomsticks",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 427,
+  "external_ids": {
+    "tvdb_episode": 406855,
+    "tmdb_episode": 62657
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4043599.001/les-apprentis-sorciers",
     "wikipedia": "https://en.wikipedia.org/wiki/MyPods_and_Boomsticks",

@@ -1,6 +1,5 @@
 {
   "id": "s32e14",
-  "tvdb": "8041335",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Yokel Hero",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 698,
+  "external_ids": {
+    "tvdb_episode": 8041335,
+    "tmdb_episode": 2528755
+  },
   "links": {
     "wikipedia": null,
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Yokel_Hero",

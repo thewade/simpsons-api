@@ -1,6 +1,5 @@
 {
   "id": "s11e02",
-  "tvdb": "55680",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Brother's Little Helper",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 228,
+  "external_ids": {
+    "tvdb_episode": 55680,
+    "tmdb_episode": 62469
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Brother's_Little_Helper",

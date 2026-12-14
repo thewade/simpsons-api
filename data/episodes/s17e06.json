@@ -1,6 +1,5 @@
 {
   "id": "s17e06",
-  "tvdb": "302867",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "See Homer Run",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 362,
+  "external_ids": {
+    "tvdb_episode": 302867,
+    "tmdb_episode": 62585
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/See_Homer_Run",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Homer_maire_!",

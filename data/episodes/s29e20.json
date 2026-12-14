@@ -1,6 +1,5 @@
 {
   "id": "s29e20",
-  "tvdb": "6639012",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Throw Grampa from the Dane",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 638,
+  "external_ids": {
+    "tvdb_episode": 6639012,
+    "tmdb_episode": 1472126
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_815152.014/a-la-sante-des-danois",
     "wikipedia": "https://en.wikipedia.org/wiki/Throw_Grampa_from_the_Dane",

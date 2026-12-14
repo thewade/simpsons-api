@@ -1,6 +1,5 @@
 {
   "id": "s35e07",
-  "tvdb": "10125142",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "It's a Blunderful Life",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 757,
+  "external_ids": {
+    "tvdb_episode": 10125142,
+    "tmdb_episode": 4888890
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/It's_a_Blunderful_Life",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_vie_pleine_de_gaffes",

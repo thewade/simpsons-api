@@ -1,6 +1,5 @@
 {
   "id": "s02e14",
-  "tvdb": "55478",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Principal Charming",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 27,
+  "external_ids": {
+    "tvdb_episode": 55478,
+    "tmdb_episode": 62244
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F15.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Principal_Charming",

@@ -1,6 +1,5 @@
 {
   "id": "s30e13",
-  "tvdb": "7000086",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "I'm Dancing as Fat as I Can",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 652,
+  "external_ids": {
+    "tvdb_episode": 7000086,
+    "tmdb_episode": 1693637
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/I'm_Dancing_as_Fat_as_I_Can",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Je_sais_danser_en_gros",

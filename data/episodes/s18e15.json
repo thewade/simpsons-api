@@ -1,6 +1,5 @@
 {
   "id": "s18e15",
-  "tvdb": "313752",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Rome-old and Juli-eh",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 393,
+  "external_ids": {
+    "tvdb_episode": 313752,
+    "tmdb_episode": 62613
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3448053.001/mariage-plus-vieux-mariage-heureux",
     "wikipedia": "https://en.wikipedia.org/wiki/Rome-Old_and_Juli-Eh",

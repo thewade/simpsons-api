@@ -1,6 +1,5 @@
 {
   "id": "s36e11",
-  "tvdb": "10854226",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bottle Episode",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 781,
+  "external_ids": {
+    "tvdb_episode": 10854226,
+    "tmdb_episode": 5832756
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bottle_Episode_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'%C3%89pisode_de_la_bouteille",

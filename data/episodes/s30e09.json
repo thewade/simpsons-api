@@ -1,6 +1,5 @@
 {
   "id": "s30e09",
-  "tvdb": "6877875",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Daddicus Finch",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 648,
+  "external_ids": {
+    "tvdb_episode": 6877875,
+    "tmdb_episode": 1617016
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Daddicus_Finch",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Daddicus_Finch",

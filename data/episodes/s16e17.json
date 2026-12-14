@@ -1,6 +1,5 @@
 {
   "id": "s16e17",
-  "tvdb": "55804",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Heartbroke Kid",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 352,
+  "external_ids": {
+    "tvdb_episode": 55804,
+    "tmdb_episode": 62570
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2936294.001/la-grande-malbouffe-the-heartbroke-kid",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Heartbroke_Kid",

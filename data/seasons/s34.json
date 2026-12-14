@@ -1,8 +1,10 @@
 {
   "id": "s34",
-  "tvdb": "2004132",
   "titles": {
     "en": "Season Thirty-Four"
+  },
+  "external_ids": {
+    "tvdb_season": 2004132
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_34",

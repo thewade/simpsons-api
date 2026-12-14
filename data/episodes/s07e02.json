@@ -1,6 +1,5 @@
 {
   "id": "s07e02",
-  "tvdb": "55582",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Radioactive Man",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 130,
+  "external_ids": {
+    "tvdb_episode": 55582,
+    "tmdb_episode": 62369
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_210359.001/radioactive-man",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F17.html",

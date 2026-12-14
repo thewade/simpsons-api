@@ -1,6 +1,5 @@
 {
   "id": "s02e02",
-  "tvdb": "55466",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Simpson and Delilah",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 15,
+  "external_ids": {
+    "tvdb_episode": 55466,
+    "tmdb_episode": 62252
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpson_and_Delilah",

@@ -1,6 +1,5 @@
 {
   "id": "MG21",
-  "tvdb": "4350193",
   "titles": {
     "en": "Skateboarding"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350193,
+    "tmdb_episode": 62176
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Skateboarding"
   }

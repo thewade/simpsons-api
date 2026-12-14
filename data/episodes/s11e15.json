@@ -1,6 +1,5 @@
 {
   "id": "s11e15",
-  "tvdb": "55693",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Missionary: Impossible",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 241,
+  "external_ids": {
+    "tvdb_episode": 55693,
+    "tmdb_episode": 62460
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Missionary:_Impossible",

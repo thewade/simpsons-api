@@ -1,6 +1,5 @@
 {
   "id": "s32e03",
-  "tvdb": "7891631",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Now Museum, Now You Don't",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 687,
+  "external_ids": {
+    "tvdb_episode": 7891631,
+    "tmdb_episode": 2445652
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Now_Museum,_Now_You_Don't_(The_Simpsons)",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Non,_mus%C3%A9e,_ne_fais_pas_%C3%A7a",

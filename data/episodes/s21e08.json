@@ -1,6 +1,5 @@
 {
   "id": "s21e08",
-  "tvdb": "1129291",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "O Brother, Where Bart Thou?",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 449,
+  "external_ids": {
+    "tvdb_episode": 1129291,
+    "tmdb_episode": 62672
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4315462.001/le-frere-de-bart",
     "wikipedia": "https://en.wikipedia.org/wiki/O_Brother,_Where_Bart_Thou%3F",

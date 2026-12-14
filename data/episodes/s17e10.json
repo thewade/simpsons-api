@@ -1,6 +1,5 @@
 {
   "id": "s17e10",
-  "tvdb": "302871",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer's Paternity Coot",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 366,
+  "external_ids": {
+    "tvdb_episode": 302871,
+    "tmdb_episode": 62593
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3209758.001/les-deux-font-le-pere",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer's_Paternity_Coot",

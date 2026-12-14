@@ -1,6 +1,5 @@
 {
   "id": "s25e17",
-  "tvdb": "4721167",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Luca$",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 547,
+  "external_ids": {
+    "tvdb_episode": 4721167,
+    "tmdb_episode": 973921
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_718039.014/luca",
     "wikipedia": "https://en.wikipedia.org/wiki/Luca$",

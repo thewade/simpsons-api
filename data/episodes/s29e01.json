@@ -1,6 +1,5 @@
 {
   "id": "s29e01",
-  "tvdb": "6148887",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Serfsons",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 619,
+  "external_ids": {
+    "tvdb_episode": 6148887,
+    "tmdb_episode": 1347490
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Serfsons",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Serfson",

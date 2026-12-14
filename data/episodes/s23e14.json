@@ -1,6 +1,5 @@
 {
   "id": "s23e14",
-  "tvdb": "4245848",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "At Long Last Leave",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 500,
+  "external_ids": {
+    "tvdb_episode": 4245848,
+    "tmdb_episode": 62722
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4809898.001/enfin-la-liberte",
     "wikipedia": "https://en.wikipedia.org/wiki/At_Long_Last_Leave",

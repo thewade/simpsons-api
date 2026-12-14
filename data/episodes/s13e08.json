@@ -1,6 +1,5 @@
 {
   "id": "s13e08",
-  "tvdb": "55729",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Sweets and Sour Marge",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 277,
+  "external_ids": {
+    "tvdb_episode": 55729,
+    "tmdb_episode": 62515
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2164343.001/la-chasse-au-sucre-sweets-and-sour-marge",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/DABF03.html",

@@ -1,6 +1,5 @@
 {
   "id": "MG16",
-  "tvdb": "4350189",
   "titles": {
     "en": "The Perfect Crime"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350189,
+    "tmdb_episode": 62173
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Perfect_Crime"
   }

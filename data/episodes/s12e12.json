@@ -1,6 +1,5 @@
 {
   "id": "s12e12",
-  "tvdb": "55712",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Tennis the Menace",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 260,
+  "external_ids": {
+    "tvdb_episode": 55712,
+    "tmdb_episode": 62479
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1836225.001/tennis-la-malice-tennis-the-menace",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF07.html",

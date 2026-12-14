@@ -1,6 +1,5 @@
 {
   "id": "s15e12",
-  "tvdb": "55777",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Milhouse Doesn't Live Here Anymore",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 325,
+  "external_ids": {
+    "tvdb_episode": 55777,
+    "tmdb_episode": 62556
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2703438.001/un-gros-soul-des-gros-sous",
     "wikipedia": "https://en.wikipedia.org/wiki/Milhouse_Doesn't_Live_Here_Anymore",

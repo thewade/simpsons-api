@@ -1,6 +1,5 @@
 {
   "id": "s08e18",
-  "tvdb": "55623",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer vs. the Eighteenth Amendment",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 171,
+  "external_ids": {
+    "tvdb_episode": 55623,
+    "tmdb_episode": 62394
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_768437.001/homer-le-baron-de-la-biere",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F15.html",

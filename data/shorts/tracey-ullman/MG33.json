@@ -1,6 +1,5 @@
 {
   "id": "MG33",
-  "tvdb": "4350205",
   "titles": {
     "en": "Punching Bag"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350205,
+    "tmdb_episode": 62189
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Punching_Bag"
   }

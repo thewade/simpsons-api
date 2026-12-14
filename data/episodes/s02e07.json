@@ -1,6 +1,5 @@
 {
   "id": "s02e07",
-  "tvdb": "55471",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart vs. Thanksgiving",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 20,
+  "external_ids": {
+    "tvdb_episode": 55471,
+    "tmdb_episode": 62258
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F07.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_vs._Thanksgiving",

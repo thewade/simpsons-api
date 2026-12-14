@@ -1,6 +1,5 @@
 {
   "id": "sdpe06",
-  "tvdb": "11853417",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Yellow Mirror",
@@ -22,6 +21,10 @@
     }
   ],
   "overall_number": 809,
+  "external_ids": {
+    "tvdb_episode": 11853417,
+    "tmdb_movie": 1729723
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Yellow_Mirror",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Yellow_Mirror"

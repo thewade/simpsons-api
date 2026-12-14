@@ -1,6 +1,5 @@
 {
   "id": "s19e15",
-  "tvdb": "352372",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Smoke on the Daughter",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 415,
+  "external_ids": {
+    "tvdb_episode": 352372,
+    "tmdb_episode": 62638
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3725358.001/une-histoire-fumeuse",
     "wikipedia": "https://en.wikipedia.org/wiki/Smoke_on_the_Daughter",

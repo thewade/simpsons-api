@@ -1,6 +1,5 @@
 {
   "id": "sdpe03",
-  "tvdb": "11099513",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Yellow Planet",
@@ -22,6 +21,10 @@
     }
   ],
   "overall_number": 786,
+  "external_ids": {
+    "tvdb_episode": 11099513,
+    "tmdb_episode": 6152559
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Yellow_Planet",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Yellow_Planet",

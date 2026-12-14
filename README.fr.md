@@ -49,6 +49,8 @@ Index d’identifiants : [production](https://api.simpsonseh.com/v1/production.j
 ## Comprendre les données
 
 - Les identifiants de référence suivent l’ordre de diffusion retenu par le projet, et non la numérotation d’une plateforme.
+- `external_ids` regroupe les identifiants TVDB et TMDB typés (`tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode`, `tmdb_movie`). Les valeurs sont des entiers positifs; les index des fournisseurs utilisent leur représentation décimale comme clé.
+- Les identifiants TMDB sont des références d'identité facultatives. L'API ne dépend pas de TMDB à l'exécution et ne reprend ni sa numérotation des épisodes ni ses métadonnées descriptives.
 - La langue et le territoire de diffusion sont distincts : `fr-CA` et `fr-FR` désignent les variantes linguistiques, tandis que `CA`, `FR` et `BE` désignent les pays.
 - Les dates concernent les premières diffusions ou sorties, et non l’ensemble des rediffusions. Pour chaque version linguistique prise en charge, la sortie dans son marché de référence est conservée. Les sorties antérieures de cette même version dans d’autres marchés peuvent aussi être répertoriées. Voir les [règles de couverture](DECISIONS.md#home-market-and-earlier-out-of-market-releases).
 - Les dates historiques et officiellement annoncées partagent la structure `releases`. Comparez une date à la date du jour pour repérer les sorties à venir; les calendriers annoncés peuvent changer et restent sujets à correction.

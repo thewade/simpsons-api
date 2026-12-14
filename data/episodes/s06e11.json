@@ -1,6 +1,5 @@
 {
   "id": "s06e11",
-  "tvdb": "55565",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Fear of Flying",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 114,
+  "external_ids": {
+    "tvdb_episode": 55565,
+    "tmdb_episode": 62345
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_158832.001/la-peur-de-l-avion",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F08.html",

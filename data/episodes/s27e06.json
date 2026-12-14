@@ -1,6 +1,5 @@
 {
   "id": "s27e06",
-  "tvdb": "5278963",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Friend with Benefit",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 580,
+  "external_ids": {
+    "tvdb_episode": 5278963,
+    "tmdb_episode": 1132940
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Friend_with_Benefit",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Une_amie_pr%C3%A9cieuse",

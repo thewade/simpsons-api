@@ -1,6 +1,5 @@
 {
   "id": "s14e09",
-  "tvdb": "55752",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Strong Arms of the Ma",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 300,
+  "external_ids": {
+    "tvdb_episode": 55752,
+    "tmdb_episode": 62538
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2443274.001/les-muscles-de-marge",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Strong_Arms_of_the_Ma",

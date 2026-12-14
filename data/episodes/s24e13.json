@@ -1,6 +1,5 @@
 {
   "id": "s24e13",
-  "tvdb": "4377352",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Hardly Kirk-ing",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 521,
+  "external_ids": {
+    "tvdb_episode": 4377352,
+    "tmdb_episode": 62744
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.016/adulte-une-fois",
     "wikipedia": "https://en.wikipedia.org/wiki/Hardly_Kirk-ing",

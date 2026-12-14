@@ -1,6 +1,5 @@
 {
   "id": "s19e17",
-  "tvdb": "363978",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Apocalypse Cow",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 417,
+  "external_ids": {
+    "tvdb_episode": 363978,
+    "tmdb_episode": 62635
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3749329.001/apocalypse-cow",
     "wikipedia": "https://en.wikipedia.org/wiki/Apocalypse_Cow",

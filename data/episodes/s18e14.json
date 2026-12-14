@@ -1,6 +1,5 @@
 {
   "id": "s18e14",
-  "tvdb": "313751",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Yokel Chords",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 392,
+  "external_ids": {
+    "tvdb_episode": 313751,
+    "tmdb_episode": 62609
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3444835.001/la-chorale-des-pequenots",
     "wikipedia": "https://en.wikipedia.org/wiki/Yokel_Chords",

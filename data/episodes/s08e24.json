@@ -1,6 +1,5 @@
 {
   "id": "s08e24",
-  "tvdb": "55629",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Simpsons Spin-Off Showcase",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 177,
+  "external_ids": {
+    "tvdb_episode": 55629,
+    "tmdb_episode": 62389
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F20.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_Spin-Off_Showcase",

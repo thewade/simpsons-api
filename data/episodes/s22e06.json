@@ -1,6 +1,5 @@
 {
   "id": "s22e06",
-  "tvdb": "2845721",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Fool Monty",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 470,
+  "external_ids": {
+    "tvdb_episode": 2845721,
+    "tmdb_episode": 62696
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616277.001/ce-fou-d-monty",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Fool_Monty",

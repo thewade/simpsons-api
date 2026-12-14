@@ -1,6 +1,5 @@
 {
   "id": "s20e06",
-  "tvdb": "406636",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer and Lisa Exchange Cross Words",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 426,
+  "external_ids": {
+    "tvdb_episode": 406636,
+    "tmdb_episode": 62652
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4042522.001/echange-de-mots-croises",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_and_Lisa_Exchange_Cross_Words",

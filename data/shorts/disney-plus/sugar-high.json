@@ -9,6 +9,9 @@
       "date": "2025-11-10"
     }
   ],
+  "external_ids": {
+    "tmdb_episode": 6649251
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Sugar_High"
   }

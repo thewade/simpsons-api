@@ -1,6 +1,5 @@
 {
   "id": "s25e01",
-  "tvdb": "4601102",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homerland",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 531,
+  "external_ids": {
+    "tvdb_episode": 4601102,
+    "tmdb_episode": 62754
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_709653.016/homerland",
     "wikipedia": "https://en.wikipedia.org/wiki/Homerland",

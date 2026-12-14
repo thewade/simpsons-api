@@ -1,6 +1,5 @@
 {
   "id": "s08e17",
-  "tvdb": "55622",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "My Sister, My Sitter",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 170,
+  "external_ids": {
+    "tvdb_episode": 55622,
+    "tmdb_episode": 62398
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_765750.001/a-bas-la-baby-sitter",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F13.html",

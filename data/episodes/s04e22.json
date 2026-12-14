@@ -1,6 +1,5 @@
 {
   "id": "s04e22",
-  "tvdb": "55532",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Krusty Gets Kancelled",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 81,
+  "external_ids": {
+    "tvdb_episode": 55532,
+    "tmdb_episode": 62292
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F19.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Krusty_Gets_Kancelled",

@@ -1,6 +1,5 @@
 {
   "id": "s06e09",
-  "tvdb": "55563",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer Badman",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 112,
+  "external_ids": {
+    "tvdb_episode": 55563,
+    "tmdb_episode": 62351
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_150118.001/pervers-homer",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F06.html",

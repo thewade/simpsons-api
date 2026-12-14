@@ -1,6 +1,5 @@
 {
   "id": "s07e24",
-  "tvdb": "55604",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homerpalooza",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 152,
+  "external_ids": {
+    "tvdb_episode": 55604,
+    "tmdb_episode": 62371
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_615746.001/homer-le-rocker",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F21.html",

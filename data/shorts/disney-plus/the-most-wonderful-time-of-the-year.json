@@ -1,6 +1,5 @@
 {
   "id": "the-most-wonderful-time-of-the-year",
-  "tvdb": "10752106",
   "titles": {
     "en": "The Most Wonderful Time of the Year",
     "fr": "The Most Wonderful Time of the Year"
@@ -12,6 +11,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 10752106,
+    "tmdb_movie": 1358947
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Most_Wonderful_Time_of_the_Year_(2024_film)"
   },

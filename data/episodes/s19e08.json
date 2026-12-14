@@ -1,6 +1,5 @@
 {
   "id": "s19e08",
-  "tvdb": "341084",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Funeral for a Fiend",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 408,
+  "external_ids": {
+    "tvdb_episode": 341084,
+    "tmdb_episode": 62641
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3714282.001/funerailles-pour-un-felon",
     "wikipedia": "https://en.wikipedia.org/wiki/Funeral_for_a_Fiend",

@@ -1,6 +1,5 @@
 {
   "id": "s38e08",
-  "tvdb": "12035044",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Curb Your Expectations"
@@ -15,6 +14,10 @@
     }
   ],
   "overall_number": 817,
+  "external_ids": {
+    "tvdb_episode": 12035044,
+    "tmdb_episode": 8011197
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Curb_Your_Expectations"
   },

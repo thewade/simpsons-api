@@ -1,6 +1,5 @@
 {
   "id": "s32e18",
-  "tvdb": "8175279",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Burger Kings",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 702,
+  "external_ids": {
+    "tvdb_episode": 8175279,
+    "tmdb_episode": 2753203
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Burger_Kings",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Rois_du_burger",

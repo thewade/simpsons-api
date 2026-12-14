@@ -1,6 +1,5 @@
 {
   "id": "s28e07",
-  "tvdb": "5800702",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Havana Wild Weekend",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 603,
+  "external_ids": {
+    "tvdb_episode": 5800702,
+    "tmdb_episode": 1237135
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Havana_Wild_Weekend",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Week-end_dingue_%C3%A0_La_Havane",

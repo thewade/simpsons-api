@@ -1,6 +1,5 @@
 {
   "id": "s37e07",
-  "tvdb": "11409242",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Sashes to Sashes",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 797,
+  "external_ids": {
+    "tvdb_episode": 11409242,
+    "tmdb_episode": 6662003
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Sashes_to_Sashes",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Empire_Quimby",

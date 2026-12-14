@@ -1,6 +1,5 @@
 {
   "id": "s26e22",
-  "tvdb": "5137485",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Mathlete's Feat",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 574,
+  "external_ids": {
+    "tvdb_episode": 5137485,
+    "tmdb_episode": 1054816
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_759746.014/math-elle-aime",
     "wikipedia": "https://en.wikipedia.org/wiki/Mathlete's_Feat",

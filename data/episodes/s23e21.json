@@ -1,6 +1,5 @@
 {
   "id": "s23e21",
-  "tvdb": "4321753",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Ned 'n Edna's Blend",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 507,
+  "external_ids": {
+    "tvdb_episode": 4321753,
+    "tmdb_episode": 62731
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Ned_'n'_Edna's_Blend_Agenda",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Ned_et_Edna_unis",

@@ -1,6 +1,5 @@
 {
   "id": "s29e03",
-  "tvdb": "6324459",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Whistler's Father",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 621,
+  "external_ids": {
+    "tvdb_episode": 6324459,
+    "tmdb_episode": 1377990
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Whistler's_Father",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/B%C3%A9b%C3%A9_siffleur",

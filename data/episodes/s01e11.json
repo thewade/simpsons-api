@@ -1,6 +1,5 @@
 {
   "id": "s01e11",
-  "tvdb": "55462",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Crepes of Wrath",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 11,
+  "external_ids": {
+    "tvdb_episode": 55462,
+    "tmdb_episode": 62232
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Crepes_of_Wrath",

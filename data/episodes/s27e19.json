@@ -1,6 +1,5 @@
 {
   "id": "s27e19",
-  "tvdb": "5541949",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Fland Canyon",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 593,
+  "external_ids": {
+    "tvdb_episode": 5541949,
+    "tmdb_episode": 1184942
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Fland_Canyon",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Fland_canyon",

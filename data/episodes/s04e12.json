@@ -1,6 +1,5 @@
 {
   "id": "s04e12",
-  "tvdb": "55522",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Marge vs. the Monorail",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 71,
+  "external_ids": {
+    "tvdb_episode": 55522,
+    "tmdb_episode": 62286
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F10.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_vs._the_Monorail",

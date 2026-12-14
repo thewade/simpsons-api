@@ -1,6 +1,5 @@
 {
   "id": "s32e17",
-  "tvdb": "8175278",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Uncut Femmes",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 701,
+  "external_ids": {
+    "tvdb_episode": 8175278,
+    "tmdb_episode": 2752755
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Uncut_Femmes",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Femmes_%C3%A0_l'%C3%A9tat_brut",

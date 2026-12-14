@@ -1,6 +1,5 @@
 {
   "id": "s36e16",
-  "tvdb": "11091018",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Stew Lies",
@@ -21,6 +20,10 @@
     }
   ],
   "overall_number": 788,
+  "external_ids": {
+    "tvdb_episode": 11091018,
+    "tmdb_episode": 6140318
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Stew_Lies",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Rago%C3%BBt_de_mensonges",

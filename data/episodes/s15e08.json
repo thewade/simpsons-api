@@ -1,6 +1,5 @@
 {
   "id": "s15e08",
-  "tvdb": "55773",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Marge vs. Singles, Seniors, Childless Couples and Teens, and Gays",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 321,
+  "external_ids": {
+    "tvdb_episode": 55773,
+    "tmdb_episode": 62548
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2677997.001/allocutions-familiales",
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_vs._Singles,_Seniors,_Childless_Couples_and_Teens,_and_Gays",

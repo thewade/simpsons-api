@@ -1,6 +1,5 @@
 {
   "id": "s32e21",
-  "tvdb": "8295097",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Man from G.R.A.M.P.A.",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 705,
+  "external_ids": {
+    "tvdb_episode": 8295097,
+    "tmdb_episode": 2804132
+  },
   "links": {
     "wikipedia": null,
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Code_G.R.A.N.D.-P.%C3%88.R.E.",

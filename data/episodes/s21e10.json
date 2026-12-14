@@ -1,6 +1,5 @@
 {
   "id": "s21e10",
-  "tvdb": "1129281",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Once Upon a Time in Springfield",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 451,
+  "external_ids": {
+    "tvdb_episode": 1129281,
+    "tmdb_episode": 62673
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4332636.001/il-etait-une-fois-a-springfield",
     "wikipedia": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Springfield",

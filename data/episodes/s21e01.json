@@ -1,6 +1,5 @@
 {
   "id": "s21e01",
-  "tvdb": "420660",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Homer the Whopper",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 442,
+  "external_ids": {
+    "tvdb_episode": 420660,
+    "tmdb_episode": 62667
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Whopper",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Super_Homer",

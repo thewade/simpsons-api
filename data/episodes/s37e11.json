@@ -1,6 +1,5 @@
 {
   "id": "s37e11",
-  "tvdb": "11464293",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Parahormonal Activity",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 801,
+  "external_ids": {
+    "tvdb_episode": 11464293,
+    "tmdb_episode": 6694279
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Parahormonal_Activity",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Activit%C3%A9_parahormonale"

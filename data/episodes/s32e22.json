@@ -1,6 +1,5 @@
 {
   "id": "s32e22",
-  "tvdb": "8295098",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Last Barfighter",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 706,
+  "external_ids": {
+    "tvdb_episode": 8295098,
+    "tmdb_episode": 2804134
+  },
   "links": {
     "wikipedia": null,
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Dernier_Combattant_de_bar",

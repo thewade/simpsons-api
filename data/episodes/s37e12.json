@@ -1,6 +1,5 @@
 {
   "id": "s37e12",
-  "tvdb": "11421157",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "¡The Fall Guy-Yi-Yi!",
@@ -16,6 +15,10 @@
     }
   ],
   "overall_number": 802,
+  "external_ids": {
+    "tvdb_episode": 11421157,
+    "tmdb_episode": 6663890
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/¡The_Fall_Guy-Yi-Yi!",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Homme_qui_tombe_%C3%A0_pique"

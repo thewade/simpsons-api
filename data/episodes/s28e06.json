@@ -1,6 +1,5 @@
 {
   "id": "s28e06",
-  "tvdb": "5788365",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "There Will Be Buds",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 602,
+  "external_ids": {
+    "tvdb_episode": 5788365,
+    "tmdb_episode": 1237134
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/There_Will_Be_Buds",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Amis_mais_pas_trop",

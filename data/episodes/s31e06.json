@@ -1,6 +1,5 @@
 {
   "id": "s31e06",
-  "tvdb": "7407216",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Marge the Lumberjill",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 668,
+  "external_ids": {
+    "tvdb_episode": 7407216,
+    "tmdb_episode": 1970820
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_the_Lumberjill",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marge_la_b%C3%BBcheronne",

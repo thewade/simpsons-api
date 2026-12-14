@@ -1,6 +1,5 @@
 {
   "id": "s09e23",
-  "tvdb": "55653",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "King of the Hill",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 201,
+  "external_ids": {
+    "tvdb_episode": 55653,
+    "tmdb_episode": 62412
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1048477.001/l-abominable-homer-des-neiges",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F16.html",

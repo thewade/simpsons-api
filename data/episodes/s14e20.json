@@ -1,6 +1,5 @@
 {
   "id": "s14e20",
-  "tvdb": "55763",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Brake My Wife, Please",
@@ -33,6 +32,10 @@
     }
   ],
   "overall_number": 311,
+  "external_ids": {
+    "tvdb_episode": 55763,
+    "tmdb_episode": 62527
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Brake_My_Wife,_Please",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marge,_chauffeur_de_ma%C3%AEtre",

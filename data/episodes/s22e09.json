@@ -1,6 +1,5 @@
 {
   "id": "s22e09",
-  "tvdb": "3232031",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Donnie Fatso",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 473,
+  "external_ids": {
+    "tvdb_episode": 3232031,
+    "tmdb_episode": 973697
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4617400.001/gym-tonic",
     "wikipedia": "https://en.wikipedia.org/wiki/Donnie_Fatso",

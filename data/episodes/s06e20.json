@@ -1,6 +1,5 @@
 {
   "id": "s06e20",
-  "tvdb": "55574",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Two Dozen and One Greyhounds",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 123,
+  "external_ids": {
+    "tvdb_episode": 55574,
+    "tmdb_episode": 62336
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F18.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Two_Dozen_and_One_Greyhounds",

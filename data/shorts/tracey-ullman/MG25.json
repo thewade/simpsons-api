@@ -1,6 +1,5 @@
 {
   "id": "MG25",
-  "tvdb": "4350197",
   "titles": {
     "en": "Family Portrait"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350197,
+    "tmdb_episode": 62180
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Family_Portrait"
   }

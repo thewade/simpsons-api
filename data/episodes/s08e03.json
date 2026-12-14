@@ -1,6 +1,5 @@
 {
   "id": "s08e03",
-  "tvdb": "55608",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Homer They Fall",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 156,
+  "external_ids": {
+    "tvdb_episode": 55608,
+    "tmdb_episode": 62386
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_696321.001/le-roi-du-ring",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F03.html",

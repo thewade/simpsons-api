@@ -1,6 +1,5 @@
 {
   "id": "s02e22",
-  "tvdb": "55486",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Blood Feud",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 35,
+  "external_ids": {
+    "tvdb_episode": 55486,
+    "tmdb_episode": 62245
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Blood_Feud_(The_Simpsons)",

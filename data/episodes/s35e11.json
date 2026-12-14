@@ -1,6 +1,5 @@
 {
   "id": "s35e11",
-  "tvdb": "10285822",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Frinkenstein's Monster",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 761,
+  "external_ids": {
+    "tvdb_episode": 10285822,
+    "tmdb_episode": 4960585
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Frinkenstein's_Monster",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Monstre_de_Frinkenstein",

@@ -1,6 +1,5 @@
 {
   "id": "s25e08",
-  "tvdb": "4721163",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "White Christmas Blues",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 538,
+  "external_ids": {
+    "tvdb_episode": 4721163,
+    "tmdb_episode": 968955
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_715153.019/noel-blanc",
     "wikipedia": "https://en.wikipedia.org/wiki/White_Christmas_Blues",

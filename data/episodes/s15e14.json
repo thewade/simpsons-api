@@ -1,6 +1,5 @@
 {
   "id": "s15e14",
-  "tvdb": "55779",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Ziff Who Came to Dinner",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 327,
+  "external_ids": {
+    "tvdb_episode": 55779,
+    "tmdb_episode": 62560
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2714251.001/coup-de-poker",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Ziff_Who_Came_to_Dinner",

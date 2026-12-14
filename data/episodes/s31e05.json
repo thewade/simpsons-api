@@ -1,6 +1,5 @@
 {
   "id": "s31e05",
-  "tvdb": "7406831",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Gorillas on the Mast",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 667,
+  "external_ids": {
+    "tvdb_episode": 7406831,
+    "tmdb_episode": 1970819
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Gorillas_on_the_Mast",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Gorilles_sur_le_m%C3%A2t",

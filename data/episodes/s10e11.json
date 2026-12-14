@@ -1,6 +1,5 @@
 {
   "id": "s10e11",
-  "tvdb": "55666",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Wild Barts Can't Be Broken",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 214,
+  "external_ids": {
+    "tvdb_episode": 55666,
+    "tmdb_episode": 62436
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF07.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Wild_Barts_Can't_Be_Broken",

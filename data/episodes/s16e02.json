@@ -1,6 +1,5 @@
 {
   "id": "s16e02",
-  "tvdb": "55789",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "All's Fair in Oven War",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 337,
+  "external_ids": {
+    "tvdb_episode": 55789,
+    "tmdb_episode": 62578
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2917768.001/tous-les-gouts-sont-permis",
     "wikipedia": "https://en.wikipedia.org/wiki/All's_Fair_in_Oven_War",

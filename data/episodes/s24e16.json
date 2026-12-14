@@ -1,6 +1,5 @@
 {
   "id": "s24e16",
-  "tvdb": "4377354",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Dark Knight Court",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 524,
+  "external_ids": {
+    "tvdb_episode": 4377354,
+    "tmdb_episode": 62752
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.014/super-zero-dark",
     "wikipedia": "https://en.wikipedia.org/wiki/Dark_Knight_Court",

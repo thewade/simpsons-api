@@ -1,6 +1,5 @@
 {
   "id": "s33e20",
-  "tvdb": "9040323",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Marge the Meanie",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 726,
+  "external_ids": {
+    "tvdb_episode": 9040323,
+    "tmdb_episode": 3680068
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_the_Meanie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marge_la_brute",

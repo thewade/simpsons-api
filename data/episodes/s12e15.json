@@ -1,6 +1,5 @@
 {
   "id": "s12e15",
-  "tvdb": "55715",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Hungry, Hungry Homer",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 263,
+  "external_ids": {
+    "tvdb_episode": 55715,
+    "tmdb_episode": 62478
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Hungry,_Hungry_Homer",

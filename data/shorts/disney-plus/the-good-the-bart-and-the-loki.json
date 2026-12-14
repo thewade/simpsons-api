@@ -1,6 +1,5 @@
 {
   "id": "the-good-the-bart-and-the-loki",
-  "tvdb": "8543756",
   "titles": {
     "en": "The Good, the Bart, and the Loki",
     "fr": "Le bon, le Bart et le Loki"
@@ -20,6 +19,10 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 8543756,
+    "tmdb_movie": 846214
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Good,_the_Bart,_and_the_Loki"
   },

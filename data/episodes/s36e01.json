@@ -1,6 +1,5 @@
 {
   "id": "s36e01",
-  "tvdb": "10503812",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bart's Birthday",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 769,
+  "external_ids": {
+    "tvdb_episode": 10503812,
+    "tmdb_episode": 5221102
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Birthday",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/L'Anniversaire_de_Bart",

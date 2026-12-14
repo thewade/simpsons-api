@@ -1,6 +1,5 @@
 {
   "id": "s10e17",
-  "tvdb": "55672",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Maximum Homerdrive",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 220,
+  "external_ids": {
+    "tvdb_episode": 55672,
+    "tmdb_episode": 62443
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1287271.001/beau-comme-un-camion",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF13.html",

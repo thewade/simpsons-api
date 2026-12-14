@@ -1,6 +1,5 @@
 {
   "id": "MG42",
-  "tvdb": "4350218",
   "titles": {
     "en": "Maggie In Peril: Chapter One"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350218,
+    "tmdb_episode": 62201
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Maggie_in_Peril_(Chapter_One)"
   }

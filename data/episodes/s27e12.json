@@ -1,6 +1,5 @@
 {
   "id": "s27e12",
-  "tvdb": "5278967",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Much Apu About Something",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 586,
+  "external_ids": {
+    "tvdb_episode": 5278967,
+    "tmdb_episode": 1157689
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Much_Apu_About_Something",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Beaucoup_d'Apu_pour_un_seul_bien",

@@ -1,8 +1,10 @@
 {
   "id": "s32",
-  "tvdb": "1853611",
   "titles": {
     "en": "Season Thirty-Two"
+  },
+  "external_ids": {
+    "tvdb_season": 1853611
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_32",

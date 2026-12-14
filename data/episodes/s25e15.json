@@ -1,6 +1,5 @@
 {
   "id": "s25e15",
-  "tvdb": "4771199",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The War of Art",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 545,
+  "external_ids": {
+    "tvdb_episode": 4771199,
+    "tmdb_episode": 1013042
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_717106.015/la-guerre-de-l-art",
     "wikipedia": "https://en.wikipedia.org/wiki/The_War_of_Art_(The_Simpsons)",

@@ -1,6 +1,5 @@
 {
   "id": "s20e18",
-  "tvdb": "420657",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Father Knows Worst",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 438,
+  "external_ids": {
+    "tvdb_episode": 420657,
+    "tmdb_episode": 62664
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Father_Knows_Worst",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mon_p%C3%A8re_avait_tort",

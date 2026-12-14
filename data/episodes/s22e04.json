@@ -1,6 +1,5 @@
 {
   "id": "s22e04",
-  "tvdb": "2845741",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XXI",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 468,
+  "external_ids": {
+    "tvdb_episode": 2845741,
+    "tmdb_episode": 62710
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616043.001/simpson-horror-show-xxi",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXI",

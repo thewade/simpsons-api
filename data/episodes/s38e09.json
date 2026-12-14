@@ -1,6 +1,9 @@
 {
   "id": "s38e09",
-  "tvdb": "12038465",
+  "external_ids": {
+    "tvdb_episode": 12038465,
+    "tmdb_episode": 8011199
+  },
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Jersey Score"

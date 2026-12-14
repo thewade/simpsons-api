@@ -1,6 +1,5 @@
 {
   "id": "s15e10",
-  "tvdb": "55775",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Diatribe of a Mad Housewife",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 323,
+  "external_ids": {
+    "tvdb_episode": 55775,
+    "tmdb_episode": 62551
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2688111.001/tout-un-roman-diatribe-of-a-mad-housewife",
     "wikipedia": "https://en.wikipedia.org/wiki/Diatribe_of_a_Mad_Housewife",

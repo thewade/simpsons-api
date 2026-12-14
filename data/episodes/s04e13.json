@@ -1,6 +1,5 @@
 {
   "id": "s04e13",
-  "tvdb": "55523",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Selma's Choice",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 72,
+  "external_ids": {
+    "tvdb_episode": 55523,
+    "tmdb_episode": 62298
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F11.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Selma's_Choice",

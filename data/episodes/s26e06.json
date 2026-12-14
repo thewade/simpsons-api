@@ -1,6 +1,5 @@
 {
   "id": "s26e06",
-  "tvdb": "4955012",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Simpsorama",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 558,
+  "external_ids": {
+    "tvdb_episode": 4955012,
+    "tmdb_episode": 1001518
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_721810.015/simpsorama",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpsorama",

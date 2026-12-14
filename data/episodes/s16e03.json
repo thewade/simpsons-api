@@ -1,6 +1,5 @@
 {
   "id": "s16e03",
-  "tvdb": "55790",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Sleeping With the Enemy",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 338,
+  "external_ids": {
+    "tvdb_episode": 55790,
+    "tmdb_episode": 62575
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2918654.001/coucher-avec-l-ennemi",
     "wikipedia": "https://en.wikipedia.org/wiki/Sleeping_with_the_Enemy_(The_Simpsons)",

@@ -1,8 +1,10 @@
 {
   "id": "s26",
-  "tvdb": "588131",
   "titles": {
     "en": "Season Twenty-Six"
+  },
+  "external_ids": {
+    "tvdb_season": 588131
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_26",

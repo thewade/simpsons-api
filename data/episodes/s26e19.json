@@ -1,6 +1,5 @@
 {
   "id": "s26e19",
-  "tvdb": "5137482",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Kids Are All Fight",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 571,
+  "external_ids": {
+    "tvdb_episode": 5137482,
+    "tmdb_episode": 1050520
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.017/les-enfants-se-battent-bien",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Kids_Are_All_Fight",

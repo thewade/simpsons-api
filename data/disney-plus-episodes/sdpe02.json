@@ -1,6 +1,5 @@
 {
   "id": "sdpe02",
-  "tvdb": "10958891",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Past and the Furious",
@@ -22,6 +21,10 @@
     }
   ],
   "overall_number": 782,
+  "external_ids": {
+    "tvdb_episode": 10958891,
+    "tmdb_episode": 5983827
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Past_and_the_Furious",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Past_%26_Furious",

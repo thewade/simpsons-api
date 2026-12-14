@@ -1,6 +1,5 @@
 {
   "id": "s25e22",
-  "tvdb": "4835129",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Yellow Badge of Cowardge",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 552,
+  "external_ids": {
+    "tvdb_episode": 4835129,
+    "tmdb_episode": 1013044
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_718995.016/le-prix-de-la-lachete",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Yellow_Badge_of_Cowardge",

@@ -1,6 +1,5 @@
 {
   "id": "MG07",
-  "tvdb": "4350179",
   "titles": {
     "en": "Eating Dinner"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350179,
+    "tmdb_episode": 62210
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Eating_Dinner"
   }

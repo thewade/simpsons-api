@@ -1,6 +1,5 @@
 {
   "id": "s03e07",
-  "tvdb": "55493",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Treehouse of Horror II",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 42,
+  "external_ids": {
+    "tvdb_episode": 55493,
+    "tmdb_episode": 62266
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F02.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_II",

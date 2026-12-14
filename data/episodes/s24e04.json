@@ -1,6 +1,5 @@
 {
   "id": "s24e04",
-  "tvdb": "4377342",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Gone Abie Gone",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 512,
+  "external_ids": {
+    "tvdb_episode": 4377342,
+    "tmdb_episode": 62736
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.017/gone-papi-gone",
     "wikipedia": "https://en.wikipedia.org/wiki/Gone_Abie_Gone",

@@ -1,6 +1,5 @@
 {
   "id": "MG11",
-  "tvdb": "4350192",
   "titles": {
     "en": "Gone Fishin'"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350192,
+    "tmdb_episode": 62174
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Gone_Fishin%27"
   }

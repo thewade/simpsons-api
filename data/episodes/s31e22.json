@@ -1,6 +1,5 @@
 {
   "id": "s31e22",
-  "tvdb": "7644965",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Way of the Dog",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 684,
+  "external_ids": {
+    "tvdb_episode": 7644965,
+    "tmdb_episode": 2234008
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Way_of_the_Dog",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%80_la_fa%C3%A7on_du_chien",

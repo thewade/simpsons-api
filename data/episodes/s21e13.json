@@ -1,6 +1,5 @@
 {
   "id": "s21e13",
-  "tvdb": "1654361",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Color Yellow",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 454,
+  "external_ids": {
+    "tvdb_episode": 1654361,
+    "tmdb_episode": 62681
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4346255.001/la-couleur-jaune",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Color_Yellow",

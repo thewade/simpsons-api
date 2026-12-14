@@ -1,6 +1,5 @@
 {
   "id": "s27e10",
-  "tvdb": "5397151",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Girl Code",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 584,
+  "external_ids": {
+    "tvdb_episode": 5397151,
+    "tmdb_episode": 1152250
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Girl_Code",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Code_fille",

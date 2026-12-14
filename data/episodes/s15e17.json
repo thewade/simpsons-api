@@ -1,6 +1,5 @@
 {
   "id": "s15e17",
-  "tvdb": "55782",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "My Big Fat Geek Wedding",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 330,
+  "external_ids": {
+    "tvdb_episode": 55782,
+    "tmdb_episode": 62550
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2728078.001/klingon-j-arrive-my-big-fat-geek-wedding",
     "wikipedia": "https://en.wikipedia.org/wiki/My_Big_Fat_Geek_Wedding",

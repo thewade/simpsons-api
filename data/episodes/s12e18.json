@@ -1,6 +1,5 @@
 {
   "id": "s12e18",
-  "tvdb": "55718",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Trilogy of Error",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 266,
+  "external_ids": {
+    "tvdb_episode": 55718,
+    "tmdb_episode": 62483
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1847914.001/triple-erreur-trilogy-of-error",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF14.html",

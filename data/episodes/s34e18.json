@@ -1,6 +1,5 @@
 {
   "id": "s34e18",
-  "tvdb": "9624914",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Fan-ily Feud",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 746,
+  "external_ids": {
+    "tvdb_episode": 9624914,
+    "tmdb_episode": 4166372
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Fan-ily_Feud",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Guerre_des_fans",

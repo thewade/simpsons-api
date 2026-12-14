@@ -1,6 +1,5 @@
 {
   "id": "s10e21",
-  "tvdb": "55676",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Monty Can't Buy Me Love",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 224,
+  "external_ids": {
+    "tvdb_episode": 55676,
+    "tmdb_episode": 62446
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1321631.001/l-amour-ne-s-achete-pas",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF17.html",

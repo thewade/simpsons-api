@@ -1,8 +1,10 @@
 {
   "id": "s27",
-  "tvdb": "627039",
   "titles": {
     "en": "Season Twenty-Seven"
+  },
+  "external_ids": {
+    "tvdb_season": 627039
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_27",

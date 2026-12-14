@@ -1,6 +1,5 @@
 {
   "id": "s22e02",
-  "tvdb": "2845731",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Loan-a Lisa",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 466,
+  "external_ids": {
+    "tvdb_episode": 2845731,
+    "tmdb_episode": 62691
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4615080.001/drole-d-heritage",
     "wikipedia": "https://en.wikipedia.org/wiki/Loan-a_Lisa",

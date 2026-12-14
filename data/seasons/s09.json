@@ -1,8 +1,10 @@
 {
   "id": "s09",
-  "tvdb": "2743",
   "titles": {
     "en": "Season Nine"
+  },
+  "external_ids": {
+    "tvdb_season": 2743
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_9",

@@ -1,6 +1,5 @@
 {
   "id": "s01e07",
-  "tvdb": "55458",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Call of the Simpsons",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 7,
+  "external_ids": {
+    "tvdb_episode": 55458,
+    "tmdb_episode": 62237
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G09.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Call_of_the_Simpsons",

@@ -1,6 +1,5 @@
 {
   "id": "MG39",
-  "tvdb": "4350207",
   "titles": {
     "en": "The Krusty the Clown Show"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350207,
+    "tmdb_episode": 62190
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Krusty_the_Clown_Show"
   }

@@ -1,6 +1,5 @@
 {
   "id": "s17e15",
-  "tvdb": "302876",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homer Simpson, This Is Your Wife",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 371,
+  "external_ids": {
+    "tvdb_episode": 302876,
+    "tmdb_episode": 62587
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Simpson,_This_Is_Your_Wife",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/%C3%89change_d'%C3%A9pouses",

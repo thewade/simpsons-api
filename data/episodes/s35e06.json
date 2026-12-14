@@ -1,6 +1,5 @@
 {
   "id": "s35e06",
-  "tvdb": "10109170",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Iron Marge",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 756,
+  "external_ids": {
+    "tvdb_episode": 10109170,
+    "tmdb_episode": 4777203
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Iron_Marge",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Iron_Marge",

@@ -1,6 +1,5 @@
 {
   "id": "s05e10",
-  "tvdb": "55542",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "$pringfield",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 91,
+  "external_ids": {
+    "tvdb_episode": 55542,
+    "tmdb_episode": 62316
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F08.html",
     "wikipedia": "https://en.wikipedia.org/wiki/$pringfield_(or,_How_I_Learned_to_Stop_Worrying_and_Love_Legalized_Gambling)",

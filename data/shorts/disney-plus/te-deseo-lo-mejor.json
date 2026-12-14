@@ -1,6 +1,5 @@
 {
   "id": "te-deseo-lo-mejor",
-  "tvdb": "1503041",
   "titles": {
     "en": "Te Deseo Lo Mejor",
     "fr": "Te Deseo Lo Mejor"
@@ -12,6 +11,9 @@
       "network": "Disney+"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 1503041
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Te_Deseo_Lo_Mejor"
   },

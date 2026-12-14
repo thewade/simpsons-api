@@ -1,6 +1,5 @@
 {
   "id": "s05e19",
-  "tvdb": "55551",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Sweet Seymour Skinner's Baadasssss Song",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 100,
+  "external_ids": {
+    "tvdb_episode": 55551,
+    "tmdb_episode": 62325
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_11400.001/un-ennemi-tres-cher",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F18.html",

@@ -1,6 +1,5 @@
 {
   "id": "MG17",
-  "tvdb": "4350190",
   "titles": {
     "en": "Scary Stories"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350190,
+    "tmdb_episode": 62171
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Scary_Stories"
   }

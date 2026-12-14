@@ -1,6 +1,5 @@
 {
   "id": "s06e15",
-  "tvdb": "55569",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Homie the Clown",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 118,
+  "external_ids": {
+    "tvdb_episode": 55569,
+    "tmdb_episode": 62333
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F12.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homie_the_Clown",

@@ -1,6 +1,5 @@
 {
   "id": "s17e11",
-  "tvdb": "302872",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "We're on the Road to D'ohwhere",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 367,
+  "external_ids": {
+    "tvdb_episode": 302872,
+    "tmdb_episode": 62589
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3217292.001/l-indomptable",
     "wikipedia": "https://en.wikipedia.org/wiki/We're_on_the_Road_to_D'ohwhere",

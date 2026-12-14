@@ -1,6 +1,5 @@
 {
   "id": "MG38",
-  "tvdb": "4350204",
   "titles": {
     "en": "The Bart Simpson Show"
   },
@@ -13,6 +12,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "tvdb_episode": 4350204,
+    "tmdb_episode": 62187
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Bart_Simpson_Show"
   }

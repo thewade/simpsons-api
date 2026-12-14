@@ -1,6 +1,5 @@
 {
   "id": "s27e11",
-  "tvdb": "5396955",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Teenage Mutant Milk-Caused Hurdles",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 585,
+  "external_ids": {
+    "tvdb_episode": 5396955,
+    "tmdb_episode": 1156507
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Teenage_Mutant_Milk-Caused_Hurdles",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ados_mutants_%C3%A0_cause_du_lait",

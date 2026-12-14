@@ -1,6 +1,5 @@
 {
   "id": "s35e08",
-  "tvdb": "10153074",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Ae Bonny Romance",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 758,
+  "external_ids": {
+    "tvdb_episode": 10153074,
+    "tmdb_episode": 4901172
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Ae_Bonny_Romance",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/La_Romance_de_Bonny",

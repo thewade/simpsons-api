@@ -1,6 +1,5 @@
 {
   "id": "s28e15",
-  "tvdb": "5942171",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "The Cad and the Hat",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 611,
+  "external_ids": {
+    "tvdb_episode": 5942171,
+    "tmdb_episode": 1273070
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Cad_and_the_Hat",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Chapeau_magique",

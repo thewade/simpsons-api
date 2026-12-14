@@ -1,6 +1,5 @@
 {
   "id": "s06e24",
-  "tvdb": "55578",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Lemon of Troy",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 127,
+  "external_ids": {
+    "tvdb_episode": 55578,
+    "tmdb_episode": 62341
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Lemon_of_Troy",

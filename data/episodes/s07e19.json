@@ -1,6 +1,5 @@
 {
   "id": "s07e19",
-  "tvdb": "55599",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "A Fish Called Selma",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 147,
+  "external_ids": {
+    "tvdb_episode": 55599,
+    "tmdb_episode": 62357
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_564375.001/un-poisson-nomme-selma",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F15.html",

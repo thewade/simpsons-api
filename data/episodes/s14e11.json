@@ -1,6 +1,5 @@
 {
   "id": "s14e11",
-  "tvdb": "55754",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Barting Over",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 302,
+  "external_ids": {
+    "tvdb_episode": 55754,
+    "tmdb_episode": 62528
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2452479.001/homer-va-le-payer-barting-over",
     "wikipedia": "https://en.wikipedia.org/wiki/Barting_Over",

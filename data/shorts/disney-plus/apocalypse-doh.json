@@ -9,6 +9,9 @@
       "date": "2025-11-01"
     }
   ],
+  "external_ids": {
+    "tmdb_episode": 6646899
+  },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Apocalypse_D%27oh%21"
   }

@@ -1,6 +1,5 @@
 {
   "id": "s25e16",
-  "tvdb": "4771198",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "You Don't Have to Live Like a Referee",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 546,
+  "external_ids": {
+    "tvdb_episode": 4771198,
+    "tmdb_episode": 1013043
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_717106.016/joue-pas-les-arbitres",
     "wikipedia": "https://en.wikipedia.org/wiki/You_Don't_Have_to_Live_Like_a_Referee",

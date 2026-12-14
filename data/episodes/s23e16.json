@@ -1,6 +1,5 @@
 {
   "id": "s23e16",
-  "tvdb": "4245850",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "How I Wet Your Mother",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 502,
+  "external_ids": {
+    "tvdb_episode": 4245850,
+    "tmdb_episode": 62724
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4810459.001/problemes-genants",
     "wikipedia": "https://en.wikipedia.org/wiki/How_I_Wet_Your_Mother",

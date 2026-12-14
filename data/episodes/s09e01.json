@@ -1,6 +1,5 @@
 {
   "id": "s09e01",
-  "tvdb": "55631",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The City of New York vs. Homer Simpson",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 179,
+  "external_ids": {
+    "tvdb_episode": 55631,
+    "tmdb_episode": 62420
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F22.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_City_of_New_York_vs._Homer_Simpson",

@@ -1,6 +1,5 @@
 {
   "id": "s15e07",
-  "tvdb": "55772",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "'Tis the Fifteenth Season",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 320,
+  "external_ids": {
+    "tvdb_episode": 55772,
+    "tmdb_episode": 62553
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2731305.001/pere-noel-sans-frontieres",
     "wikipedia": "https://en.wikipedia.org/wiki/'Tis_the_Fifteenth_Season",

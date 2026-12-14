@@ -1,6 +1,5 @@
 {
   "id": "s02e01",
-  "tvdb": "55465",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Bart Gets an F",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 14,
+  "external_ids": {
+    "tvdb_episode": 55465,
+    "tmdb_episode": 62256
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F03.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Gets_an_%22F%22",

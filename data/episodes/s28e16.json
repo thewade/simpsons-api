@@ -1,6 +1,5 @@
 {
   "id": "s28e16",
-  "tvdb": "5963131",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Kamp Krustier",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 612,
+  "external_ids": {
+    "tvdb_episode": 5963131,
+    "tmdb_episode": 1273071
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Kamp_Krustier",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Kamp_Krusty_(Les_Simpson,_saison_28)",

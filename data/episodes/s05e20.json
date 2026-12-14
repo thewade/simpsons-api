@@ -1,6 +1,5 @@
 {
   "id": "s05e20",
-  "tvdb": "55552",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Boy Who Knew Too Much",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 101,
+  "external_ids": {
+    "tvdb_episode": 55552,
+    "tmdb_episode": 62326
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_14192.001/le-garcon-qui-en-savait-trop",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F19.html",

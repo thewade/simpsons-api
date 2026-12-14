@@ -1,6 +1,5 @@
 {
   "id": "s01e06",
-  "tvdb": "55457",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Moaning Lisa",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 6,
+  "external_ids": {
+    "tvdb_episode": 55457,
+    "tmdb_episode": 62235
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G06.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Moaning_Lisa_(The_Simpsons)",

@@ -1,8 +1,10 @@
 {
   "id": "s23",
-  "tvdb": "468519",
   "titles": {
     "en": "Season Twenty-Three"
+  },
+  "external_ids": {
+    "tvdb_season": 468519
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_23",

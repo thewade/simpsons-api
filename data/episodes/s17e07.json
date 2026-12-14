@@ -1,6 +1,5 @@
 {
   "id": "s17e07",
-  "tvdb": "302868",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Last of the Red Hat Mamas",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 363,
+  "external_ids": {
+    "tvdb_episode": 302868,
+    "tmdb_episode": 62596
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3196916.001/un-casse-sans-casse",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Last_of_the_Red_Hat_Mamas",

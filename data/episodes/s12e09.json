@@ -1,6 +1,5 @@
 {
   "id": "s12e09",
-  "tvdb": "55709",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "HOMR",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 257,
+  "external_ids": {
+    "tvdb_episode": 55709,
+    "tmdb_episode": 62489
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1813054.002/le-cerveau",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF22.html",

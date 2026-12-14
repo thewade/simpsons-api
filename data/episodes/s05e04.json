@@ -1,6 +1,5 @@
 {
   "id": "s05e04",
-  "tvdb": "55536",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Rosebud",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 85,
+  "external_ids": {
+    "tvdb_episode": 55536,
+    "tmdb_episode": 62310
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F01.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Rosebud_(The_Simpsons)",

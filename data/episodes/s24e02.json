@@ -1,6 +1,5 @@
 {
   "id": "s24e02",
-  "tvdb": "4377341",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Treehouse of Horror XXIII",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 510,
+  "external_ids": {
+    "tvdb_episode": 4377341,
+    "tmdb_episode": 62734
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.015/simpson-horror-show-xxiii",
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXIII",

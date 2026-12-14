@@ -1,6 +1,5 @@
 {
   "id": "s17e09",
-  "tvdb": "302870",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "Simpsons Christmas Stories",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 365,
+  "external_ids": {
+    "tvdb_episode": 302870,
+    "tmdb_episode": 62597
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3246186.001/histoires-de-noel",
     "wikipedia": "https://en.wikipedia.org/wiki/Simpsons_Christmas_Stories",

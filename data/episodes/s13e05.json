@@ -1,6 +1,5 @@
 {
   "id": "s13e05",
-  "tvdb": "55726",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The Blunder Years",
@@ -28,6 +27,10 @@
     }
   ],
   "overall_number": 274,
+  "external_ids": {
+    "tvdb_episode": 55726,
+    "tmdb_episode": 62505
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2133144.001/la-vieille-peur-d-homer-the-blunder-years",
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF21.html",

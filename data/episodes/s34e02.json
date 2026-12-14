@@ -1,6 +1,5 @@
 {
   "id": "s34e02",
-  "tvdb": "9311098",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "One Angry Lisa",
@@ -29,6 +28,10 @@
     }
   ],
   "overall_number": 730,
+  "external_ids": {
+    "tvdb_episode": 9311098,
+    "tmdb_episode": 3961025
+  },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/One_Angry_Lisa",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Lisa_en_col%C3%A8re",

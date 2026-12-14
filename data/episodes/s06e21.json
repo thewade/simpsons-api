@@ -1,6 +1,5 @@
 {
   "id": "s06e21",
-  "tvdb": "55575",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "The PTA Disbands",
@@ -27,6 +26,10 @@
     }
   ],
   "overall_number": 124,
+  "external_ids": {
+    "tvdb_episode": 55575,
+    "tmdb_episode": 62352
+  },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F19.html",
     "wikipedia": "https://en.wikipedia.org/wiki/The_PTA_Disbands",

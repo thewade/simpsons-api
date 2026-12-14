@@ -1,6 +1,5 @@
 {
   "id": "s25e11",
-  "tvdb": "4721166",
   "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Specs and the City",
@@ -35,6 +34,10 @@
     }
   ],
   "overall_number": 541,
+  "external_ids": {
+    "tvdb_episode": 4721166,
+    "tmdb_episode": 970868
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_716104.014/vu-a-la-tele",
     "wikipedia": "https://en.wikipedia.org/wiki/Specs_and_the_City",

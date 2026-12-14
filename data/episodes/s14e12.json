@@ -1,6 +1,5 @@
 {
   "id": "s14e12",
-  "tvdb": "55755",
   "original_aspect_ratio": "4:3",
   "titles": {
     "en": "I'm Spelling as Fast as I Can",
@@ -34,6 +33,10 @@
     }
   ],
   "overall_number": 303,
+  "external_ids": {
+    "tvdb_episode": 55755,
+    "tmdb_episode": 62530
+  },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2456519.001/la-reine-de-l-orthographe",
     "wikipedia": "https://en.wikipedia.org/wiki/I'm_Spelling_as_Fast_as_I_Can",
