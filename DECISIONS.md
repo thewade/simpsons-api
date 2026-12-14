@@ -2,6 +2,12 @@
 
 This file records decisions that materially affect how consumers interpret or use the dataset. It is not a discrepancy register. Routine factual corrections are made directly to the records.
 
+## Scheduled releases and source citations
+
+Historical and officially announced future dates use the same `releases` entries with language and country, without status fields or separate release structures. This replaces the single `planned_release_date` field and the separate `planned_releases` array. Consumers can identify upcoming releases by comparing their dates with the current date. Dates may reflect announced schedules and remain subject to correction. A date passing does not itself require a metadata update; inaccurate dates are corrected through normal maintenance. Derived `original_air_date` excludes future dates as of the UTC build date.
+
+Supporting publications use optional structured `sources` entries. `links` remains for first-class external reference records associated with a production. Optional `supports` descriptions identify claims in plain language and remain readable when records are reorganized. Existing records are not required to have exhaustive citations.
+
 ## Canonical aired order and platform numbering
 
 Numbered television episodes follow the project's aired-order convention. Streaming platforms and external databases may group, omit, combine or reorder episodes. Keep platform numbering within provider metadata and external identifiers in their own fields. Do not renumber canonical episodes merely to match a platform.

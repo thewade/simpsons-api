@@ -1,12 +1,71 @@
 {
   "id": "movie-2027",
   "titles": {
-    "en": "The New Simpsons Movie"
+    "en": "The Simpsons vs. The Future: The Movie",
+    "fr-FR": "Les Simpson contre le futur : le film",
+    "fr-CA": "Les Simpson vs le futur : Le film"
   },
-  "planned_release_date": "2027-09-03",
+  "releases": [
+    {
+      "language": "en",
+      "date": "2027-09-03",
+      "country": "US"
+    },
+    {
+      "language": "fr-FR",
+      "date": "2027-09-01",
+      "country": "FR"
+    },
+    {
+      "language": "fr-CA",
+      "date": "2027-09-03",
+      "country": "CA"
+    }
+  ],
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/The_New_Simpsons_Movie",
-    "wikipedia_fr": null,
-    "announcement": "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/"
-  }
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_vs._The_Future:_The_Movie",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson_contre_le_futur,_le_film"
+  },
+  "sources": [
+    {
+      "publisher": "The Walt Disney Company",
+      "title": "‘The Simpsons vs. The Future: The Movie’ Officially Announced",
+      "type": "press_release",
+      "language": "en",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-13",
+      "url": "https://thewaltdisneycompany.com/news/simpsons-movie-teaser-trailer/",
+      "supports": [
+        "English title",
+        "United States theatrical release date"
+      ]
+    },
+    {
+      "publisher": "Disney France",
+      "title": "LES SIMPSON CONTRE LE FUTUR : LE FILM | LA BANDE-ANNONCE SE REVELE EN FAISANT UN CLIN D’ŒIL A L’UN DES FILMS LES PLUS ATTENDUS DE LA FIN DE L’ANNEE",
+      "type": "press_release",
+      "language": "fr-FR",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-13",
+      "url": "https://newsroom.disney.fr/actualites/les-simpsons-9d5d0-dc71f.html",
+      "supports": [
+        "French title (France)",
+        "France theatrical release date"
+      ]
+    },
+    {
+      "publisher": "Le Journal de Montréal",
+      "title": "[VIDÉO] Les Simpson confirment leur prochain film en parodiant «Avengers: Doomsday»",
+      "type": "news_article",
+      "language": "fr-CA",
+      "author": "Bruno Lapointe",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-13",
+      "url": "https://www.tvanouvelles.ca/2026/12/07/video-les-simpson-confirment-leur-prochain-film-en-parodiant-avengers-doomsday",
+      "supports": [
+        "Québec French title",
+        "Quebec French theatrical release date"
+      ]
+    }
+  ]
 }

@@ -16,6 +16,8 @@ Corrections, new records and better references are welcome in English or French.
 
 See [SOURCES.md](SOURCES.md) for methodology and [DESIGN.md](DESIGN.md) for data conventions. A link should support the proposed fact, not merely mention the series. Multiple references can corroborate a value, but agreement does not necessarily mean independence. For direct streaming observations, identify the provider and observation date; see [STREAMING.md](STREAMING.md).
 
+Keep first-class production reference pages in `links`. For a supporting publication, add an optional `sources` entry with its original title, publisher, descriptive type and an actual access date for online material. Use optional, concise `supports` descriptions to identify the claims it backs. Put credible officially announced dates in `releases` using the same fields as historical dates. Correct inaccurate schedules through normal metadata maintenance; the passage of a date alone needs no edit. Existing records do not need retrospective field-level citations.
+
 Do not guess unknown values or submit bulk changes based only on differences with another database. If a disagreement cannot be resolved, contact the maintainers rather than creating a public source audit. A public issue or PR can report a specific proposed correction without publishing extensive comparative notes or restricted source materials.
 
 ## Larger changes

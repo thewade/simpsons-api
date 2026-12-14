@@ -1,5 +1,6 @@
 import importlib.util
 import json
+from datetime import date, timedelta
 from hashlib import sha256
 from pathlib import Path
 import tempfile
@@ -33,10 +34,10 @@ class ApiBuildTests(unittest.TestCase):
             )
         return source
 
-    def parse(self, record, dataset="episodes", filename=None, raw=None):
+    def parse(self, record, dataset="episodes", filename=None, raw=None, as_of=None):
         path = self.work / (filename or f"{record['id']}.json")
         path.write_text(raw if raw is not None else json.dumps(record), encoding="utf-8")
-        return build.parse_record(path, dataset)
+        return build.parse_record(path, dataset, as_of=as_of)
 
     def test_canonical_dataset_builds_and_has_integral_public_contract(self):
         out = self.work / "v1"
@@ -71,6 +72,13 @@ class ApiBuildTests(unittest.TestCase):
         self.assertEqual(openapi["openapi"], "3.0.3")
         self.assertEqual(set(openapi["paths"]),
                          {f"/v1/{filename}" for filename in V1_FILES | {"manifest.json"}})
+        schemas = openapi["components"]["schemas"]
+        self.assertIn("Source", schemas)
+        self.assertIn("Release", schemas)
+        self.assertNotIn("status", schemas["Release"]["properties"])
+        self.assertEqual(openapi["paths"]["/v1/movies.json"]["get"]["responses"]["200"]
+                         ["content"]["application/json"]["schema"]["additionalProperties"],
+                         {"$ref": "#/components/schemas/CanonicalRecord"})
         self.assertEqual((out / "openapi.json").read_bytes(),
                          (out.parent / "openapi.json").read_bytes())
 
@@ -83,6 +91,10 @@ class ApiBuildTests(unittest.TestCase):
             ("episodes", {
                 "id": "s01e01", "titles": {"en": "First"}, "production_code": "CODE-A",
                 "tvdb": "TV-1", "tmdb": "TM-1", "imdb": "IM-1",
+                "sources": [{"publisher": "Example Gazette", "title": "First announced",
+                             "type": "news_article", "url": "https://example.org/first",
+                             "accessed_at": "2026-12-13", "published_at": "2025-05",
+                             "supports": ["English title", "US release date"]}],
                 "releases": [
                     {"language": "en", "date": "2025-05-02", "country": "US"},
                     {"language": "en", "date": "2025-05-01", "country": "CA"},
@@ -102,6 +114,8 @@ class ApiBuildTests(unittest.TestCase):
         self.assertEqual(list(episodes), ["s01e01", "s01e02"])
         self.assertEqual(episodes["s01e01"]["original_air_date"], "2025-05-01")
         self.assertNotIn("original_air_date", episodes["s01e02"])
+        self.assertEqual(episodes["s01e01"]["sources"][0]["supports"],
+                         ["English title", "US release date"])
         production = json.loads((out / "production.json").read_text(encoding="utf-8"))
         self.assertEqual(production["CODE-C"],
                          {"dataset": "disney-plus-episodes", "id": "sdpe01"})
@@ -146,8 +160,11 @@ class ApiBuildTests(unittest.TestCase):
             ({"id": "SYN-1", "titles": {"en": "Short"}}, "shorts/tracey-ullman", None,
              "production_code"),
             ({"id": "movie-2030", "titles": {"en": "Film"},
-              "release_date": "2030-01-01", "planned_release_date": "2030-02-01"},
-             "movies", None, "both release dates"),
+              "planned_release_date": "2030-02-01"},
+             "movies", None, "use releases"),
+            ({"id": "movie-2030", "titles": {"en": "Film"},
+              "planned_releases": [{"language": "en", "date": "2030-02-01", "country": "US"}]},
+             "movies", None, "use releases"),
         ]
         for record, dataset, filename, message in invalid:
             with self.subTest(record=record, dataset=dataset):
@@ -168,7 +185,8 @@ class ApiBuildTests(unittest.TestCase):
             ({**base, "releases": [{"language": "en", "network_episode_number": True}]},
              "network_episode_number"),
             ({**base, "releases": [{"language": "en", "unknown": 1}]}, "unsupported"),
-            ({**base, "links": {"source": "http://example.org"}}, "HTTPS"),
+            ({**base, "links": {"wikipedia": "http://example.org"}}, "HTTPS"),
+            ({**base, "links": {"news_article": "https://example.org"}}, "invalid link name"),
             ({**base, "tvdb": "TV-1", "links": {"tvdb": "https://example.org"}},
              "redundant"),
             ({**base, "streaming": {"disney_plus": {
@@ -192,6 +210,63 @@ class ApiBuildTests(unittest.TestCase):
                 exclusive["streaming"]["disney_plus"]["season"] = season
                 with self.assertRaisesRegex(build.ValidationError, "season"):
                     self.parse(exclusive, "disney-plus-episodes")
+
+    def test_structured_sources_and_future_releases(self):
+        film = {"id": "movie-2030", "titles": {"en": "Example"},
+                "releases": [{"language": "en", "date": "2030-01-02", "country": "US"}]}
+        online = {"publisher": "Example Press", "title": "Example announced",
+                  "type": "press_release", "url": "https://example.org/announcement",
+                  "published_at": "2029", "accessed_at": "2029-12-01",
+                  "supports": ["English title", "Announced US theatrical release date"]}
+        physical = {"publisher": "Example Archive", "title": "Film ledger",
+                    "type": "archival_record", "locator": "Collection 5, box 2, page 8",
+                    "published_at": "2029-11"}
+        self.assertEqual(self.parse({**film, "sources": [online, physical]}, "movies")["sources"],
+                         [online, physical])
+        archived_physical = {**physical, "archive_url": "https://archive.example.org/ledger",
+                             "accessed_at": "2029-12-01"}
+        self.assertEqual(self.parse({**film, "sources": [archived_physical]}, "movies")["sources"],
+                         [archived_physical])
+        bad = [
+            ({**online, "accessed_at": "2029-12"}, "accessed_at"),
+            ({**online, "published_at": "2029-13"}, "published_at"),
+            ({**online, "type": "primary"}, "type"),
+            ({**online, "url": "http://example.org"}, "HTTPS"),
+            ({key: value for key, value in online.items() if key != "accessed_at"}, "accessed_at"),
+            ({**online, "supports": "English title"}, "supports"),
+            ({**online, "supports": [""]}, "supports"),
+            ({**online, "supports": ["  "]}, "supports"),
+            ({**online, "supports": [42]}, "supports"),
+            ({**physical, "locator": ""}, "locator"),
+            ({key: value for key, value in archived_physical.items() if key != "accessed_at"},
+             "accessed_at"),
+            ({key: value for key, value in physical.items() if key != "locator"}, "physical locator"),
+        ]
+        for source, message in bad:
+            with self.subTest(source=source):
+                with self.assertRaisesRegex(build.ValidationError, message):
+                    self.parse({**film, "sources": [source]}, "movies")
+        with self.assertRaisesRegex(build.ValidationError, "duplicate release"):
+            self.parse({**film, "releases": film["releases"] * 2}, "movies")
+
+        future = (date.today() + timedelta(days=30)).isoformat()
+        past = (date.today() - timedelta(days=30)).isoformat()
+        announced = {"language": "en", "date": future, "country": "US"}
+        with self.assertRaisesRegex(build.ValidationError, "future movie release_date belongs in releases"):
+            self.parse({"id": "movie-2030", "titles": {"en": "Example"},
+                        "release_date": future}, "movies")
+        with self.assertRaisesRegex(build.ValidationError, "unsupported fields"):
+            self.parse({"id": "s01e01", "titles": {"en": "Example"},
+                        "releases": [{**announced, "status": "scheduled"}]})
+        episode = {"id": "s01e01", "titles": {"en": "Example"}, "releases": [announced]}
+        upcoming = self.parse(episode, as_of=date.fromisoformat(future) - timedelta(days=1))
+        self.assertNotIn("original_air_date", upcoming)
+        after_date = self.parse(episode, as_of=date.fromisoformat(future) + timedelta(days=1))
+        self.assertEqual(after_date["original_air_date"], future)
+        mixed = self.parse({"id": "s01e01", "titles": {"en": "Example"},
+                            "releases": [announced, {"language": "en", "date": past,
+                                                    "country": "CA"}]})
+        self.assertEqual(mixed["original_air_date"], past)
 
     def test_source_directory_rejects_missing_or_unexpected_files(self):
         source = self.source([])

@@ -25,14 +25,16 @@ For conflicting information, prefer evidence appropriate to the fact being resea
 
 Other references may be added as research expands. A historical source of some imported streaming IDs is [colinxfleming/simpsons_data](https://github.com/colinxfleming/simpsons_data/tree/721276cad20dcafebd54d4a246187b5ee8d583aa); later direct observations are distinguished by their observation metadata. This attribution does not imply that every imported ID has been independently verified or that upstream rights have been cleared.
 
-## Record-level references
+## Record-level references and supporting citations
 
-Use the `links` object for relevant verified destinations. Preserve existing accurate attribution. Do not construct a source URL from a translated title or assume that an article covers a specific release merely because it covers the episode. See [DESIGN.md](DESIGN.md) for link semantics.
+Use `links` for verified first-class reference records associated with the production, such as Wikipedia, Simpsons Park and INA catalogue pages. Use the optional `sources` array for press releases, news, listings, archival records and other publications that support metadata claims. Do not add publisher-specific article keys to `links`, duplicate a first-class reference in `sources` without a distinct evidentiary need, construct URLs from translated titles or assume an article supports a release merely because it mentions the production.
+
+Each source records its publisher, original publication title and descriptive type. An online source also records its URL and the actual date it was consulted; a physical source needs a usable archival or bibliographic locator. Record publication date, language, author or archive URL only when established. Optional `supports` descriptions summarize the claims the source supports in plain language. Keep them concise and accurate; they do not refer to positions or field paths. These fields provide enough structure for a website to format citations without copying source material. See [DESIGN.md](DESIGN.md) for the full shape and validation rules.
 
 Streaming observations follow [STREAMING.md](STREAMING.md). A provider's localized display title is not proof that a corresponding audio dub exists.
 
 ## Publication and attribution
 
-Publish canonical metadata, relevant source links and major decisions needed to interpret the data. Detailed research notes, unresolved comparisons, raw archival records and source snapshots are maintained separately. Routine corrections need no separate public audit or discrepancy register.
+Publish canonical metadata, useful supporting citations and major decisions needed to interpret the data. Add attribution progressively for new discoveries, independently researched corrections and significant editorial resolutions; no retrospective provenance audit or exhaustive field-level attribution is required. Detailed research notes, unresolved comparisons, raw archival records and source snapshots are maintained separately in the private research repository. Routine corrections need no separate public audit or discrepancy register.
 
 Credit original references when reusing or correcting information. Do not present another source's research as an independent discovery, or imply that this project is endorsed by any source. Source access and redistribution rights are distinct; see [LICENSE-DATA.md](LICENSE-DATA.md).

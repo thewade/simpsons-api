@@ -51,6 +51,7 @@ Identifier lookups: [production](https://api.simpsonseh.com/v1/production.json),
 - Canonical episode identifiers use the project's aired-order convention, not streaming-provider numbering.
 - Language and release territory are distinct: `fr-CA` and `fr-FR` identify language variants, while `CA`, `FR` and `BE` identify markets.
 - Release dates describe premieres, not every subsequent broadcast. Each supported language version has a designated home market; its home-market release is retained, and earlier out-of-market releases of the same version may also be listed. See [release coverage](DECISIONS.md#home-market-and-earlier-out-of-market-releases).
+- Historical and officially announced dates share the `releases` structure. Compare a date with the current date to identify upcoming releases; announced schedules may change and remain subject to correction.
 - Missing information is not evidence of absence. A known dub can be listed without a confirmed date.
 - Disney+ fields are dated catalogue observations; they do not guarantee present-day or worldwide availability.
 
@@ -58,7 +59,7 @@ See [data model](DESIGN.md), [editorial decisions](DECISIONS.md) and [streaming 
 
 ## Sources and contributions
 
-The JSON records in `data/` are the canonical source for published builds. The project compares multiple references, investigates conflicting information and makes corrections as stronger evidence becomes available. Record links support independent verification; exhaustive field-level provenance is not yet available. See [sources and methodology](SOURCES.md).
+The JSON records in `data/` are the canonical source for published builds. The project compares multiple references, investigates conflicting information and makes corrections as stronger evidence becomes available. `links` identify external reference records associated with a production; optional `sources` provide structured citations for supporting publications, with plain-language claim descriptions where useful. Attribution is added progressively and is not exhaustive. See [sources and methodology](SOURCES.md).
 
 Corrections and additions are welcome in English or French. See [contributing](CONTRIBUTING.md) before submitting changes. For automated contributors, see [AGENTS.md](AGENTS.md).
 

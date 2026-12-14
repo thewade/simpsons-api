@@ -51,6 +51,7 @@ Index d’identifiants : [production](https://api.simpsonseh.com/v1/production.j
 - Les identifiants de référence suivent l’ordre de diffusion retenu par le projet, et non la numérotation d’une plateforme.
 - La langue et le territoire de diffusion sont distincts : `fr-CA` et `fr-FR` désignent les variantes linguistiques, tandis que `CA`, `FR` et `BE` désignent les pays.
 - Les dates concernent les premières diffusions ou sorties, et non l’ensemble des rediffusions. Pour chaque version linguistique prise en charge, la sortie dans son marché de référence est conservée. Les sorties antérieures de cette même version dans d’autres marchés peuvent aussi être répertoriées. Voir les [règles de couverture](DECISIONS.md#home-market-and-earlier-out-of-market-releases).
+- Les dates historiques et officiellement annoncées partagent la structure `releases`. Comparez une date à la date du jour pour repérer les sorties à venir; les calendriers annoncés peuvent changer et restent sujets à correction.
 - L’absence d’une donnée ne signifie pas que celle-ci n’existe pas. Un doublage attesté peut être indiqué sans date connue.
 - Les métadonnées de Disney+ sont des observations datées du catalogue; elles ne garantissent pas la disponibilité actuelle ou dans tous les territoires.
 
@@ -58,7 +59,7 @@ Voir le [modèle de données](DESIGN.md), les [choix éditoriaux](DECISIONS.md) 
 
 ## Sources et contributions
 
-Les fichiers JSON du répertoire `data/` constituent la source de référence pour la génération de l’API. Le projet compare plusieurs sources, examine les informations contradictoires et apporte des corrections lorsque de meilleures preuves sont disponibles. Les liens de référence facilitent la vérification indépendante; la provenance de chaque champ n’est pas encore documentée de façon exhaustive. Voir les [sources et la méthodologie](SOURCES.md).
+Les fichiers JSON du répertoire `data/` constituent la source de référence pour la génération de l’API. Le projet compare plusieurs sources, examine les informations contradictoires et apporte des corrections lorsque de meilleures preuves sont disponibles. `links` désigne les fiches de référence externes liées à une production; le tableau facultatif `sources` contient des citations structurées de publications à l’appui, avec de brèves descriptions des renseignements étayés lorsque cela est utile. La provenance est documentée progressivement, sans prétendre être exhaustive. Voir les [sources et la méthodologie](SOURCES.md).
 
 Les corrections et les ajouts sont les bienvenus, en français comme en anglais. Consultez les [consignes de contribution](CONTRIBUTING.fr.md). Les agents automatisés doivent également respecter [AGENTS.md](AGENTS.md).
 

@@ -16,6 +16,8 @@ Les corrections, les nouveaux enregistrements et les meilleures références son
 
 Consultez [SOURCES.md](SOURCES.md) pour la méthodologie et [DESIGN.md](DESIGN.md) pour les conventions. Un lien doit étayer le renseignement proposé, et non simplement mentionner la série. Des sources concordantes ne sont pas nécessairement indépendantes. Pour une observation directe d’une plateforme, précisez le fournisseur et la date d’observation; voir [STREAMING.md](STREAMING.md).
 
+Conservez les fiches de référence externes liées à la production dans `links`. Pour une publication à l’appui, ajoutez au besoin une entrée `sources` avec son titre original, son éditeur, son type descriptif et, si elle est en ligne, la date réelle de consultation. Utilisez au besoin de brèves descriptions `supports` pour préciser les renseignements étayés. Inscrivez les dates officiellement annoncées et crédibles dans `releases` avec les mêmes champs que les dates historiques. Corrigez les calendriers inexacts selon le processus normal; le seul passage d’une date ne nécessite aucune modification. Il n’est pas nécessaire de documenter rétrospectivement chaque champ des fiches existantes.
+
 N’inventez pas les valeurs manquantes et ne proposez pas de modifications en masse sur la seule base d’écarts avec une autre base de données. Si un désaccord ne peut être résolu, communiquez avec les responsables du projet plutôt que de publier un audit comparatif. Un signalement ou une demande de fusion publique peut présenter une correction précise, sans publier de dossier de recherche détaillé ni de documents dont la réutilisation est restreinte.
 
 ## Modifications importantes

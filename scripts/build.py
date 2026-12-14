@@ -3,7 +3,7 @@
 
 import argparse
 from collections import defaultdict
-from datetime import date
+from datetime import date, datetime, timezone
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -30,6 +30,12 @@ EPISODE_ID = re.compile(r"^s[0-9]{2,}e[0-9]{2,}$")
 DISNEY_EPISODE_ID = re.compile(r"^sdpe[0-9]{2,}$")
 OTHER_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 TITLE_SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+LINK_KEYS = {"wikipedia", "wikipedia_fr", "simpsonspark", "simpsonspark_part_2",
+             "ina", "simpsons_archive", "simpsonswiki", "tvdb_movie"}
+SOURCE_TYPES = {"press_release", "news_article", "television_listing", "archival_record",
+                "official_website", "reference_database", "print_publication"}
+SOURCE_FIELDS = {"publisher", "title", "type", "url", "published_at", "accessed_at",
+                 "language", "author", "archive_url", "locator", "supports"}
 
 
 class ValidationError(Exception):
@@ -45,7 +51,69 @@ def reject_duplicate_keys(pairs):
     return result
 
 
-def parse_record(path, dataset):
+def valid_date(value, reduced=False):
+    if not isinstance(value, str) or not re.fullmatch(
+            r"[0-9]{4}(?:-[0-9]{2}(?:-[0-9]{2})?)?" if reduced else r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+        return False
+    try:
+        date.fromisoformat(value + ("-01-01" if len(value) == 4 else "-01" if len(value) == 7 else ""))
+    except ValueError:
+        return False
+    return True
+
+
+def valid_https_url(value):
+    if not isinstance(value, str) or not value or value != value.strip() or re.search(r"\s", value):
+        return False
+    try:
+        parsed = urlparse(value)
+        return (parsed.scheme == "https" and bool(parsed.hostname) and
+                parsed.username is None and parsed.password is None)
+    except ValueError:
+        return False
+
+
+def validate_sources(record, path):
+    if "sources" not in record:
+        return
+    sources = record["sources"]
+    if not isinstance(sources, list) or not sources:
+        raise ValidationError(f"{path}: sources must be a nonempty array")
+    for number, source in enumerate(sources, 1):
+        label = f"sources[{number}]"
+        if not isinstance(source, dict) or set(source) - SOURCE_FIELDS:
+            raise ValidationError(f"{path}: {label} has unsupported fields")
+        for field in ("publisher", "title", "type"):
+            if not isinstance(source.get(field), str) or not source[field].strip() or source[field] != source[field].strip():
+                raise ValidationError(f"{path}: {label}.{field} must be nonempty text")
+        if source["type"] not in SOURCE_TYPES:
+            raise ValidationError(f"{path}: {label}.type is unsupported")
+        for field in ("author", "locator"):
+            if field in source and (not isinstance(source[field], str) or not source[field].strip()
+                                    or source[field] != source[field].strip()):
+                raise ValidationError(f"{path}: {label}.{field} must be nonempty text")
+        for field in ("url", "archive_url"):
+            if field in source and not valid_https_url(source[field]):
+                raise ValidationError(f"{path}: {label}.{field} must be an HTTPS URL")
+        if "url" not in source and "locator" not in source:
+            raise ValidationError(f"{path}: {label} needs a URL or a physical locator")
+        if ("url" in source or "archive_url" in source) and "accessed_at" not in source:
+            raise ValidationError(f"{path}: {label}.accessed_at is required for online sources")
+        if "accessed_at" in source and not valid_date(source["accessed_at"]):
+            raise ValidationError(f"{path}: {label}.accessed_at must be YYYY-MM-DD")
+        if "published_at" in source and not valid_date(source["published_at"], reduced=True):
+            raise ValidationError(f"{path}: {label}.published_at must be YYYY, YYYY-MM or YYYY-MM-DD")
+        if "language" in source and (not isinstance(source["language"], str)
+                                     or not LANG_TAG.fullmatch(source["language"])):
+            raise ValidationError(f"{path}: {label}.language must be a BCP 47 language tag")
+        if "supports" in source:
+            descriptions = source["supports"]
+            if not isinstance(descriptions, list) or not all(
+                    isinstance(description, str) and description.strip() for description in descriptions):
+                raise ValidationError(f"{path}: {label}.supports must be an array of nonempty descriptions")
+
+
+def parse_record(path, dataset, as_of=None):
     try:
         record = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=reject_duplicate_keys)
     except (ValueError, UnicodeError) as exc:
@@ -104,22 +172,15 @@ def parse_record(path, dataset):
         links = record["links"]
         if not isinstance(links, dict) or not links:
             raise ValidationError(f"{path}: links must be a nonempty object")
+        if "tvdb" in record and "tvdb" in links:
+            raise ValidationError(f"{path}: links.tvdb is redundant when tvdb is present")
         for site, url in links.items():
-            if not isinstance(site, str) or not re.fullmatch(r"[a-z][a-z0-9_]*", site):
+            if site not in LINK_KEYS:
                 raise ValidationError(f"{path}: invalid link name {site!r}")
             if url is None:
                 continue
-            if not isinstance(url, str) or not url or url != url.strip() or re.search(r"\s", url):
+            if not valid_https_url(url):
                 raise ValidationError(f"{path}: links.{site} must be an HTTPS URL or null")
-            try:
-                parsed = urlparse(url)
-                valid = parsed.scheme == "https" and parsed.hostname and parsed.username is None and parsed.password is None
-            except ValueError:
-                valid = False
-            if not valid:
-                raise ValidationError(f"{path}: links.{site} must be an HTTPS URL or null")
-        if "tvdb" in record and "tvdb" in links:
-            raise ValidationError(f"{path}: links.tvdb is redundant when tvdb is present")
     if "amazon_listings" in record:
         listings = record["amazon_listings"]
         if dataset not in ("seasons", "movies") or not isinstance(listings, list) or not listings:
@@ -137,20 +198,19 @@ def parse_record(path, dataset):
             if listing["url"] != f"https://www.amazon.ca/dp/{asin}":
                 raise ValidationError(f"{path}: Amazon URL must be the clean HTTPS ASIN link")
     if dataset == "movies" and "original_air_date" in record:
-        raise ValidationError(f"{path}: movies use release_date or planned_release_date")
+        raise ValidationError(f"{path}: movies use release_date or releases")
     if dataset in ("episodes", "disney-plus-episodes", "shorts/tracey-ullman", "shorts/disney-plus") and "original_air_date" in record:
         raise ValidationError(f"{path}: original_air_date is derived from releases; omit it from source")
-    if dataset == "movies" and "release_date" in record and "planned_release_date" in record:
-        raise ValidationError(f"{path}: a movie cannot have both release dates")
-    for date_field in ("original_air_date", "release_date", "planned_release_date"):
+    if "planned_release_date" in record or "planned_releases" in record:
+        raise ValidationError(f"{path}: use releases for officially scheduled dates")
+    for date_field in ("original_air_date", "release_date"):
         if date_field in record:
             value = record[date_field]
-            try:
-                if not isinstance(value, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
-                    raise ValueError("format")
-                date.fromisoformat(value)
-            except ValueError as exc:
-                raise ValidationError(f"{path}: {date_field} must be YYYY-MM-DD") from exc
+            if not valid_date(value):
+                raise ValidationError(f"{path}: {date_field} must be YYYY-MM-DD")
+    today = as_of if as_of is not None else datetime.now(timezone.utc).date()
+    if dataset == "movies" and "release_date" in record and date.fromisoformat(record["release_date"]) > today:
+        raise ValidationError(f"{path}: future movie release_date belongs in releases")
     if "releases" in record:
         releases = record["releases"]
         if dataset == "seasons" or not isinstance(releases, list) or not releases:
@@ -169,13 +229,10 @@ def parse_record(path, dataset):
                 raise ValidationError(f"{path}: {label}.network_episode_number must be a positive integer")
             if "date" in release:
                 value = release["date"]
-                try:
-                    if not isinstance(value, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
-                        raise ValueError("format")
-                    date.fromisoformat(value)
-                except ValueError as exc:
-                    raise ValidationError(f"{path}: {label}.date must be YYYY-MM-DD or omitted") from exc
-                dated.append(value)
+                if not valid_date(value):
+                    raise ValidationError(f"{path}: {label}.date must be YYYY-MM-DD or omitted")
+                if date.fromisoformat(value) <= today:
+                    dated.append(value)
             if "country" in release and (not isinstance(release["country"], str)
                                          or not re.fullmatch(r"[A-Z]{2}", release["country"])):
                 raise ValidationError(f"{path}: {label}.country must be a two-letter country code")
@@ -250,10 +307,12 @@ def parse_record(path, dataset):
                 date.fromisoformat(value)
             except ValueError as exc:
                 raise ValidationError(f"{path}: Disney+ observed_at must be YYYY-MM-DD") from exc
+    validate_sources(record, path)
     return record
 
 
-def collect(source):
+def collect(source, as_of=None):
+    as_of = as_of if as_of is not None else datetime.now(timezone.utc).date()
     catalog = {dataset: {} for dataset in DATASETS}
     index = {scheme: {} for scheme in SCHEMES}
     for dataset in DATASETS:
@@ -265,7 +324,7 @@ def collect(source):
                 continue
             if path.suffix != ".json" or not path.is_file():
                 raise ValidationError(f"Unexpected file in {folder}: {path.name}")
-            record = parse_record(path, dataset)
+            record = parse_record(path, dataset, as_of=as_of)
             ident = record["id"]
             if ident in catalog[dataset]:
                 raise ValidationError(f"Duplicate internal ID in {dataset}: {ident}")
@@ -307,13 +366,15 @@ def openapi_document():
     paths = {}
     for name, description in descriptions.items():
         path = f"/v1/{DATASETS[name]}" if name in DATASETS else f"/v1/{name}.json"
+        value_schema = ({"$ref": "#/components/schemas/CanonicalRecord"}
+                        if name in DATASETS else True)
         paths[path] = {"get": {
             "tags": ["Datasets" if name in DATASETS else "Lookups" if name != "manifest" else "Metadata"],
             "summary": description,
             "operationId": "get_" + name.replace("/", "_").replace("-", "_"),
             "responses": {"200": {
                 "description": "JSON object (static, no server-side filtering).",
-                "content": {"application/json": {"schema": {"type": "object", "additionalProperties": True}}}
+                "content": {"application/json": {"schema": {"type": "object", "additionalProperties": value_schema}}}
             }}
         }}
     return {
@@ -323,6 +384,71 @@ def openapi_document():
         "servers": [{"url": "https://api.simpsonseh.com", "description": "Production"}],
         "tags": [{"name": "Datasets"}, {"name": "Lookups"}, {"name": "Metadata"}],
         "paths": paths,
+        "components": {"schemas": {
+            "CanonicalRecord": {
+                "type": "object",
+                "description": "Canonical metadata record. Other fields depend on the dataset; sources are optional.",
+                "properties": {
+                    "links": {"$ref": "#/components/schemas/ExternalReferences"},
+                    "sources": {"type": "array", "minItems": 1,
+                                "items": {"$ref": "#/components/schemas/Source"}},
+                    "releases": {"type": "array", "minItems": 1,
+                                 "description": "Territorial releases, including officially scheduled dates.",
+                                 "items": {"$ref": "#/components/schemas/Release"}},
+                    "release_date": {"type": "string", "format": "date",
+                                     "description": "Completed domestic theatrical release date."},
+                    "original_air_date": {"type": "string", "format": "date",
+                                          "description": "Derived earliest nonfuture recorded release as of the UTC build date. Announced dates may later be corrected."},
+                },
+                "additionalProperties": True,
+            },
+            "ExternalReferences": {
+                "type": "object", "minProperties": 1,
+                "description": "Recognized production reference records; supporting publications belong in sources.",
+                "properties": {key: {"type": "string", "nullable": True, "format": "uri",
+                                    "pattern": "^https://"} for key in sorted(LINK_KEYS)},
+                "additionalProperties": False,
+            },
+            "Release": {
+                "type": "object", "required": ["language"],
+                "description": "A known or announced release. Future dates may reflect schedules and remain subject to correction.",
+                "properties": {
+                    "language": {"type": "string", "pattern": LANG_TAG.pattern,
+                                 "description": "BCP 47 language version."},
+                    "date": {"type": "string", "format": "date"},
+                    "country": {"type": "string", "pattern": "^[A-Z]{2}$"},
+                    "network": {"type": "string"},
+                    "network_episode_number": {"type": "integer", "minimum": 1},
+                },
+                "additionalProperties": False,
+            },
+            "Source": {
+                "type": "object", "required": ["publisher", "title", "type"],
+                "description": "Supporting publication or archival citation. Optional supports entries describe the claims in plain language.",
+                "properties": {
+                    "publisher": {"type": "string", "minLength": 1},
+                    "title": {"type": "string", "minLength": 1},
+                    "type": {"type": "string", "enum": sorted(SOURCE_TYPES)},
+                    "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+                    "published_at": {"type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"},
+                    "accessed_at": {"type": "string", "format": "date"},
+                    "language": {"type": "string", "pattern": LANG_TAG.pattern,
+                                 "description": "BCP 47 language tag."},
+                    "author": {"type": "string", "minLength": 1},
+                    "archive_url": {"type": "string", "format": "uri", "pattern": "^https://"},
+                    "locator": {"type": "string", "minLength": 1},
+                    "supports": {"type": "array",
+                                 "items": {"type": "string", "minLength": 1, "pattern": "\\S"}},
+                },
+                "oneOf": [
+                    {"required": ["url", "accessed_at"]},
+                    {"required": ["locator"], "not": {"required": ["url"]},
+                     "anyOf": [{"not": {"required": ["archive_url"]}},
+                               {"required": ["archive_url", "accessed_at"]}]},
+                ],
+                "additionalProperties": False,
+            },
+        }},
     }
 
 
