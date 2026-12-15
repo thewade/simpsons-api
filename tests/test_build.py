@@ -26,10 +26,11 @@ class ApiBuildTests(unittest.TestCase):
 
     def source(self, records, name="data"):
         source = self.work / name
-        for dataset in build.DATASETS:
+        for dataset in build.SOURCE_DATASETS:
             (source / dataset).mkdir(parents=True)
         for dataset, record in records:
-            (source / dataset / f"{record['id']}.json").write_text(
+            folder = "episodes" if dataset == "disney-plus-episodes" else dataset
+            (source / folder / f"{record['id']}.json").write_text(
                 json.dumps(record, ensure_ascii=False), encoding="utf-8"
             )
         return source
@@ -166,6 +167,35 @@ class ApiBuildTests(unittest.TestCase):
                 with self.assertRaisesRegex(build.ValidationError, "Duplicate"):
                     build.build(source, out)
                 self.assertEqual(sentinel.read_text(encoding="utf-8"), "preserve")
+
+    def test_relocated_sources_preserve_legacy_datasets_and_lookup_targets(self):
+        source = self.source([
+            ("disney-plus-episodes", {"id": "sdpe01", "titles": {"en": "Exclusive"},
+                                      "external_ids": {"tmdb_movie": 1}}),
+            ("shorts/theatrical", {"id": "theatrical-short", "titles": {"en": "Short"},
+                                   "external_ids": {"tmdb_movie": 2}}),
+            ("music-videos", {"id": "music-video", "titles": {"en": "Video"},
+                              "external_ids": {"tmdb_movie": 3}}),
+            ("promotions/fortnite", {"id": "promotion", "titles": {"en": "Promotion"},
+                                     "external_ids": {"tmdb_episode": 4}}),
+        ])
+        catalog, index = build.collect(source)
+        self.assertEqual(set(catalog["disney-plus-episodes"]), {"sdpe01"})
+        self.assertNotIn("sdpe01", catalog["episodes"])
+        self.assertEqual(set(catalog["shorts/disney-plus"]),
+                         {"theatrical-short", "music-video", "promotion"})
+        self.assertEqual(index["tmdb"]["1"], {"dataset": "disney-plus-episodes", "id": "sdpe01"})
+        for external_id, ident in (("2", "theatrical-short"), ("3", "music-video"),
+                                   ("4", "promotion")):
+            self.assertEqual(index["tmdb"][external_id],
+                             {"dataset": "shorts/disney-plus", "id": ident})
+
+        duplicate = {"id": "promotion", "titles": {"en": "Another"}}
+        (source / "shorts" / "disney-plus" / "promotion.json").write_text(
+            json.dumps(duplicate), encoding="utf-8"
+        )
+        with self.assertRaisesRegex(build.ValidationError, "Duplicate internal ID"):
+            build.collect(source)
 
     def test_record_identity_and_field_shapes(self):
         base = {"id": "s01e01", "titles": {"en": "Example"}}

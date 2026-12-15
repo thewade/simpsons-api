@@ -4,7 +4,12 @@ This guide describes the established v1 conventions. The actual records and buil
 
 ## Identity and layout
 
-`data/<dataset>/<id>.json` contains one canonical record per file. The identity is the pair `(dataset, id)`; the file stem and `id` agree.
+Each canonical record is stored in a JSON file whose stem matches its `id`. The public identity is the pair `(dataset, id)`.
+Source records are organized by original format: full-length Disney+ exclusives are in
+`data/episodes/`, while theatrical shorts, music videos and Fortnite promotions have
+their own source directories. For v1 compatibility, the build publishes exclusives
+in `disney-plus-episodes` and the relocated short-form records in
+`shorts/disney-plus`, retaining their existing lookup targets.
 
 | Dataset | ID convention |
 | --- | --- |

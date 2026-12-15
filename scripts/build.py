@@ -23,6 +23,18 @@ DATASETS = {
     "commercials": "commercials.json",
     "specials": "specials.json",
 }
+SOURCE_DATASETS = {
+    "episodes": "episodes",
+    "seasons": "seasons",
+    "movies": "movies",
+    "shorts/tracey-ullman": "shorts/tracey-ullman",
+    "shorts/disney-plus": "shorts/disney-plus",
+    "shorts/theatrical": "shorts/disney-plus",
+    "music-videos": "shorts/disney-plus",
+    "promotions/fortnite": "shorts/disney-plus",
+    "commercials": "commercials",
+    "specials": "specials",
+}
 SCHEMES = ("production", "tvdb", "tmdb", "imdb")
 EXTERNAL_ID_KEYS = {"tvdb_episode", "tvdb_season", "tvdb_movie",
                     "tmdb_episode", "tmdb_movie"}
@@ -326,8 +338,8 @@ def collect(source, as_of=None):
     as_of = as_of if as_of is not None else datetime.now(timezone.utc).date()
     catalog = {dataset: {} for dataset in DATASETS}
     index = {scheme: {} for scheme in SCHEMES}
-    for dataset in DATASETS:
-        folder = source / dataset
+    for source_dataset, public_dataset in SOURCE_DATASETS.items():
+        folder = source / source_dataset
         if not folder.is_dir():
             raise ValidationError(f"Missing dataset directory: {folder}")
         for path in sorted(folder.iterdir()):
@@ -335,6 +347,9 @@ def collect(source, as_of=None):
                 continue
             if path.suffix != ".json" or not path.is_file():
                 raise ValidationError(f"Unexpected file in {folder}: {path.name}")
+            dataset = ("disney-plus-episodes"
+                       if source_dataset == "episodes" and path.stem.startswith("sdpe")
+                       else public_dataset)
             record = parse_record(path, dataset, as_of=as_of)
             ident = record["id"]
             if ident in catalog[dataset]:
