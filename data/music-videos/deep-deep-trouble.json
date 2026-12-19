@@ -1,0 +1,35 @@
+{
+  "id": "deep-deep-trouble",
+  "titles": {
+    "en": "Deep, Deep Trouble"
+  },
+  "imdb": "tt6143884",
+  "releases": [
+    {
+      "language": "en",
+      "date": "1991-03-07",
+      "country": "US",
+      "network": "FOX"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Radio & Records",
+      "title": "The Simpsons — Deep, Deep Trouble",
+      "type": "print_publication",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/Archive-RandR/1990s/1991/RR-1991-02-15.pdf#page=29",
+      "published_at": "1991-02-15",
+      "accessed_at": "2026-12-19",
+      "supports": ["Music video identity", "Announced US television premiere date and network"]
+    },
+    {
+      "publisher": "The Gavin Report",
+      "title": "Features",
+      "type": "print_publication",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/Gavin-Report/90/91/Gavin-1991-03-15.pdf#page=17",
+      "published_at": "1991-03-15",
+      "accessed_at": "2026-12-19",
+      "supports": ["US television premiere date and network"]
+    }
+  ]
+}

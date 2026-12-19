@@ -1,0 +1,26 @@
+{
+  "id": "do-the-bartman",
+  "titles": {
+    "en": "Do the Bartman"
+  },
+  "imdb": "tt1889386",
+  "releases": [
+    {
+      "language": "en",
+      "date": "1990-12-06",
+      "country": "US",
+      "network": "FOX"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Billboard",
+      "title": "Everybody's Doing the 'Bartman'",
+      "type": "print_publication",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1991/BB-1991-01-12.pdf#page=91",
+      "published_at": "1991-01-12",
+      "accessed_at": "2026-12-19",
+      "supports": ["Music video identity", "US television premiere date and network"]
+    }
+  ]
+}

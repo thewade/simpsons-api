@@ -65,6 +65,8 @@ class ApiBuildTests(unittest.TestCase):
                              episode_id)
         self.assertNotIn("tmdb_episode", datasets["music-videos"]["te-deseo-lo-mejor"]["external_ids"])
         self.assertNotIn("tmdb_movie", datasets["music-videos"]["te-deseo-lo-mejor"]["external_ids"])
+        self.assertEqual(datasets["music-videos"]["do-the-bartman"]["original_air_date"], "1990-12-06")
+        self.assertEqual(datasets["music-videos"]["deep-deep-trouble"]["original_air_date"], "1991-03-07")
         self.assertEqual(datasets["shorts"]["the-longest-daycare"]["category"], "theatrical")
         self.assertEqual(datasets["promotions"]["sugar-high"]["category"], "fortnite")
         self.assertEqual(set(json.loads((out / "disney-plus-episodes.json").read_text())),
