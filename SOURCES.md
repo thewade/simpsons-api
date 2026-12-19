@@ -13,6 +13,7 @@ For conflicting information, prefer evidence appropriate to the fact being resea
 | Reference | Use |
 | --- | --- |
 | [English Wikipedia](https://en.wikipedia.org/wiki/List_of_The_Simpsons_episodes) | Episode lists, initial numbering and general metadata |
+| [Wikidata](https://www.wikidata.org/) | First-class open-data identity and reference records, assessed against their cited sources |
 | [French Wikipedia](https://fr.wikipedia.org/wiki/Liste_des_%C3%A9pisodes_des_Simpson) | Francophone titles and release history |
 | [Simpsons Park](https://www.simpsonspark.com/) | European French localization and broadcast history; particular acknowledgement is due to its longstanding editorial research |
 | [Wikisimpsons](https://simpsonswiki.com/) | Episode identity and production information |

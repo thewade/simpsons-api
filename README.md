@@ -10,7 +10,7 @@ An independent sister project of [Simpsons, Eh?](https://www.simpsonseh.com/).
 
 ## About the project
 
-The project maintains a structured reference dataset for episodes, seasons, films, shorts, commercials and specials. It brings together established metadata and historical research, with particular attention to the distinct Québec and European French versions. Its language and territory model can accommodate additional markets as research expands.
+The project maintains a structured reference dataset for episodes, seasons, films, shorts, music videos, promotions, commercials and specials. It brings together established metadata and historical research, with particular attention to the distinct Québec and European French versions. Its language and territory model can accommodate additional markets as research expands.
 
 The API is read-only and requires no API key or account. It serves static JSON datasets indexed by record ID. Download a dataset and perform searches or filtering locally; there are no server-side query or per-record endpoints in v1.
 
@@ -33,18 +33,20 @@ All paths below are relative to `https://api.simpsonseh.com/v1/`.
 
 | Endpoint | Contents |
 | --- | --- |
-| [episodes.json](https://api.simpsonseh.com/v1/episodes.json) | Numbered television episodes |
-| [disney-plus-episodes.json](https://api.simpsonseh.com/v1/disney-plus-episodes.json) | Full-length Disney+ exclusives |
+| [episodes.json](https://api.simpsonseh.com/v1/episodes.json) | Numbered television episodes and full-length Disney+ exclusives (`sdpeNN`) |
 | [seasons.json](https://api.simpsonseh.com/v1/seasons.json) | Television seasons |
 | [movies.json](https://api.simpsonseh.com/v1/movies.json) | Films |
-| [shorts/tracey-ullman.json](https://api.simpsonseh.com/v1/shorts/tracey-ullman.json) | Original Tracey Ullman shorts |
-| [shorts/disney-plus.json](https://api.simpsonseh.com/v1/shorts/disney-plus.json) | Shorts catalogued on Disney+ |
+| [shorts.json](https://api.simpsonseh.com/v1/shorts.json) | All shorts, with a `category` subtype |
+| [music-videos.json](https://api.simpsonseh.com/v1/music-videos.json) | Music videos |
+| [promotions.json](https://api.simpsonseh.com/v1/promotions.json) | Promotional productions, with a `category` campaign |
 | [commercials.json](https://api.simpsonseh.com/v1/commercials.json) | Commercials |
 | [specials.json](https://api.simpsonseh.com/v1/specials.json) | Other specials |
 | [manifest.json](https://api.simpsonseh.com/v1/manifest.json) | Published file inventory and checksums |
 | [openapi.json](https://api.simpsonseh.com/v1/openapi.json) | Machine-readable API description |
 
 Identifier lookups: [production](https://api.simpsonseh.com/v1/production.json), [TVDB](https://api.simpsonseh.com/v1/tvdb.json), [TMDB](https://api.simpsonseh.com/v1/tmdb.json) and [IMDb](https://api.simpsonseh.com/v1/imdb.json). Some datasets may be incomplete or empty.
+
+The former `disney-plus-episodes.json`, `shorts/tracey-ullman.json` and `shorts/disney-plus.json` paths remain available as compatibility views. New clients should use the canonical aggregates above. Lookup targets now name the canonical dataset, so consumers of lookup maps should update their dataset routing.
 
 ## Understanding the data
 

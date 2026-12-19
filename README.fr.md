@@ -10,7 +10,7 @@ Un projet indépendant associé à [Simpsons, Eh?](https://www.simpsonseh.com/).
 
 ## À propos du projet
 
-Le projet maintient un jeu de données de référence sur les épisodes, les saisons, les films, les courts métrages, les publicités et les émissions spéciales. Il rassemble des métadonnées et des résultats de recherches historiques, en distinguant notamment les versions québécoise et française. Le modèle de données permet d’ajouter d’autres langues et territoires au fil des recherches.
+Le projet maintient un jeu de données de référence sur les épisodes, les saisons, les films, les courts métrages, les vidéoclips, les productions promotionnelles, les publicités et les émissions spéciales. Il rassemble des métadonnées et des résultats de recherches historiques, en distinguant notamment les versions québécoise et française. Le modèle de données permet d’ajouter d’autres langues et territoires au fil des recherches.
 
 L’API est en lecture seule et ne nécessite ni compte ni clé d’accès. Elle fournit des fichiers JSON statiques indexés par identifiant. La recherche et le filtrage s’effectuent côté client : la version 1 ne propose ni requêtes de recherche côté serveur ni points d’accès propres à chaque fiche.
 
@@ -33,18 +33,20 @@ Les chemins ci-dessous sont relatifs à `https://api.simpsonseh.com/v1/`.
 
 | Point d’accès | Contenu |
 | --- | --- |
-| [episodes.json](https://api.simpsonseh.com/v1/episodes.json) | Épisodes télévisés numérotés |
-| [disney-plus-episodes.json](https://api.simpsonseh.com/v1/disney-plus-episodes.json) | Épisodes exclusifs de Disney+ |
+| [episodes.json](https://api.simpsonseh.com/v1/episodes.json) | Épisodes numérotés et épisodes exclusifs de Disney+ (`sdpeNN`) |
 | [seasons.json](https://api.simpsonseh.com/v1/seasons.json) | Saisons télévisées |
 | [movies.json](https://api.simpsonseh.com/v1/movies.json) | Films |
-| [shorts/tracey-ullman.json](https://api.simpsonseh.com/v1/shorts/tracey-ullman.json) | Courts métrages du Tracey Ullman Show |
-| [shorts/disney-plus.json](https://api.simpsonseh.com/v1/shorts/disney-plus.json) | Courts métrages répertoriés sur Disney+ |
+| [shorts.json](https://api.simpsonseh.com/v1/shorts.json) | Tous les courts métrages, avec une sous-catégorie `category` |
+| [music-videos.json](https://api.simpsonseh.com/v1/music-videos.json) | Vidéoclips |
+| [promotions.json](https://api.simpsonseh.com/v1/promotions.json) | Productions promotionnelles, avec une campagne `category` |
 | [commercials.json](https://api.simpsonseh.com/v1/commercials.json) | Publicités |
 | [specials.json](https://api.simpsonseh.com/v1/specials.json) | Autres émissions spéciales |
 | [manifest.json](https://api.simpsonseh.com/v1/manifest.json) | Inventaire des fichiers publiés et sommes de contrôle |
 | [openapi.json](https://api.simpsonseh.com/v1/openapi.json) | Description de l’API lisible par machine |
 
 Index d’identifiants : [production](https://api.simpsonseh.com/v1/production.json), [TVDB](https://api.simpsonseh.com/v1/tvdb.json), [TMDB](https://api.simpsonseh.com/v1/tmdb.json) et [IMDb](https://api.simpsonseh.com/v1/imdb.json). Certains jeux de données peuvent être incomplets ou vides.
+
+Les anciens chemins `disney-plus-episodes.json`, `shorts/tracey-ullman.json` et `shorts/disney-plus.json` restent accessibles comme vues de compatibilité. Les nouveaux clients devraient utiliser les jeux agrégés ci-dessus. Les index d’identifiants pointent maintenant vers les catégories de référence.
 
 ## Comprendre les données
 

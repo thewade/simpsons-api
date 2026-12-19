@@ -15,25 +15,31 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 DATASETS = {
     "episodes": "episodes.json",
-    "disney-plus-episodes": "disney-plus-episodes.json",
     "seasons": "seasons.json",
     "movies": "movies.json",
-    "shorts/tracey-ullman": "shorts/tracey-ullman.json",
-    "shorts/disney-plus": "shorts/disney-plus.json",
+    "shorts": "shorts.json",
+    "music-videos": "music-videos.json",
+    "promotions": "promotions.json",
     "commercials": "commercials.json",
     "specials": "specials.json",
 }
-SOURCE_DATASETS = {
-    "episodes": "episodes",
-    "seasons": "seasons",
-    "movies": "movies",
-    "shorts/tracey-ullman": "shorts/tracey-ullman",
-    "shorts/disney-plus": "shorts/disney-plus",
-    "shorts/theatrical": "shorts/disney-plus",
-    "music-videos": "shorts/disney-plus",
-    "promotions/fortnite": "shorts/disney-plus",
-    "commercials": "commercials",
+SOURCE_CATEGORIES = {
+    "episodes": "episodes", "seasons": "seasons", "movies": "movies",
+    "shorts/tracey-ullman": "shorts", "shorts/disney-plus": "shorts",
+    "shorts/theatrical": "shorts", "shorts/political": "shorts",
+    "shorts/web": "shorts", "music-videos": "music-videos",
+    "promotions/fortnite": "promotions", "commercials": "commercials",
     "specials": "specials",
+}
+COMPATIBILITY_DATASETS = {
+    "disney-plus-episodes": "disney-plus-episodes.json",
+    "shorts/tracey-ullman": "shorts/tracey-ullman.json",
+    "shorts/disney-plus": "shorts/disney-plus.json",
+}
+LEGACY_DISNEY_SHORT_IDS = {
+    "apocalypse-doh", "multiplidiocy", "playdate-with-destiny",
+    "sugar-high", "te-deseo-lo-mejor", "the-incredible-bulk",
+    "the-longest-daycare",
 }
 SCHEMES = ("production", "tvdb", "tmdb", "imdb")
 EXTERNAL_ID_KEYS = {"tvdb_episode", "tvdb_season", "tvdb_movie",
@@ -44,7 +50,7 @@ EPISODE_ID = re.compile(r"^s[0-9]{2,}e[0-9]{2,}$")
 DISNEY_EPISODE_ID = re.compile(r"^sdpe[0-9]{2,}$")
 OTHER_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 TITLE_SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-LINK_KEYS = {"wikipedia", "wikipedia_fr", "simpsonspark", "simpsonspark_part_2",
+LINK_KEYS = {"wikipedia", "wikipedia_fr", "wikidata", "simpsonspark", "simpsonspark_part_2",
              "ina", "simpsons_archive", "simpsonswiki", "tvdb_movie"}
 SOURCE_TYPES = {"press_release", "news_article", "television_listing", "archival_record",
                 "official_website", "reference_database", "print_publication"}
@@ -138,7 +144,9 @@ def parse_record(path, dataset, as_of=None):
     if not isinstance(ident, str) or ident != path.stem:
         raise ValidationError(f"{path}: id must be a string equal to filename stem")
     if dataset == "episodes":
-        if not EPISODE_ID.fullmatch(ident) or ident.startswith("s00") or re.search(r"e0+$", ident):
+        if not ((EPISODE_ID.fullmatch(ident) and not ident.startswith("s00")
+                 and not re.search(r"e0+$", ident)) or
+                (DISNEY_EPISODE_ID.fullmatch(ident) and int(ident[4:]) > 0)):
             raise ValidationError(f"{path}: expected aired ID such as s01e01")
     elif dataset == "disney-plus-episodes":
         if not DISNEY_EPISODE_ID.fullmatch(ident) or int(ident[4:]) == 0:
@@ -149,9 +157,10 @@ def parse_record(path, dataset, as_of=None):
         raise ValidationError(f"{path}: season id must be sXX")
     if dataset == "movies" and not re.fullmatch(r"movie-[0-9]{4}", ident):
         raise ValidationError(f"{path}: movie id must be movie-YYYY")
-    if dataset in ("shorts/disney-plus", "specials") and not TITLE_SLUG.fullmatch(ident):
+    if dataset in ("shorts/disney-plus", "shorts/theatrical", "shorts/political",
+                   "shorts/web", "music-videos", "promotions/fortnite", "specials") and not TITLE_SLUG.fullmatch(ident):
         raise ValidationError(f"{path}: {dataset} id must be a lowercase title slug")
-    if dataset not in ("episodes", "disney-plus-episodes", "seasons", "movies", "shorts/disney-plus", "specials") and record.get("production_code") != ident:
+    if dataset in ("shorts/tracey-ullman", "commercials") and record.get("production_code") != ident:
         raise ValidationError(f"{path}: non-episode id must equal production_code")
     if "original_aspect_ratio" in record:
         if dataset not in ("episodes", "disney-plus-episodes"):
@@ -185,7 +194,8 @@ def parse_record(path, dataset, as_of=None):
                              ("overall_number", "overall_numbers")):
         if plural in record:
             values = record[plural]
-            if dataset != "disney-plus-episodes" or singular in record or not isinstance(values, list) or len(values) < 2:
+            if (dataset not in ("episodes", "disney-plus-episodes") or not ident.startswith("sdpe")
+                    or singular in record or not isinstance(values, list) or len(values) < 2):
                 raise ValidationError(f"{path}: invalid {plural}")
             if singular == "production_code" and not all(isinstance(value, str) and value.strip() for value in values):
                 raise ValidationError(f"{path}: invalid {plural}")
@@ -222,7 +232,7 @@ def parse_record(path, dataset, as_of=None):
                 raise ValidationError(f"{path}: Amazon URL must be the clean HTTPS ASIN link")
     if dataset == "movies" and "original_air_date" in record:
         raise ValidationError(f"{path}: movies use release_date or releases")
-    if dataset in ("episodes", "disney-plus-episodes", "shorts/tracey-ullman", "shorts/disney-plus") and "original_air_date" in record:
+    if (dataset in ("episodes", "disney-plus-episodes") or dataset.startswith("shorts/") or dataset in ("music-videos", "promotions/fortnite")) and "original_air_date" in record:
         raise ValidationError(f"{path}: original_air_date is derived from releases; omit it from source")
     if "planned_release_date" in record or "planned_releases" in record:
         raise ValidationError(f"{path}: use releases for officially scheduled dates")
@@ -266,7 +276,7 @@ def parse_record(path, dataset, as_of=None):
             if signature in seen:
                 raise ValidationError(f"{path}: duplicate release {number}")
             seen.add(signature)
-        if dataset in ("episodes", "disney-plus-episodes", "shorts/tracey-ullman", "shorts/disney-plus") and dated:
+        if (dataset in ("episodes", "disney-plus-episodes") or dataset.startswith("shorts/") or dataset in ("music-videos", "promotions/fortnite")) and dated:
             record["original_air_date"] = min(dated)
     streaming = record.get("streaming", {})
     if not isinstance(streaming, dict):
@@ -293,10 +303,10 @@ def parse_record(path, dataset, as_of=None):
             if content_id is not None and content_id != url_id:
                 raise ValidationError(f"{path}: Disney+ URL and content_id disagree")
         if "season" in disney:
-            if dataset == "episodes":
+            if dataset == "episodes" and not ident.startswith("sdpe"):
                 if type(disney["season"]) is not int or disney["season"] < 1:
                     raise ValidationError(f"{path}: Disney+ season must be a positive season number")
-            elif dataset == "disney-plus-episodes":
+            elif dataset == "disney-plus-episodes" or (dataset == "episodes" and ident.startswith("sdpe")):
                 if not isinstance(disney["season"], str) or not disney["season"].strip():
                     raise ValidationError(f"{path}: Disney+ exclusive season must be a nonempty label")
             else:
@@ -304,7 +314,7 @@ def parse_record(path, dataset, as_of=None):
         if "episode" in disney and (dataset not in ("episodes", "disney-plus-episodes")
                                     or type(disney["episode"]) is not int or disney["episode"] < 1):
             raise ValidationError(f"{path}: Disney+ episode must be a positive episode number")
-        if dataset == "disney-plus-episodes" and ("season" in disney) != ("episode" in disney):
+        if (dataset == "disney-plus-episodes" or (dataset == "episodes" and ident.startswith("sdpe"))) and ("season" in disney) != ("episode" in disney):
             raise ValidationError(f"{path}: Disney+ exclusive season and episode must be supplied together")
         for field in ("titles",):
             if field in disney:
@@ -338,7 +348,7 @@ def collect(source, as_of=None):
     as_of = as_of if as_of is not None else datetime.now(timezone.utc).date()
     catalog = {dataset: {} for dataset in DATASETS}
     index = {scheme: {} for scheme in SCHEMES}
-    for source_dataset, public_dataset in SOURCE_DATASETS.items():
+    for source_dataset, public_dataset in SOURCE_CATEGORIES.items():
         folder = source / source_dataset
         if not folder.is_dir():
             raise ValidationError(f"Missing dataset directory: {folder}")
@@ -347,10 +357,10 @@ def collect(source, as_of=None):
                 continue
             if path.suffix != ".json" or not path.is_file():
                 raise ValidationError(f"Unexpected file in {folder}: {path.name}")
-            dataset = ("disney-plus-episodes"
-                       if source_dataset == "episodes" and path.stem.startswith("sdpe")
-                       else public_dataset)
-            record = parse_record(path, dataset, as_of=as_of)
+            dataset = public_dataset
+            record = parse_record(path, source_dataset, as_of=as_of)
+            if dataset in ("shorts", "promotions"):
+                record["category"] = source_dataset.split("/", 1)[1]
             ident = record["id"]
             if ident in catalog[dataset]:
                 raise ValidationError(f"Duplicate internal ID in {dataset}: {ident}")
@@ -380,14 +390,17 @@ def json_bytes(obj):
 def openapi_document():
     """Minimal OpenAPI contract for the published, read-only static JSON datasets."""
     descriptions = {
-        "episodes": "Regular television episodes, keyed by sXXeYY.",
-        "disney-plus-episodes": "Disney+ exclusive full-length episodes, keyed by sdpeXX.",
+        "episodes": "Television episodes, keyed by aired-order sXXeYY or Disney+ exclusive sdpeXX.",
         "seasons": "Season catalogue entries, including legacy Amazon listings.",
         "movies": "Feature films, including announced releases.",
-        "shorts/tracey-ullman": "Tracey Ullman shorts, keyed by production code.",
-        "shorts/disney-plus": "Disney+ shorts, keyed by stable title slug; production code optional.",
+        "shorts": "Shorts in all production categories; category identifies the subtype.",
+        "music-videos": "Music videos, keyed by stable title slug.",
+        "promotions": "Promotional productions; category identifies the campaign.",
         "commercials": "Commercials, keyed by production code.",
         "specials": "Unnumbered specials, keyed by stable title slug; production code optional.",
+        "disney-plus-episodes": "Compatibility subset of Disney+ exclusive episodes; use episodes.json.",
+        "shorts/tracey-ullman": "Compatibility subset of Tracey Ullman shorts; use shorts.json.",
+        "shorts/disney-plus": "Compatibility view of the former Disney+ shorts dataset; use the canonical datasets.",
         "production": "Production code to dataset and internal ID.",
         "tvdb": "TVDB identifier to dataset and internal ID.",
         "tmdb": "TMDB identifier to dataset and internal ID.",
@@ -396,11 +409,12 @@ def openapi_document():
     }
     paths = {}
     for name, description in descriptions.items():
-        path = f"/v1/{DATASETS[name]}" if name in DATASETS else f"/v1/{name}.json"
+        path = f"/v1/{DATASETS[name]}" if name in DATASETS else f"/v1/{COMPATIBILITY_DATASETS[name]}" if name in COMPATIBILITY_DATASETS else f"/v1/{name}.json"
         value_schema = ({"$ref": "#/components/schemas/CanonicalRecord"}
-                        if name in DATASETS else True)
+                        if name in DATASETS or name in COMPATIBILITY_DATASETS else True)
         paths[path] = {"get": {
-            "tags": ["Datasets" if name in DATASETS else "Lookups" if name != "manifest" else "Metadata"],
+            "tags": ["Datasets" if name in DATASETS or name in COMPATIBILITY_DATASETS else "Lookups" if name != "manifest" else "Metadata"],
+            "deprecated": name in COMPATIBILITY_DATASETS,
             "summary": description,
             "operationId": "get_" + name.replace("/", "_").replace("-", "_"),
             "responses": {"200": {
@@ -420,6 +434,7 @@ def openapi_document():
                 "type": "object",
                 "description": "Canonical metadata record. Other fields depend on the dataset; sources are optional.",
                 "properties": {
+                    "category": {"type": "string", "description": "Generated shorts subtype or promotion campaign."},
                     "external_ids": {"$ref": "#/components/schemas/ExternalIds"},
                     "links": {"$ref": "#/components/schemas/ExternalReferences"},
                     "sources": {"type": "array", "minItems": 1,
@@ -495,6 +510,18 @@ def openapi_document():
 def build(source, destination):
     catalog, index = collect(source)  # validate everything before touching output
     files = {DATASETS[d]: records for d, records in catalog.items()}
+    files["disney-plus-episodes.json"] = {
+        ident: record for ident, record in catalog["episodes"].items() if ident.startswith("sdpe")}
+    files["shorts/tracey-ullman.json"] = {
+        ident: record for ident, record in catalog["shorts"].items()
+        if record["category"] == "tracey-ullman"}
+    legacy_short_ids = {path.stem for path in (source / "shorts/disney-plus").glob("*.json")}
+    legacy_short_ids.update(LEGACY_DISNEY_SHORT_IDS &
+                            (catalog["shorts"].keys() | catalog["music-videos"].keys() |
+                             catalog["promotions"].keys()))
+    files["shorts/disney-plus.json"] = {
+        ident: catalog["shorts"].get(ident) or catalog["music-videos"].get(ident)
+        or catalog["promotions"].get(ident) for ident in sorted(legacy_short_ids)}
     files.update({f"{scheme}.json": records for scheme, records in index.items()})
     if destination.exists():
         shutil.rmtree(destination)

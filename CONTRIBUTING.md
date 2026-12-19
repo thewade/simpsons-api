@@ -8,7 +8,7 @@ Corrections, new records and better references are welcome in English or French.
 
 1. Identify the record by dataset and ID (for example, `episodes/s26e22`). Check its title and production code to avoid confusing numbering systems.
 2. Explain the proposed change briefly and provide a direct reference supporting it. For a premiere, identify the language, territory, date and broadcaster where known. A historical listing can support a scheduled broadcast; distinguish that from evidence of actual transmission.
-3. Edit the relevant `data/<dataset>/<id>.json` file. Preserve established keys, spelling, formatting and unrelated values. Use UTF-8, two-space indentation and a final newline.
+3. Edit the relevant `data/<source category>/<id>.json` file; shorts and promotions have subtype directories. Preserve established keys, spelling, formatting and unrelated values. Use UTF-8, two-space indentation and a final newline.
 4. Run available validation and API build checks. State what was run and report any failures or unavailable tooling.
 5. Submit a focused pull request with a neutral title and a concise explanation. Group closely related corrections; avoid unrelated formatting changes.
 

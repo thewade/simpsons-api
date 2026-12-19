@@ -2,6 +2,23 @@
 
 This file records decisions that materially affect how consumers interpret or use the dataset. It is not a discrepancy register. Routine factual corrections are made directly to the records.
 
+## Production categories and v1 compatibility
+
+Classification follows original format and purpose. Full-length Disney+ exclusives retain
+their `sdpeNN` identifiers in `episodes.json`. All shorts share `shorts.json`, with a
+build-generated `category` of `tracey-ullman`, `disney-plus`, `theatrical`,
+`political` or `web`. Music videos and promotional productions have separate
+datasets; Fortnite crossover shorts are promotions. Political satire takes
+precedence over the web platform where a short premiered. External database
+types do not set local categories.
+
+The former `disney-plus-episodes.json`, `shorts/tracey-ullman.json` and
+`shorts/disney-plus.json` paths remain as compatibility views. The last view
+includes the records it held before this migration, including productions now
+classified as theatrical shorts, music videos or promotions. Lookup results use
+the canonical dataset names (`episodes`, `shorts`, `music-videos`, `promotions`),
+so clients resolving an external ID must update that routing.
+
 ## Scheduled releases and source citations
 
 Historical and officially announced future dates use the same `releases` entries with language and country, without status fields or separate release structures. This replaces the single `planned_release_date` field and the separate `planned_releases` array. Consumers can identify upcoming releases by comparing their dates with the current date. Dates may reflect announced schedules and remain subject to correction. A date passing does not itself require a metadata update; inaccurate dates are corrected through normal maintenance. Derived `original_air_date` excludes future dates as of the UTC build date.

@@ -14,7 +14,8 @@ spec.loader.exec_module(build)
 V1_FILES = {
     "episodes.json", "disney-plus-episodes.json", "seasons.json", "movies.json",
     "shorts/tracey-ullman.json", "shorts/disney-plus.json", "commercials.json",
-    "specials.json", "production.json", "tvdb.json", "tmdb.json", "imdb.json",
+    "shorts.json", "music-videos.json", "promotions.json", "specials.json",
+    "production.json", "tvdb.json", "tmdb.json", "imdb.json",
 }
 
 
@@ -26,7 +27,7 @@ class ApiBuildTests(unittest.TestCase):
 
     def source(self, records, name="data"):
         source = self.work / name
-        for dataset in build.SOURCE_DATASETS:
+        for dataset in build.SOURCE_CATEGORIES:
             (source / dataset).mkdir(parents=True)
         for dataset, record in records:
             folder = "episodes" if dataset == "disney-plus-episodes" else dataset
@@ -54,16 +55,21 @@ class ApiBuildTests(unittest.TestCase):
         self.assertEqual(datasets["movies"]["movie-2027"]["external_ids"],
                          {"tmdb_movie": 1554353})
         self.assertEqual(datasets["episodes"]["s01e01"]["external_ids"]["tmdb_episode"], 62228)
-        self.assertEqual(datasets["disney-plus-episodes"]["sdpe01"]["external_ids"]["tmdb_movie"], 1399914)
+        self.assertEqual(datasets["episodes"]["sdpe01"]["external_ids"]["tmdb_movie"], 1399914)
         self.assertEqual(datasets["specials"]["the-simpsons-yule-log"]["external_ids"]["tmdb_movie"], 1603284)
         for short_id, episode_id in {
             "apocalypse-doh": 6646899, "sugar-high": 6649251,
             "multiplidiocy": 6649253, "the-incredible-bulk": 6649255,
         }.items():
-            self.assertEqual(datasets["shorts/disney-plus"][short_id]["external_ids"]["tmdb_episode"],
+            self.assertEqual(datasets["promotions"][short_id]["external_ids"]["tmdb_episode"],
                              episode_id)
-        self.assertNotIn("tmdb_episode", datasets["shorts/disney-plus"]["te-deseo-lo-mejor"]["external_ids"])
-        self.assertNotIn("tmdb_movie", datasets["shorts/disney-plus"]["te-deseo-lo-mejor"]["external_ids"])
+        self.assertNotIn("tmdb_episode", datasets["music-videos"]["te-deseo-lo-mejor"]["external_ids"])
+        self.assertNotIn("tmdb_movie", datasets["music-videos"]["te-deseo-lo-mejor"]["external_ids"])
+        self.assertEqual(datasets["shorts"]["the-longest-daycare"]["category"], "theatrical")
+        self.assertEqual(datasets["promotions"]["sugar-high"]["category"], "fortnite")
+        self.assertEqual(set(json.loads((out / "disney-plus-episodes.json").read_text())),
+                         {f"sdpe{number:02d}" for number in range(1, 7)})
+        self.assertIn("the-longest-daycare", json.loads((out / "shorts/disney-plus.json").read_text(encoding="utf-8")))
 
         manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["api_version"], 1)
@@ -131,16 +137,16 @@ class ApiBuildTests(unittest.TestCase):
         out = self.work / "dist" / "v1"
         self.assertEqual(build.build(source, out), 4)
         episodes = json.loads((out / "episodes.json").read_text(encoding="utf-8"))
-        self.assertEqual(list(episodes), ["s01e01", "s01e02"])
+        self.assertEqual(list(episodes), ["s01e01", "s01e02", "sdpe01"])
         self.assertEqual(episodes["s01e01"]["original_air_date"], "2025-05-01")
         self.assertNotIn("original_air_date", episodes["s01e02"])
         self.assertEqual(episodes["s01e01"]["sources"][0]["supports"],
                          ["English title", "US release date"])
         production = json.loads((out / "production.json").read_text(encoding="utf-8"))
         self.assertEqual(production["CODE-C"],
-                         {"dataset": "disney-plus-episodes", "id": "sdpe01"})
+                         {"dataset": "episodes", "id": "sdpe01"})
         self.assertEqual(production["SYN-1"],
-                         {"dataset": "shorts/tracey-ullman", "id": "SYN-1"})
+                         {"dataset": "shorts", "id": "SYN-1"})
         for scheme, key in (("tvdb", "123"), ("tmdb", "456"), ("imdb", "IM-1")):
             self.assertEqual(json.loads((out / f"{scheme}.json").read_text(encoding="utf-8"))[key],
                              {"dataset": "episodes", "id": "s01e01"})
@@ -168,7 +174,7 @@ class ApiBuildTests(unittest.TestCase):
                     build.build(source, out)
                 self.assertEqual(sentinel.read_text(encoding="utf-8"), "preserve")
 
-    def test_relocated_sources_preserve_legacy_datasets_and_lookup_targets(self):
+    def test_relocated_sources_use_canonical_aggregates_and_lookup_targets(self):
         source = self.source([
             ("disney-plus-episodes", {"id": "sdpe01", "titles": {"en": "Exclusive"},
                                       "external_ids": {"tmdb_movie": 1}}),
@@ -180,18 +186,18 @@ class ApiBuildTests(unittest.TestCase):
                                      "external_ids": {"tmdb_episode": 4}}),
         ])
         catalog, index = build.collect(source)
-        self.assertEqual(set(catalog["disney-plus-episodes"]), {"sdpe01"})
-        self.assertNotIn("sdpe01", catalog["episodes"])
-        self.assertEqual(set(catalog["shorts/disney-plus"]),
-                         {"theatrical-short", "music-video", "promotion"})
-        self.assertEqual(index["tmdb"]["1"], {"dataset": "disney-plus-episodes", "id": "sdpe01"})
-        for external_id, ident in (("2", "theatrical-short"), ("3", "music-video"),
-                                   ("4", "promotion")):
-            self.assertEqual(index["tmdb"][external_id],
-                             {"dataset": "shorts/disney-plus", "id": ident})
+        self.assertIn("sdpe01", catalog["episodes"])
+        self.assertIn("theatrical-short", catalog["shorts"])
+        self.assertIn("music-video", catalog["music-videos"])
+        self.assertIn("promotion", catalog["promotions"])
+        for external_id, dataset, ident in (("1", "episodes", "sdpe01"),
+                                            ("2", "shorts", "theatrical-short"),
+                                            ("3", "music-videos", "music-video"),
+                                            ("4", "promotions", "promotion")):
+            self.assertEqual(index["tmdb"][external_id], {"dataset": dataset, "id": ident})
 
-        duplicate = {"id": "promotion", "titles": {"en": "Another"}}
-        (source / "shorts" / "disney-plus" / "promotion.json").write_text(
+        duplicate = {"id": "theatrical-short", "titles": {"en": "Another"}}
+        (source / "shorts" / "disney-plus" / "theatrical-short.json").write_text(
             json.dumps(duplicate), encoding="utf-8"
         )
         with self.assertRaisesRegex(build.ValidationError, "Duplicate internal ID"):
@@ -202,6 +208,10 @@ class ApiBuildTests(unittest.TestCase):
         invalid = [
             (base, "episodes", "s01e02.json", "id must"),
             ({"id": "s1e1", "titles": {"en": "Example"}}, "episodes", None, "aired ID"),
+            ({"id": "sdpe00", "titles": {"en": "Example"}}, "episodes", None, "aired ID"),
+            ({"id": "sdpe00", "titles": {"en": "Example"}}, "disney-plus-episodes", None, "Disney"),
+            ({"id": "sdpe01", "titles": {"en": "Example"}, "production_codes": ["A", "B"]},
+             "shorts/disney-plus", None, "production_codes"),
             ({"id": "s01e01", "titles": {}}, "episodes", None, "titles"),
             ({"id": "s01e01", "titles": {"fr_CA": "Titre"}}, "episodes", None, "language tag"),
             ({**base, "original_aspect_ratio": "0:3"}, "episodes", None, "positive ratio"),
@@ -259,12 +269,14 @@ class ApiBuildTests(unittest.TestCase):
 
         exclusive = {"id": "sdpe01", "titles": {"en": "Exclusive"},
                      "streaming": {"disney_plus": {"season": "Specials", "episode": 1}}}
-        self.assertEqual(self.parse(exclusive, "disney-plus-episodes"), exclusive)
-        for season in ("", 1, None):
-            with self.subTest(season=season):
-                exclusive["streaming"]["disney_plus"]["season"] = season
-                with self.assertRaisesRegex(build.ValidationError, "season"):
-                    self.parse(exclusive, "disney-plus-episodes")
+        for dataset in ("episodes", "disney-plus-episodes"):
+            self.assertEqual(self.parse(exclusive, dataset), exclusive)
+            for season in ("", 1, None):
+                with self.subTest(dataset=dataset, season=season):
+                    exclusive["streaming"]["disney_plus"]["season"] = season
+                    with self.assertRaisesRegex(build.ValidationError, "season"):
+                        self.parse(exclusive, dataset)
+            exclusive["streaming"]["disney_plus"]["season"] = "Specials"
 
     def test_structured_sources_and_future_releases(self):
         film = {"id": "movie-2030", "titles": {"en": "Example"},
