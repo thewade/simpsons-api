@@ -2,7 +2,7 @@
 
 This file records decisions that materially affect how consumers interpret or use the dataset. It is not a discrepancy register. Routine factual corrections are made directly to the records.
 
-## Production categories and v1 compatibility
+## Production categories and API version 2
 
 Classification follows original format and purpose. Full-length Disney+ exclusives retain
 their `sdpeNN` identifiers in `episodes.json`. All shorts share `shorts.json`, with a
@@ -12,12 +12,14 @@ datasets; Fortnite crossover shorts are promotions. Political satire takes
 precedence over the web platform where a short premiered. External database
 types do not set local categories.
 
-The former `disney-plus-episodes.json`, `shorts/tracey-ullman.json` and
-`shorts/disney-plus.json` paths remain as compatibility views. The last view
-includes the records it held before this migration, including productions now
-classified as theatrical shorts, music videos or promotions. Lookup results use
-the canonical dataset names (`episodes`, `shorts`, `music-videos`, `promotions`),
-so clients resolving an external ID must update that routing.
+This classification is published as `/v2/`, which replaces `/v1/` without a
+compatibility period. Compared with v1, `episodes.json` also contains the
+`sdpeNN` records, whose shape differs from numbered episodes (for example
+`production_codes`, `overall_numbers` and a text Disney+ season label). The
+`disney-plus-episodes.json`, `shorts/tracey-ullman.json` and
+`shorts/disney-plus.json` files are removed; their records are in `episodes.json`,
+`shorts.json`, `music-videos.json` and `promotions.json`. Lookup targets name
+those datasets.
 
 ## Scheduled releases and source citations
 

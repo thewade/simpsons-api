@@ -31,16 +31,7 @@ SOURCE_CATEGORIES = {
     "promotions/fortnite": "promotions", "commercials": "commercials",
     "specials": "specials",
 }
-COMPATIBILITY_DATASETS = {
-    "disney-plus-episodes": "disney-plus-episodes.json",
-    "shorts/tracey-ullman": "shorts/tracey-ullman.json",
-    "shorts/disney-plus": "shorts/disney-plus.json",
-}
-LEGACY_DISNEY_SHORT_IDS = {
-    "apocalypse-doh", "multiplidiocy", "playdate-with-destiny",
-    "sugar-high", "te-deseo-lo-mejor", "the-incredible-bulk",
-    "the-longest-daycare",
-}
+API_VERSION = 2
 SCHEMES = ("production", "tvdb", "tmdb", "imdb")
 EXTERNAL_ID_KEYS = {"tvdb_episode", "tvdb_season", "tvdb_movie",
                     "tmdb_episode", "tmdb_movie"}
@@ -148,9 +139,6 @@ def parse_record(path, dataset, as_of=None):
                  and not re.search(r"e0+$", ident)) or
                 (DISNEY_EPISODE_ID.fullmatch(ident) and int(ident[4:]) > 0)):
             raise ValidationError(f"{path}: expected aired ID such as s01e01")
-    elif dataset == "disney-plus-episodes":
-        if not DISNEY_EPISODE_ID.fullmatch(ident) or int(ident[4:]) == 0:
-            raise ValidationError(f"{path}: expected Disney+ episode ID such as sdpe01")
     elif not OTHER_ID.fullmatch(ident):
         raise ValidationError(f"{path}: invalid ID")
     if dataset == "seasons" and not re.fullmatch(r"s[0-9]{2,}", ident):
@@ -163,7 +151,7 @@ def parse_record(path, dataset, as_of=None):
     if dataset in ("shorts/tracey-ullman", "commercials") and record.get("production_code") != ident:
         raise ValidationError(f"{path}: non-episode id must equal production_code")
     if "original_aspect_ratio" in record:
-        if dataset not in ("episodes", "disney-plus-episodes"):
+        if dataset != "episodes":
             raise ValidationError(f"{path}: original_aspect_ratio is only for episodes")
         ratio = record["original_aspect_ratio"]
         parts = ratio.split(":") if isinstance(ratio, str) else []
@@ -194,7 +182,7 @@ def parse_record(path, dataset, as_of=None):
                              ("overall_number", "overall_numbers")):
         if plural in record:
             values = record[plural]
-            if (dataset not in ("episodes", "disney-plus-episodes") or not ident.startswith("sdpe")
+            if (dataset != "episodes" or not ident.startswith("sdpe")
                     or singular in record or not isinstance(values, list) or len(values) < 2):
                 raise ValidationError(f"{path}: invalid {plural}")
             if singular == "production_code" and not all(isinstance(value, str) and value.strip() for value in values):
@@ -232,7 +220,7 @@ def parse_record(path, dataset, as_of=None):
                 raise ValidationError(f"{path}: Amazon URL must be the clean HTTPS ASIN link")
     if dataset == "movies" and "original_air_date" in record:
         raise ValidationError(f"{path}: movies use release_date or releases")
-    if (dataset in ("episodes", "disney-plus-episodes") or dataset.startswith("shorts/") or dataset in ("music-videos", "promotions/fortnite")) and "original_air_date" in record:
+    if (dataset in ("episodes", "music-videos", "promotions/fortnite") or dataset.startswith("shorts/")) and "original_air_date" in record:
         raise ValidationError(f"{path}: original_air_date is derived from releases; omit it from source")
     if "planned_release_date" in record or "planned_releases" in record:
         raise ValidationError(f"{path}: use releases for officially scheduled dates")
@@ -276,7 +264,7 @@ def parse_record(path, dataset, as_of=None):
             if signature in seen:
                 raise ValidationError(f"{path}: duplicate release {number}")
             seen.add(signature)
-        if (dataset in ("episodes", "disney-plus-episodes") or dataset.startswith("shorts/") or dataset in ("music-videos", "promotions/fortnite")) and dated:
+        if (dataset in ("episodes", "music-videos", "promotions/fortnite") or dataset.startswith("shorts/")) and dated:
             record["original_air_date"] = min(dated)
     streaming = record.get("streaming", {})
     if not isinstance(streaming, dict):
@@ -306,15 +294,15 @@ def parse_record(path, dataset, as_of=None):
             if dataset == "episodes" and not ident.startswith("sdpe"):
                 if type(disney["season"]) is not int or disney["season"] < 1:
                     raise ValidationError(f"{path}: Disney+ season must be a positive season number")
-            elif dataset == "disney-plus-episodes" or (dataset == "episodes" and ident.startswith("sdpe")):
+            elif dataset == "episodes":
                 if not isinstance(disney["season"], str) or not disney["season"].strip():
                     raise ValidationError(f"{path}: Disney+ exclusive season must be a nonempty label")
             else:
                 raise ValidationError(f"{path}: Disney+ season is only for episodes")
-        if "episode" in disney and (dataset not in ("episodes", "disney-plus-episodes")
+        if "episode" in disney and (dataset != "episodes"
                                     or type(disney["episode"]) is not int or disney["episode"] < 1):
             raise ValidationError(f"{path}: Disney+ episode must be a positive episode number")
-        if (dataset == "disney-plus-episodes" or (dataset == "episodes" and ident.startswith("sdpe"))) and ("season" in disney) != ("episode" in disney):
+        if dataset == "episodes" and ident.startswith("sdpe") and ("season" in disney) != ("episode" in disney):
             raise ValidationError(f"{path}: Disney+ exclusive season and episode must be supplied together")
         for field in ("titles",):
             if field in disney:
@@ -398,9 +386,6 @@ def openapi_document():
         "promotions": "Promotional productions; category identifies the campaign.",
         "commercials": "Commercials, keyed by production code.",
         "specials": "Unnumbered specials, keyed by stable title slug; production code optional.",
-        "disney-plus-episodes": "Compatibility subset of Disney+ exclusive episodes; use episodes.json.",
-        "shorts/tracey-ullman": "Compatibility subset of Tracey Ullman shorts; use shorts.json.",
-        "shorts/disney-plus": "Compatibility view of the former Disney+ shorts dataset; use the canonical datasets.",
         "production": "Production code to dataset and internal ID.",
         "tvdb": "TVDB identifier to dataset and internal ID.",
         "tmdb": "TMDB identifier to dataset and internal ID.",
@@ -409,12 +394,11 @@ def openapi_document():
     }
     paths = {}
     for name, description in descriptions.items():
-        path = f"/v1/{DATASETS[name]}" if name in DATASETS else f"/v1/{COMPATIBILITY_DATASETS[name]}" if name in COMPATIBILITY_DATASETS else f"/v1/{name}.json"
+        path = f"/v{API_VERSION}/{DATASETS[name]}" if name in DATASETS else f"/v{API_VERSION}/{name}.json"
         value_schema = ({"$ref": "#/components/schemas/CanonicalRecord"}
-                        if name in DATASETS or name in COMPATIBILITY_DATASETS else True)
+                        if name in DATASETS else True)
         paths[path] = {"get": {
-            "tags": ["Datasets" if name in DATASETS or name in COMPATIBILITY_DATASETS else "Lookups" if name != "manifest" else "Metadata"],
-            "deprecated": name in COMPATIBILITY_DATASETS,
+            "tags": ["Datasets" if name in DATASETS else "Lookups" if name != "manifest" else "Metadata"],
             "summary": description,
             "operationId": "get_" + name.replace("/", "_").replace("-", "_"),
             "responses": {"200": {
@@ -424,7 +408,7 @@ def openapi_document():
         }}
     return {
         "openapi": "3.0.3",
-        "info": {"title": "Simpsons Metadata API", "version": "1.0.0",
+        "info": {"title": "Simpsons Metadata API", "version": f"{API_VERSION}.0.0",
                  "description": "Free, static, read-only JSON datasets. Each endpoint returns a complete dataset or mapping. No authentication, pagination or server-side queries. Metadata is licensed CC BY 4.0."},
         "servers": [{"url": "https://api.simpsonseh.com", "description": "Production"}],
         "tags": [{"name": "Datasets"}, {"name": "Lookups"}, {"name": "Metadata"}],
@@ -510,18 +494,6 @@ def openapi_document():
 def build(source, destination):
     catalog, index = collect(source)  # validate everything before touching output
     files = {DATASETS[d]: records for d, records in catalog.items()}
-    files["disney-plus-episodes.json"] = {
-        ident: record for ident, record in catalog["episodes"].items() if ident.startswith("sdpe")}
-    files["shorts/tracey-ullman.json"] = {
-        ident: record for ident, record in catalog["shorts"].items()
-        if record["category"] == "tracey-ullman"}
-    legacy_short_ids = {path.stem for path in (source / "shorts/disney-plus").glob("*.json")}
-    legacy_short_ids.update(LEGACY_DISNEY_SHORT_IDS &
-                            (catalog["shorts"].keys() | catalog["music-videos"].keys() |
-                             catalog["promotions"].keys()))
-    files["shorts/disney-plus.json"] = {
-        ident: catalog["shorts"].get(ident) or catalog["music-videos"].get(ident)
-        or catalog["promotions"].get(ident) for ident in sorted(legacy_short_ids)}
     files.update({f"{scheme}.json": records for scheme, records in index.items()})
     if destination.exists():
         shutil.rmtree(destination)
@@ -533,7 +505,7 @@ def build(source, destination):
         payload = json_bytes(content)
         path.write_bytes(payload)
         checksums[relative] = sha256(payload).hexdigest()
-    (destination / "manifest.json").write_bytes(json_bytes({"api_version": 1, "files": checksums}))
+    (destination / "manifest.json").write_bytes(json_bytes({"api_version": API_VERSION, "files": checksums}))
     spec = json_bytes(openapi_document())
     (destination / "openapi.json").write_bytes(spec)
     (destination.parent / "openapi.json").write_bytes(spec)
@@ -543,7 +515,7 @@ def build(source, destination):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, default=ROOT / "data")
-    parser.add_argument("--out", type=Path, default=ROOT / "dist" / "v1")
+    parser.add_argument("--out", type=Path, default=ROOT / "dist" / f"v{API_VERSION}")
     args = parser.parse_args()
     try:
         count = build(args.source, args.out)

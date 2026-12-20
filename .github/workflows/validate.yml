@@ -23,9 +23,9 @@ jobs:
         run: python scripts/build.py
       - name: Check generated endpoints
         run: |
-          test -s dist/v1/episodes.json
-          test -s dist/v1/manifest.json
-          test -s dist/v1/openapi.json
+          test -s dist/v2/episodes.json
+          test -s dist/v2/manifest.json
+          test -s dist/v2/openapi.json
           test -s dist/openapi.json
       - uses: actions/upload-artifact@v4
         with:

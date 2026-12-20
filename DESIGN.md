@@ -1,6 +1,6 @@
 # Data model and API design
 
-This guide describes the established v1 conventions. The actual records and build validation determine the current supported fields; this document is not a replacement for a machine-readable schema.
+This guide describes the established v2 conventions. The actual records and build validation determine the current supported fields; this document is not a replacement for a machine-readable schema.
 
 ## Identity and layout
 
@@ -44,7 +44,7 @@ Keep identifiers stable across title changes, rescheduling and provider renumber
 | `streaming` | Provider-specific observations |
 | `category` | Build-generated shorts subtype or promotion campaign |
 
-`external_ids` accepts `tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode` and `tmdb_movie`. Use the external database's record type, which may differ from this project's dataset. The 2007 film, for example, has both a TVDB episode entry and a TVDB movie entry. Omit unknown IDs. Provider lookup files (`tvdb.json`, `tmdb.json`) keep decimal-string keys for JSON compatibility and point to the canonical dataset and ID. Former endpoint paths remain available as compatibility views; their lookup targets now use canonical dataset names.
+`external_ids` accepts `tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode` and `tmdb_movie`. Use the external database's record type, which may differ from this project's dataset. The 2007 film, for example, has both a TVDB episode entry and a TVDB movie entry. Omit unknown IDs. Provider lookup files (`tvdb.json`, `tmdb.json`) keep decimal-string keys for JSON compatibility and point to the canonical dataset and ID.
 
 An external `tmdb_episode` may belong to a TMDB series other than series 456. Disney+ shorts catalogued by TMDB as movies use `tmdb_movie`, even when this project groups them with shorts, specials or Disney+ exclusive episodes. These identifiers never imply a change to the local classification.
 
@@ -87,6 +87,6 @@ Omit unknown fields. Reserve `links` for recognized external reference records d
 
 ## Static API
 
-The build validates source records and produces consolidated JSON objects keyed by ID in the versioned API. Lookup files map external identifiers or production codes to a `{ "dataset": "…", "id": "…" }` reference. The v1 compatibility field `original_air_date`, where generated from releases, represents the earliest recorded release dated on or before the UTC build date, not a new independent observation. Future dates are excluded until their date passes. A date that later proves inaccurate is corrected through normal metadata maintenance. The manifest enumerates published files and SHA-256 checksums; the OpenAPI document describes the interface.
+The build validates source records and produces consolidated JSON objects keyed by ID in the versioned API. Lookup files map external identifiers or production codes to a `{ "dataset": "…", "id": "…" }` reference. The derived field `original_air_date`, where generated from releases, represents the earliest recorded release dated on or before the UTC build date, not a new independent observation. Future dates are excluded until their date passes. A date that later proves inaccurate is corrected through normal metadata maintenance. The manifest enumerates published files and SHA-256 checksums; the OpenAPI document describes the interface.
 
 Preserve deterministic output ordering, UTF-8 and portable filenames. Changes affecting endpoint names, identity, field types or null semantics require consumer impact review. See [DEPLOYMENT.md](DEPLOYMENT.md) for publication architecture.
