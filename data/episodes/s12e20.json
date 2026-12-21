@@ -1,12 +1,13 @@
 {
   "id": "s12e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 268,
   "titles": {
     "en": "Children of a Lesser Clod",
     "fr-FR": "La Garderie d'Homer",
-    "fr-CA": "La Cave qui berce l'enfant"
+    "fr-CA": "Le cave qui berce l'enfant"
   },
   "production_code": "CABF16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,7 +32,6 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 268,
   "external_ids": {
     "tvdb_episode": 55720,
     "tmdb_episode": 62492
@@ -103,6 +103,18 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2015_Q3_M8.csv",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 268,

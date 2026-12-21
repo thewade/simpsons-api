@@ -1,12 +1,13 @@
 {
   "id": "s25e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 551,
   "titles": {
     "en": "Pay Pal",
     "fr-FR": "La Fête de quartier / Pay Pal",
-    "fr-CA": "Guerre et pais"
+    "fr-CA": "Guerre et paie"
   },
   "production_code": "SABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,7 +34,6 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 551,
   "external_ids": {
     "tvdb_episode": 4835128,
     "tmdb_episode": 975262
@@ -104,6 +104,18 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2018_Q3_M7.CSV",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 551,

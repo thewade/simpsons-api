@@ -1,12 +1,13 @@
 {
   "id": "s09e25",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 203,
   "titles": {
     "en": "Natural Born Kissers",
     "fr-FR": "Chéri, fais-moi peur",
-    "fr-CA": "Chéri, fais-moi peur"
+    "fr-CA": "Chérie, fais-moi peur"
   },
   "production_code": "5F18",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,7 +27,6 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 203,
   "external_ids": {
     "tvdb_episode": 55655,
     "tmdb_episode": 62418
@@ -102,6 +102,18 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2014_Q3_M9.csv",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 203,

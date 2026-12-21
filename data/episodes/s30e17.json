@@ -1,12 +1,13 @@
 {
   "id": "s30e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 656,
   "titles": {
     "en": "E My Sports",
     "fr-FR": "Sports d'E-quipe",
-    "fr-CA": "L'homme vit d'ESports"
+    "fr-CA": "L'homme vit d'E-Sports"
   },
   "production_code": "YABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,7 +34,6 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 656,
   "external_ids": {
     "tvdb_episode": 7053240,
     "tmdb_episode": 1730443
@@ -103,5 +103,17 @@
       ],
       "observed_at": "2026-12-07"
     }
-  }
+  },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/STAR2/2020/2020-09.zip",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ]
 }

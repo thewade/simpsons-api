@@ -1,12 +1,13 @@
 {
   "id": "s11e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 233,
   "titles": {
     "en": "Eight Misbehavin'",
     "fr-FR": "Huit d'un coup",
-    "fr-CA": "Dix moutons, neuf moutons, huit marmots"
+    "fr-CA": "Dix moutons, neuf moineaux, huit marmots"
   },
   "production_code": "BABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,7 +26,6 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 233,
   "external_ids": {
     "tvdb_episode": 55685,
     "tmdb_episode": 62463
@@ -98,6 +98,18 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2014_Q4_M10.csv",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 233,
