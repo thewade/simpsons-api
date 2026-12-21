@@ -8,7 +8,7 @@ Les corrections, les nouveaux enregistrements et les meilleures références son
 
 1. Identifiez la fiche par son jeu de données et son identifiant (par exemple `episodes/s26e22`). Vérifiez le titre et le code de production afin de ne pas confondre les systèmes de numérotation.
 2. Expliquez brièvement la modification proposée et fournissez une référence directe. Pour une première diffusion, précisez la langue, le territoire, la date et la chaîne lorsque ces renseignements sont connus. Distinguez une diffusion annoncée dans une grille horaire d’une diffusion effectivement attestée.
-3. Modifiez le fichier `data/<catégorie source>/<id>.json` correspondant; les courts métrages et les productions promotionnelles ont des sous-répertoires. Respectez les clés, l’orthographe, la mise en forme et les autres valeurs existantes. Utilisez l’encodage UTF-8, une indentation de deux espaces et un saut de ligne final.
+3. Modifiez le fichier `data/<catégorie source>/<id>.json` correspondant; les courts métrages et les productions promotionnelles ont des sous-répertoires. Respectez les clés, l’orthographe, la mise en forme et les autres valeurs existantes. Utilisez l’encodage UTF-8, une indentation de deux espaces et un saut de ligne final. Lorsque vous modifiez une fiche, placez ses clés de premier niveau dans l’[ordre documenté](DESIGN.md#key-order); ne réordonnez pas les fiches que vous ne modifiez pas par ailleurs.
 4. Exécutez les vérifications et la génération de l’API disponibles. Indiquez les vérifications effectuées ainsi que tout échec ou outil manquant.
 5. Soumettez une demande de fusion ciblée, accompagnée d’un titre neutre et d’une brève explication. Regroupez les corrections étroitement liées, sans changements de mise en forme superflus.
 

@@ -50,6 +50,25 @@ An external `tmdb_episode` may belong to a TMDB series other than series 456. Di
 
 TMDB identifiers are optional external identity references. They do not determine canonical record IDs, episode order, classifications, titles or release dates. Do not store TMDB season or episode sequence numbers, descriptions, artwork or ratings in these records.
 
+### Key order
+
+Source records use this top-level key order, omitting absent fields:
+
+1. `id`
+2. `overall_number` or `overall_numbers`
+3. `titles`
+4. `production_code` or `production_codes`
+5. `original_aspect_ratio`
+6. `releases` (and `release_date` or `original_air_date` where a dataset permits them)
+7. `external_ids`, then `imdb`
+8. `links`
+9. `streaming`
+10. Other dataset-specific fields, such as `amazon_listings`
+11. `sources`
+12. `legacy`
+
+The order only aids reading and review; the build sorts keys in the published API, so consumers must not rely on it. Many existing records predate this convention. Apply it to a record when that record is edited for another reason, and keep nested objects in their existing order. Do not reorder unrelated records or make order-only changes in bulk.
+
 Tracey Ullman shorts and commercials use their production code as ID. Do not assign speculative production codes. Where a verified external identifier legitimately represents a combined item, preserve the relationship without silently creating an ambiguous lookup. Consult the validator and existing combined records before altering them.
 
 The original aspect ratio for numbered episodes follows the established transition from `4:3` through `s20e09` to `16:9` from `s20e10`; Disney+ exclusives use `16:9`. Do not use a remaster's ratio to overwrite original presentation.

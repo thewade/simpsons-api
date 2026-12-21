@@ -8,7 +8,7 @@ Read [DESIGN.md](DESIGN.md), [SOURCES.md](SOURCES.md), [DECISIONS.md](DECISIONS.
 
 ## Data edits
 
-- Treat `data/` as canonical. Inspect neighbouring records and existing validators before changing anything; preserve the established structure and formatting (UTF-8, two-space indentation, final newline). Do not reformat unrelated records.
+- Treat `data/` as canonical. Inspect neighbouring records and existing validators before changing anything; preserve the established structure and formatting (UTF-8, two-space indentation, final newline). Do not reformat unrelated records. When editing a record, put its top-level keys in the order given in [DESIGN.md](DESIGN.md#key-order); never reorder records only for that purpose.
 - Keep the identity `(dataset, id)` stable. Verify identity by title, production code and/or external identifiers rather than provider numbering alone. Never silently renumber records or change the meaning of an existing ID.
 - Preserve BCP 47 language tags (`en`, `fr-CA`, `fr-FR`, etc.) and two-letter country codes. Do not collapse the French variants or infer country from language.
 - Use `YYYY-MM-DD` for known release dates. Do not invent missing values, copy placeholders into titles or present a schedule as proof of actual transmission. Keep verified undated releases if appropriate. Record credible officially announced future dates in `releases` using the same fields as historical releases. Correct inaccurate dates through normal maintenance; do not edit a record solely because a date passed.
