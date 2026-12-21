@@ -1,12 +1,13 @@
 {
   "id": "s35e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 768,
   "titles": {
     "en": "Bart's Brain",
     "fr-FR": "Le Cerveau de Bart",
-    "fr-CA": "Bart's Brain"
+    "fr-CA": "Le cerveau de Bart"
   },
   "production_code": "35ABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,7 +27,6 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 768,
   "external_ids": {
     "tvdb_episode": 10480024,
     "tmdb_episode": 5290118
@@ -94,5 +94,17 @@
       ],
       "observed_at": "2026-12-07"
     }
-  }
+  },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/STAR2/2025/2025-02.zip",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ]
 }

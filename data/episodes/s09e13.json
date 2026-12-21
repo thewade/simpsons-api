@@ -1,12 +1,13 @@
 {
   "id": "s09e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 191,
   "titles": {
     "en": "The Joy of Sect",
     "fr-FR": "Un coup de pied aux cultes",
-    "fr-CA": "Un coups de pied aux cultes"
+    "fr-CA": "Un coup de pied aux cultes"
   },
   "production_code": "5F23",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,7 +26,6 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 191,
   "external_ids": {
     "tvdb_episode": 55643,
     "tmdb_episode": 62411
@@ -100,6 +100,40 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2014_Q3_M9.csv",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    },
+    {
+      "publisher": "Wikipédia",
+      "title": "Un coup de pied aux cultes",
+      "type": "reference_database",
+      "url": "https://fr.wikipedia.org/wiki/Un_coup_de_pied_aux_cultes",
+      "accessed_at": "2026-12-20",
+      "language": "fr",
+      "supports": [
+        "Québec French title"
+      ]
+    },
+    {
+      "publisher": "Wiki Les Simpson",
+      "title": "Un coup de pied aux cultes",
+      "type": "reference_database",
+      "url": "https://simpsons.fandom.com/fr/wiki/Un_coup_de_pied_aux_cultes",
+      "accessed_at": "2026-12-20",
+      "language": "fr",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 191,

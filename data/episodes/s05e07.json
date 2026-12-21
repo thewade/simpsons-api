@@ -1,12 +1,13 @@
 {
   "id": "s05e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 88,
   "titles": {
     "en": "Bart's Inner Child",
     "fr-FR": "Bart enfant modèle",
-    "fr-CA": "Bart l'enfant modèle"
+    "fr-CA": "Bart enfant modèle"
   },
   "production_code": "1F05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,7 +26,6 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 88,
   "external_ids": {
     "tvdb_episode": 55539,
     "tmdb_episode": 62313
@@ -99,6 +99,29 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2015_Q2_M4.csv",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    },
+    {
+      "publisher": "Wiki Les Simpson",
+      "title": "Bart enfant modèle",
+      "type": "reference_database",
+      "url": "https://simpsons.fandom.com/fr/wiki/Bart_enfant_mod%C3%A8le",
+      "accessed_at": "2026-12-20",
+      "language": "fr",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 88,

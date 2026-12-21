@@ -1,12 +1,13 @@
 {
   "id": "s19e10",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 410,
   "titles": {
     "en": "E Pluribus Wiggum",
     "fr-FR": "Un pour tous, tous pour Wiggum",
-    "fr-CA": "Le comfort et l'indiffé-Ralph"
+    "fr-CA": "Le confort et l'indiffé-Ralph"
   },
   "production_code": "KABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,7 +26,6 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 410,
   "external_ids": {
     "tvdb_episode": 347441,
     "tmdb_episode": 62643
@@ -95,6 +95,29 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2018_Q1_M3.CSV",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    },
+    {
+      "publisher": "Wiki Les Simpson",
+      "title": "Un pour tous, tous pour Wiggum",
+      "type": "reference_database",
+      "url": "https://simpsons.fandom.com/fr/wiki/Un_pour_tous,_tous_pour_Wiggum",
+      "accessed_at": "2026-12-20",
+      "language": "fr",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 410,

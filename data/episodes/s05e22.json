@@ -1,12 +1,13 @@
 {
   "id": "s05e22",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 103,
   "titles": {
     "en": "Secrets of a Successful Marriage",
     "fr-FR": "Les Secrets d'un mariage réussi",
-    "fr-CA": "Les Secrets du mariage réussi"
+    "fr-CA": "Les Secrets d'un mariage réussi"
   },
   "production_code": "1F20",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,7 +27,6 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 103,
   "external_ids": {
     "tvdb_episode": 55554,
     "tmdb_episode": 62328
@@ -101,6 +101,29 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2015_Q2_M4.csv",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    },
+    {
+      "publisher": "Wiki Les Simpson",
+      "title": "Les Secrets d'un mariage réussi",
+      "type": "reference_database",
+      "url": "https://simpsons.fandom.com/fr/wiki/Les_Secrets_d'un_mariage_r%C3%A9ussi",
+      "accessed_at": "2026-12-20",
+      "language": "fr",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 103,

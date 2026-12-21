@@ -1,12 +1,13 @@
 {
   "id": "s09e23",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 201,
   "titles": {
     "en": "King of the Hill",
     "fr-FR": "L'Abominable Homer des neiges",
-    "fr-CA": "L'Abominable homme des neiges"
+    "fr-CA": "L'Abominable Homer des neiges"
   },
   "production_code": "5F16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,7 +27,6 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 201,
   "external_ids": {
     "tvdb_episode": 55653,
     "tmdb_episode": 62412
@@ -102,6 +102,29 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2014_Q3_M9.csv",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    },
+    {
+      "publisher": "Wiki Les Simpson",
+      "title": "L'Abominable Homer des neiges",
+      "type": "reference_database",
+      "url": "https://simpsons.fandom.com/fr/wiki/L'Abominable_Homer_des_neiges",
+      "accessed_at": "2026-12-20",
+      "language": "fr",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 201,

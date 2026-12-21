@@ -1,12 +1,13 @@
 {
   "id": "s22e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 474,
   "titles": {
     "en": "Moms I'd Like to Forget",
     "fr-FR": "Faux Amis",
-    "fr-CA": "Maman et ces amis passe une belle journée"
+    "fr-CA": "Je voudrais revoir les mères"
   },
   "production_code": "NABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,7 +28,6 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 474,
   "external_ids": {
     "tvdb_episode": 3286781,
     "tmdb_episode": 62697
@@ -98,6 +98,40 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "title": "Television program logs",
+      "type": "archival_record",
+      "url": "https://applications.crtc.gc.ca/OpenData/Television%20Logs/BroadcastLogs_2018_Q2_M5.CSV",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "Québec French title"
+      ]
+    },
+    {
+      "publisher": "Wikipédia",
+      "title": "Faux Amis (Les Simpson)",
+      "type": "reference_database",
+      "url": "https://fr.wikipedia.org/wiki/Faux_Amis_(Les_Simpson)",
+      "accessed_at": "2026-12-20",
+      "language": "fr",
+      "supports": [
+        "Québec French title"
+      ]
+    },
+    {
+      "publisher": "Wiki Les Simpson",
+      "title": "Faux Amis",
+      "type": "reference_database",
+      "url": "https://simpsons.fandom.com/fr/wiki/Faux_Amis",
+      "accessed_at": "2026-12-20",
+      "language": "fr",
+      "supports": [
+        "Québec French title"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 474,
