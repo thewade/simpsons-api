@@ -1,24 +1,13 @@
 {
   "id": "s01e01",
-  "sources": [
-    {
-      "publisher": "Wikidata",
-      "title": "Simpsons Roasting on an Open Fire",
-      "type": "reference_database",
-      "url": "https://www.wikidata.org/wiki/Q753507",
-      "accessed_at": "2026-12-13",
-      "supports": [
-        "TMDB episode ID"
-      ]
-    }
-  ],
-  "original_aspect_ratio": "4:3",
+  "overall_number": 1,
   "titles": {
     "en": "Simpsons Roasting on an Open Fire",
     "fr-FR": "Noël mortel",
     "fr-CA": "Homer au nez rouge"
   },
   "production_code": "7G08",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -37,7 +26,6 @@
       "network": "Super Écran"
     }
   ],
-  "overall_number": 1,
   "external_ids": {
     "tvdb_episode": 55452,
     "tmdb_episode": 62228
@@ -112,6 +100,18 @@
       "observed_at": "2026-12-07"
     }
   },
+  "sources": [
+    {
+      "publisher": "Wikidata",
+      "title": "Simpsons Roasting on an Open Fire",
+      "type": "reference_database",
+      "url": "https://www.wikidata.org/wiki/Q753507",
+      "accessed_at": "2026-12-13",
+      "supports": [
+        "TMDB episode ID"
+      ]
+    }
+  ],
   "legacy": {
     "type": "episode",
     "epnum": 1,
