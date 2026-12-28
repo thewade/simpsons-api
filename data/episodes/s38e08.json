@@ -19,8 +19,10 @@
     "tmdb_episode": 8011197,
     "wikidata": "Q142260740"
   },
+  "imdb": "tt36431510",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Curb_Your_Expectations"
+    "wikipedia": "https://en.wikipedia.org/wiki/Curb_Your_Expectations",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Curb_Your_Expectations"
   },
   "streaming": {
     "disney_plus": {

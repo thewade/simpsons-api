@@ -19,6 +19,11 @@
     "tmdb_episode": 8011199,
     "wikidata": "Q142348353"
   },
+  "imdb": "tt36431519",
+  "links": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jersey_Score",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Jersey_Score"
+  },
   "streaming": {
     "disney_plus": {
       "content_id": "d74b0e1c-fab7-4182-bac4-38c1cddbe977",

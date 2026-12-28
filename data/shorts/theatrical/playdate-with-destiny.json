@@ -22,8 +22,10 @@
     "tmdb_movie": 673595,
     "wikidata": "Q86600384"
   },
+  "imdb": "tt11898442",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Playdate_with_Destiny"
+    "wikipedia": "https://en.wikipedia.org/wiki/Playdate_with_Destiny",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Rendez-vous_avec_le_destin_(court_m%C3%A9trage)"
   },
   "streaming": {
     "disney_plus": {

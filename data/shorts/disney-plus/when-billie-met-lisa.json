@@ -17,8 +17,10 @@
     "tmdb_movie": 962659,
     "wikidata": "Q111696865"
   },
+  "imdb": "tt19696852",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/When_Billie_Met_Lisa"
+    "wikipedia": "https://en.wikipedia.org/wiki/When_Billie_Met_Lisa",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Quand_Billie_a_rencontr%C3%A9_Lisa"
   },
   "streaming": {
     "disney_plus": {

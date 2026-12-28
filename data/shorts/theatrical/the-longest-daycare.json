@@ -22,8 +22,10 @@
     "tmdb_movie": 116440,
     "wikidata": "Q255309"
   },
+  "imdb": "tt2175842",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Longest_Daycare"
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Longest_Daycare",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Dure_journ%C3%A9e_pour_Maggie"
   },
   "streaming": {
     "disney_plus": {

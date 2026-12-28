@@ -20,8 +20,10 @@
     "tmdb_episode": 7530182,
     "wikidata": "Q141593093"
   },
+  "imdb": "tt36414313",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Children%27s_Book_Job"
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Children%27s_Book_Job",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/The_Children's_Book_Job"
   },
   "streaming": {
     "disney_plus": {

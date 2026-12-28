@@ -24,8 +24,10 @@
     "tmdb_movie": 877183,
     "wikidata": "Q109554764"
   },
+  "imdb": "tt15829632",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Plusaversary"
+    "wikipedia": "https://en.wikipedia.org/wiki/Plusaversary",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_Plusanniversary_des_Simpson"
   },
   "streaming": {
     "disney_plus": {

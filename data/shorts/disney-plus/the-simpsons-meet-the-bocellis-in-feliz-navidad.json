@@ -17,8 +17,10 @@
     "tmdb_movie": 1058732,
     "wikidata": "Q115626792"
   },
+  "imdb": "tt24082346",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_Meet_the_Bocellis_in_%22Feliz_Navidad%22"
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_Meet_the_Bocellis_in_%22Feliz_Navidad%22",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson_rencontrent_la_famille_Bocelli_dans_Feliz_Navidad"
   },
   "streaming": {
     "disney_plus": {

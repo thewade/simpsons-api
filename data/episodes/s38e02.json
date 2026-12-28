@@ -20,8 +20,10 @@
     "tmdb_episode": 7797727,
     "wikidata": "Q141645600"
   },
+  "imdb": "tt36431517",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Diary_of_a_Chimpy_Kid"
+    "wikipedia": "https://en.wikipedia.org/wiki/Diary_of_a_Chimpy_Kid",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Diary_of_a_Chimpy_Kid"
   },
   "streaming": {
     "disney_plus": {

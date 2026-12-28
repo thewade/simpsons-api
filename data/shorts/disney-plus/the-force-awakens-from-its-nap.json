@@ -24,8 +24,10 @@
     "tmdb_movie": 825597,
     "wikidata": "Q106715313"
   },
+  "imdb": "tt14573402",
   "links": {
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Force_Awakens_from_Its_Nap"
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Force_Awakens_from_Its_Nap",
+    "wikipedia_fr": "https://fr.wikipedia.org/wiki/Le_R%C3%A9veil_de_la_Force_apr%C3%A8s_la_sieste"
   },
   "streaming": {
     "disney_plus": {
