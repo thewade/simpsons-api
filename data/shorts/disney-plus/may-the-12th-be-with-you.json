@@ -13,7 +13,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 10485584,
-    "tmdb_movie": 1284004
+    "tmdb_movie": 1284004,
+    "wikidata": "Q126020836"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/May_the_12th_Be_with_You"

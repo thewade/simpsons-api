@@ -4,12 +4,25 @@
     "en": "Season Seventeen"
   },
   "external_ids": {
-    "tvdb_season": 2735
+    "tvdb_season": 2735,
+    "wikidata": "Q1399629"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_17",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_17_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B00MC4AJEY",
+      "asin": "B00MC4AJEY",
+      "format": "dvd"
+    },
+    {
+      "url": "https://www.amazon.ca/dp/B00MC4AIIG",
+      "asin": "B00MC4AIIG",
+      "format": "blu_ray"
+    }
+  ],
   "legacy": {
     "row_id": 17,
     "season_code": "17",
@@ -24,17 +37,5 @@
       "https://www.amazon.ca/dp/B00MC4AIIG",
       "B00MC4AIIG"
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B00MC4AJEY",
-      "asin": "B00MC4AJEY",
-      "format": "dvd"
-    },
-    {
-      "url": "https://www.amazon.ca/dp/B00MC4AIIG",
-      "asin": "B00MC4AIIG",
-      "format": "blu_ray"
-    }
-  ]
+  }
 }

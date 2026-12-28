@@ -4,12 +4,20 @@
     "en": "Season Eight"
   },
   "external_ids": {
-    "tvdb_season": 2742
+    "tvdb_season": 2742,
+    "wikidata": "Q1670733"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_8",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_8_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9COR4",
+      "asin": "B007H9COR4",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 8,
     "season_code": "8",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9COR4",
-      "asin": "B007H9COR4",
-      "format": "dvd"
-    }
-  ]
+  }
 }

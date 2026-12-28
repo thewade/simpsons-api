@@ -4,12 +4,20 @@
     "en": "Season Four"
   },
   "external_ids": {
-    "tvdb_season": 2738
+    "tvdb_season": 2738,
+    "wikidata": "Q1670665"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_4",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_4_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9COFQ",
+      "asin": "B007H9COFQ",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 4,
     "season_code": "4",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9COFQ",
-      "asin": "B007H9COFQ",
-      "format": "dvd"
-    }
-  ]
+  }
 }

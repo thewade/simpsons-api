@@ -4,12 +4,25 @@
     "en": "Season Thirteen"
   },
   "external_ids": {
-    "tvdb_season": 2731
+    "tvdb_season": 2731,
+    "wikidata": "Q1574811"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_13",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_13_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B003LXBTC6",
+      "asin": "B003LXBTC6",
+      "format": "dvd"
+    },
+    {
+      "url": "https://www.amazon.ca/dp/B003LXBTBW",
+      "asin": "B003LXBTBW",
+      "format": "blu_ray"
+    }
+  ],
   "legacy": {
     "row_id": 13,
     "season_code": "13",
@@ -24,17 +37,5 @@
       "https://www.amazon.ca/dp/B003LXBTBW",
       "B003LXBTBW"
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B003LXBTC6",
-      "asin": "B003LXBTC6",
-      "format": "dvd"
-    },
-    {
-      "url": "https://www.amazon.ca/dp/B003LXBTBW",
-      "asin": "B003LXBTBW",
-      "format": "blu_ray"
-    }
-  ]
+  }
 }

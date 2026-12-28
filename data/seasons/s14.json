@@ -4,12 +4,25 @@
     "en": "Season Fourteen"
   },
   "external_ids": {
-    "tvdb_season": 2732
+    "tvdb_season": 2732,
+    "wikidata": "Q977020"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_14",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_14_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B005SOH7QS",
+      "asin": "B005SOH7QS",
+      "format": "dvd"
+    },
+    {
+      "url": "https://www.amazon.ca/dp/B005SOH7MW",
+      "asin": "B005SOH7MW",
+      "format": "blu_ray"
+    }
+  ],
   "legacy": {
     "row_id": 14,
     "season_code": "14",
@@ -24,17 +37,5 @@
       "https://www.amazon.ca/dp/B005SOH7MW",
       "B005SOH7MW"
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B005SOH7QS",
-      "asin": "B005SOH7QS",
-      "format": "dvd"
-    },
-    {
-      "url": "https://www.amazon.ca/dp/B005SOH7MW",
-      "asin": "B005SOH7MW",
-      "format": "blu_ray"
-    }
-  ]
+  }
 }

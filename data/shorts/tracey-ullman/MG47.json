@@ -14,7 +14,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 4350217,
-    "tmdb_episode": 62200
+    "tmdb_episode": 62200,
+    "wikidata": "Q110407850"
   },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/Family_Therapy"

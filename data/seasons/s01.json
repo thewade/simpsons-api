@@ -4,12 +4,20 @@
     "en": "Season One"
   },
   "external_ids": {
-    "tvdb_season": 2727
+    "tvdb_season": 2727,
+    "wikidata": "Q461483"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_1",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_1_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9CO7O",
+      "asin": "B007H9CO7O",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 1,
     "season_code": "1",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9CO7O",
-      "asin": "B007H9CO7O",
-      "format": "dvd"
-    }
-  ]
+  }
 }

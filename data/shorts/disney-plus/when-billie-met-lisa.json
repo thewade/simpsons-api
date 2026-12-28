@@ -14,7 +14,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 9129573,
-    "tmdb_movie": 962659
+    "tmdb_movie": 962659,
+    "wikidata": "Q111696865"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/When_Billie_Met_Lisa"

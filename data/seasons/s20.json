@@ -4,12 +4,20 @@
     "en": "Season Twenty"
   },
   "external_ids": {
-    "tvdb_season": 35484
+    "tvdb_season": 35484,
+    "wikidata": "Q1508370"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_20",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_20_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B002V0B0O2",
+      "asin": "B002V0B0O2",
+      "format": "blu_ray"
+    }
+  ],
   "legacy": {
     "row_id": 21,
     "season_code": "20",
@@ -24,12 +32,5 @@
       "https://www.amazon.ca/dp/B002V0B0O2",
       "B002V0B0O2"
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B002V0B0O2",
-      "asin": "B002V0B0O2",
-      "format": "blu_ray"
-    }
-  ]
+  }
 }

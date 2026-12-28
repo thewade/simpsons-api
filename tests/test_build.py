@@ -49,9 +49,10 @@ class ApiBuildTests(unittest.TestCase):
             datasets[dataset] = records
         self.assertEqual(count, sum(map(len, datasets.values())))
         self.assertEqual(datasets["movies"]["movie-2007"]["external_ids"],
-                         {"tvdb_episode": 355231, "tvdb_movie": 795, "tmdb_movie": 35})
+                         {"tvdb_episode": 355231, "tvdb_movie": 795, "tmdb_movie": 35,
+                          "wikidata": "Q182254"})
         self.assertEqual(datasets["movies"]["movie-2027"]["external_ids"],
-                         {"tmdb_movie": 1554353})
+                         {"tmdb_movie": 1554353, "wikidata": "Q136401922"})
         self.assertEqual(datasets["episodes"]["s01e01"]["external_ids"]["tmdb_episode"], 62228)
         self.assertEqual(datasets["episodes"]["s04e09"]["external_ids"]["wikidata"], "Q277882")
         self.assertEqual(datasets["episodes"]["sdpe01"]["external_ids"]["tmdb_movie"], 1399914)

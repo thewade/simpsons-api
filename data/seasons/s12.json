@@ -4,12 +4,20 @@
     "en": "Season Twelve"
   },
   "external_ids": {
-    "tvdb_season": 2730
+    "tvdb_season": 2730,
+    "wikidata": "Q1575630"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_12",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_12_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B002BWIRVY",
+      "asin": "B002BWIRVY",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 12,
     "season_code": "12",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B002BWIRVY",
-      "asin": "B002BWIRVY",
-      "format": "dvd"
-    }
-  ]
+  }
 }

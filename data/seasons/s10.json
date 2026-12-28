@@ -4,12 +4,20 @@
     "en": "Season Ten"
   },
   "external_ids": {
-    "tvdb_season": 2728
+    "tvdb_season": 2728,
+    "wikidata": "Q1670754"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_10",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_10_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9CO7Y",
+      "asin": "B007H9CO7Y",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 10,
     "season_code": "10",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9CO7Y",
-      "asin": "B007H9CO7Y",
-      "format": "dvd"
-    }
-  ]
+  }
 }

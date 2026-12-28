@@ -5,7 +5,6 @@
     "fr-FR": "Les Simpson, le film",
     "fr-CA": "Les Simpson, le film"
   },
-  "release_date": "2007-07-27",
   "releases": [
     {
       "language": "en",
@@ -32,41 +31,18 @@
       "network": "Theatrical"
     }
   ],
+  "release_date": "2007-07-27",
   "external_ids": {
     "tvdb_episode": 355231,
     "tvdb_movie": 795,
-    "tmdb_movie": 35
+    "tmdb_movie": 35,
+    "wikidata": "Q182254"
   },
   "links": {
     "tvdb_movie": "https://thetvdb.com/movies/the-simpsons-movie",
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_Movie",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Les_Simpson,_le_film"
   },
-  "sources": [
-    {
-      "publisher": "Wikidata",
-      "title": "The Simpsons Movie",
-      "type": "reference_database",
-      "url": "https://www.wikidata.org/wiki/Q65280379",
-      "accessed_at": "2026-12-13",
-      "supports": [
-        "TMDB movie ID",
-        "TVDB movie ID"
-      ]
-    }
-  ],
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B000WOQKAS",
-      "asin": "B000WOQKAS",
-      "format": "dvd"
-    },
-    {
-      "url": "https://www.amazon.ca/dp/B000WOQKCG",
-      "asin": "B000WOQKCG",
-      "format": "blu_ray"
-    }
-  ],
   "streaming": {
     "disney_plus": {
       "content_id": "21cdf36d-d3ba-49f6-9dc6-b9d4e2a8be85",
@@ -140,6 +116,31 @@
       "observed_at": "2026-12-07"
     }
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B000WOQKAS",
+      "asin": "B000WOQKAS",
+      "format": "dvd"
+    },
+    {
+      "url": "https://www.amazon.ca/dp/B000WOQKCG",
+      "asin": "B000WOQKCG",
+      "format": "blu_ray"
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "Wikidata",
+      "title": "The Simpsons Movie",
+      "type": "reference_database",
+      "url": "https://www.wikidata.org/wiki/Q65280379",
+      "accessed_at": "2026-12-13",
+      "supports": [
+        "TMDB movie ID",
+        "TVDB movie ID"
+      ]
+    }
+  ],
   "legacy": {
     "episode_row": {
       "type": "movie",

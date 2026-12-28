@@ -21,7 +21,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 8543756,
-    "tmdb_movie": 846214
+    "tmdb_movie": 846214,
+    "wikidata": "Q107387904"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Good,_the_Bart,_and_the_Loki"

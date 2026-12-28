@@ -14,7 +14,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 4350203,
-    "tmdb_episode": 62186
+    "tmdb_episode": 62186,
+    "wikidata": "Q110407838"
   },
   "links": {
     "simpsonswiki": "https://simpsonswiki.com/wiki/The_Shell_Game"

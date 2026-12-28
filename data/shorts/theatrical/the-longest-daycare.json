@@ -19,7 +19,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 4531854,
-    "tmdb_movie": 116440
+    "tmdb_movie": 116440,
+    "wikidata": "Q255309"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Longest_Daycare"

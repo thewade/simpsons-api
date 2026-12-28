@@ -4,12 +4,20 @@
     "en": "Season Eleven"
   },
   "external_ids": {
-    "tvdb_season": 2729
+    "tvdb_season": 2729,
+    "wikidata": "Q1670788"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_11",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_11_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B001DHE9EC",
+      "asin": "B001DHE9EC",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 11,
     "season_code": "11",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B001DHE9EC",
-      "asin": "B001DHE9EC",
-      "format": "dvd"
-    }
-  ]
+  }
 }

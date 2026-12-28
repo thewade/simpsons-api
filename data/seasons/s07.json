@@ -4,12 +4,20 @@
     "en": "Season Seven"
   },
   "external_ids": {
-    "tvdb_season": 2741
+    "tvdb_season": 2741,
+    "wikidata": "Q1670724"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_7",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_7_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9CORO",
+      "asin": "B007H9CORO",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 7,
     "season_code": "7",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9CORO",
-      "asin": "B007H9CORO",
-      "format": "dvd"
-    }
-  ]
+  }
 }

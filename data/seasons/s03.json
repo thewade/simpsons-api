@@ -4,12 +4,20 @@
     "en": "Season Three"
   },
   "external_ids": {
-    "tvdb_season": 2737
+    "tvdb_season": 2737,
+    "wikidata": "Q1341352"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_3",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_3_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9COG0",
+      "asin": "B007H9COG0",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 3,
     "season_code": "3",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9COG0",
-      "asin": "B007H9COG0",
-      "format": "dvd"
-    }
-  ]
+  }
 }

@@ -4,12 +4,20 @@
     "en": "Season Two"
   },
   "external_ids": {
-    "tvdb_season": 2736
+    "tvdb_season": 2736,
+    "wikidata": "Q1274105"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_2",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_2_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9COGA",
+      "asin": "B007H9COGA",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 2,
     "season_code": "2",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9COGA",
-      "asin": "B007H9COGA",
-      "format": "dvd"
-    }
-  ]
+  }
 }

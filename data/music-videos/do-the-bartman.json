@@ -3,7 +3,6 @@
   "titles": {
     "en": "Do the Bartman"
   },
-  "imdb": "tt1889386",
   "releases": [
     {
       "language": "en",
@@ -12,6 +11,10 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "wikidata": "Q26157345"
+  },
+  "imdb": "tt1889386",
   "sources": [
     {
       "publisher": "Billboard",

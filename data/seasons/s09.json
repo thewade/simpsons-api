@@ -4,12 +4,20 @@
     "en": "Season Nine"
   },
   "external_ids": {
-    "tvdb_season": 2743
+    "tvdb_season": 2743,
+    "wikidata": "Q1670746"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_9",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_9_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9COS8",
+      "asin": "B007H9COS8",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 9,
     "season_code": "9",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9COS8",
-      "asin": "B007H9COS8",
-      "format": "dvd"
-    }
-  ]
+  }
 }

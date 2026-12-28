@@ -4,12 +4,25 @@
     "en": "Season Sixteen"
   },
   "external_ids": {
-    "tvdb_season": 2734
+    "tvdb_season": 2734,
+    "wikidata": "Q461485"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_16",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_16_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B00F9VOAKQ",
+      "asin": "B00F9VOAKQ",
+      "format": "dvd"
+    },
+    {
+      "url": "https://www.amazon.ca/dp/B00F9VO9UW",
+      "asin": "B00F9VO9UW",
+      "format": "blu_ray"
+    }
+  ],
   "legacy": {
     "row_id": 16,
     "season_code": "16",
@@ -24,17 +37,5 @@
       "https://www.amazon.ca/dp/B00F9VO9UW",
       "B00F9VO9UW"
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B00F9VOAKQ",
-      "asin": "B00F9VOAKQ",
-      "format": "dvd"
-    },
-    {
-      "url": "https://www.amazon.ca/dp/B00F9VO9UW",
-      "asin": "B00F9VO9UW",
-      "format": "blu_ray"
-    }
-  ]
+  }
 }

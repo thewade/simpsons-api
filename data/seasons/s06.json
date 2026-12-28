@@ -4,12 +4,20 @@
     "en": "Season Six"
   },
   "external_ids": {
-    "tvdb_season": 2740
+    "tvdb_season": 2740,
+    "wikidata": "Q1670715"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Simpsons_season_6",
     "wikipedia_fr": "https://fr.wikipedia.org/wiki/Saison_6_des_Simpson"
   },
+  "amazon_listings": [
+    {
+      "url": "https://www.amazon.ca/dp/B007H9COGK",
+      "asin": "B007H9COGK",
+      "format": "dvd"
+    }
+  ],
   "legacy": {
     "row_id": 6,
     "season_code": "6",
@@ -24,12 +32,5 @@
       "",
       ""
     ]
-  },
-  "amazon_listings": [
-    {
-      "url": "https://www.amazon.ca/dp/B007H9COGK",
-      "asin": "B007H9COGK",
-      "format": "dvd"
-    }
-  ]
+  }
 }
