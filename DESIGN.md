@@ -36,17 +36,18 @@ Keep identifiers stable across title changes, rescheduling and provider renumber
 | `production_codes` | Multiple production parts of a single combined record |
 | `overall_number` / `overall_numbers` | Series numbering, where established |
 | `original_aspect_ratio` | Original presentation format, not platform playback format |
-| `external_ids` | Typed TVDB and TMDB IDs stored as positive integers, and the Wikidata item ID stored as a string |
-| `imdb` | IMDb ID stored as a string |
+| `external_ids` | Typed TVDB and TMDB IDs stored as positive integers, and the IMDb and Wikidata IDs stored as strings |
 | `releases` | Known premieres and officially scheduled territorial releases |
 | `links` | First-class external reference records, or explicitly checked absence |
 | `sources` | Optional supporting publications and archival citations |
 | `streaming` | Provider-specific observations |
 | `category` | Build-generated shorts subtype or promotion campaign |
 
-`external_ids` accepts `tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode`, `tmdb_movie` and `wikidata`. Use the external database's record type, which may differ from this project's dataset. The 2007 film, for example, has both a TVDB episode entry and a TVDB movie entry. Omit unknown IDs. Provider lookup files (`tvdb.json`, `tmdb.json`) keep decimal-string keys for JSON compatibility and point to the canonical dataset and ID.
+`external_ids` accepts `imdb`, `tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode`, `tmdb_movie` and `wikidata`. Use the external database's record type, which may differ from this project's dataset. The 2007 film, for example, has both a TVDB episode entry and a TVDB movie entry. Omit unknown IDs. Provider lookup files (`tvdb.json`, `tmdb.json`) keep decimal-string keys for JSON compatibility and point to the canonical dataset and ID.
 
 An external `tmdb_episode` may belong to a TMDB series other than series 456. Disney+ shorts catalogued by TMDB as movies use `tmdb_movie`, even when this project groups them with shorts, specials or Disney+ exclusive episodes. These identifiers never imply a change to the local classification.
+
+`imdb` is the title ID, such as `"tt0348034"`, not a URL; its page is `https://www.imdb.com/title/` followed by the ID. The `imdb.json` lookup uses the title ID as its key.
 
 `wikidata` is the item ID, such as `"Q277882"`, not a URL; its page is `https://www.wikidata.org/wiki/` followed by the ID. Each item belongs to one record. Parts of a two-part episode use the item for that part, and a combined record uses the combined item. The `wikidata.json` lookup uses the item ID as its key.
 
@@ -62,7 +63,7 @@ Source records use this top-level key order, omitting absent fields:
 4. `production_code` or `production_codes`
 5. `original_aspect_ratio`
 6. `releases` (and `release_date` or `original_air_date` where a dataset permits them)
-7. `external_ids`, then `imdb`
+7. `external_ids`, with `imdb` first when present
 8. `links`
 9. `streaming`
 10. Other dataset-specific fields, such as `amazon_listings`

@@ -33,6 +33,8 @@ TVDB and TMDB identifiers now reside in `external_ids` under type-specific keys.
 
 Wikidata item IDs are stored as strings in `external_ids.wikidata`. The `links.wikidata` key, which no published record used, is no longer supported.
 
+IMDb title IDs moved from the top-level `imdb` field to `external_ids.imdb` on 2026-12-28, so that every external database ID is in one place. This is a breaking change within v2: the top-level field is no longer published. The `imdb.json` lookup is unchanged.
+
 Numbered television episodes follow the project's aired-order convention. Streaming platforms and external databases may group, omit, combine or reorder episodes. Keep platform numbering within provider metadata and external identifiers in their own fields. Do not renumber canonical episodes merely to match a platform.
 
 ## Full-length Disney+ exclusives and season 36

@@ -50,11 +50,12 @@ class ApiBuildTests(unittest.TestCase):
         self.assertEqual(count, sum(map(len, datasets.values())))
         self.assertEqual(datasets["movies"]["movie-2007"]["external_ids"],
                          {"tvdb_episode": 355231, "tvdb_movie": 795, "tmdb_movie": 35,
-                          "wikidata": "Q182254"})
+                          "wikidata": "Q182254", "imdb": "tt0462538"})
         self.assertEqual(datasets["movies"]["movie-2027"]["external_ids"],
-                         {"tmdb_movie": 1554353, "wikidata": "Q136401922"})
+                         {"tmdb_movie": 1554353, "wikidata": "Q136401922", "imdb": "tt38561132"})
         self.assertEqual(datasets["episodes"]["s01e01"]["external_ids"]["tmdb_episode"], 62228)
         self.assertEqual(datasets["episodes"]["s04e09"]["external_ids"]["wikidata"], "Q277882")
+        self.assertEqual(datasets["music-videos"]["deep-deep-trouble"]["external_ids"]["imdb"], "tt6143884")
         self.assertEqual(datasets["episodes"]["sdpe01"]["external_ids"]["tmdb_movie"], 1399914)
         self.assertEqual(datasets["specials"]["the-simpsons-yule-log"]["external_ids"]["tmdb_movie"], 1603284)
         for short_id, episode_id in {
@@ -88,7 +89,6 @@ class ApiBuildTests(unittest.TestCase):
                     values = (record.get("production_codes", []) +
                               ([record["production_code"]] if "production_code" in record else [])
                               if scheme == "production" else
-                              [record.get("imdb")] if scheme == "imdb" else
                               [str(value) for key, value in record.get("external_ids", {}).items()
                                if key == scheme or key.startswith(scheme + "_")])
                     for value in filter(None, values):
@@ -119,7 +119,8 @@ class ApiBuildTests(unittest.TestCase):
             }),
             ("episodes", {
                 "id": "s01e01", "titles": {"en": "First"}, "production_code": "CODE-A",
-                "external_ids": {"tvdb_episode": 123, "tmdb_episode": 456, "wikidata": "Q886"}, "imdb": "IM-1",
+                "external_ids": {"tvdb_episode": 123, "tmdb_episode": 456, "wikidata": "Q886",
+                                 "imdb": "tt0000001"},
                 "sources": [{"publisher": "Example Gazette", "title": "First announced",
                              "type": "news_article", "url": "https://example.org/first",
                              "accessed_at": "2026-12-13", "published_at": "2025-05",
@@ -150,7 +151,7 @@ class ApiBuildTests(unittest.TestCase):
                          {"dataset": "episodes", "id": "sdpe01"})
         self.assertEqual(production["SYN-1"],
                          {"dataset": "shorts", "id": "SYN-1"})
-        for scheme, key in (("tvdb", "123"), ("tmdb", "456"), ("imdb", "IM-1"),
+        for scheme, key in (("tvdb", "123"), ("tmdb", "456"), ("imdb", "tt0000001"),
                             ("wikidata", "Q886")):
             self.assertEqual(json.loads((out / f"{scheme}.json").read_text(encoding="utf-8"))[key],
                              {"dataset": "episodes", "id": "s01e01"})
@@ -165,8 +166,8 @@ class ApiBuildTests(unittest.TestCase):
                               ("tmdb", "tmdb_episode"), ("wikidata", "wikidata"),
                               ("imdb", "imdb")):
             with self.subTest(scheme=scheme):
-                duplicate = ({field: "SAME"} if scheme in ("production", "imdb") else
-                             {"external_ids": {field: "Q999" if field == "wikidata" else 999}})
+                duplicate = ({field: "SAME"} if scheme == "production" else
+                             {"external_ids": {field: {"imdb": "tt9999999", "wikidata": "Q999"}.get(field, 999)}})
                 source = self.source([
                     ("episodes", {"id": "s01e01", "titles": {"en": "A"}, **duplicate}),
                     ("episodes", {"id": "s01e02", "titles": {"en": "B"}, **duplicate}),
@@ -227,10 +228,14 @@ class ApiBuildTests(unittest.TestCase):
             ({**base, "external_ids": {"tmdb_episode": True}}, "episodes", None, "positive integer"),
             ({**base, "external_ids": {"tmdb_episode": 0}}, "episodes", None, "positive integer"),
             ({**base, "external_ids": {"tmdb": 123}}, "episodes", None, "unsupported external_ids"),
-            ({**base, "external_ids": {"wikidata": 886}}, "episodes", None, "item ID"),
-            ({**base, "external_ids": {"wikidata": "886"}}, "episodes", None, "item ID"),
+            ({**base, "external_ids": {"wikidata": 886}}, "episodes", None, "such as Q886"),
+            ({**base, "external_ids": {"wikidata": "886"}}, "episodes", None, "such as Q886"),
             ({**base, "external_ids": {"wikidata": "https://www.wikidata.org/wiki/Q886"}},
-             "episodes", None, "item ID"),
+             "episodes", None, "such as Q886"),
+            ({**base, "external_ids": {"imdb": 348034}}, "episodes", None, "such as tt"),
+            ({**base, "external_ids": {"imdb": "https://www.imdb.com/title/tt0348034/"}},
+             "episodes", None, "such as tt"),
+            ({**base, "imdb": "tt0348034"}, "episodes", None, "move imdb"),
             ({**base, "tvdb": "123"}, "episodes", None, "move tvdb"),
             ({"id": "SYN-1", "titles": {"en": "Short"}}, "shorts/tracey-ullman", None,
              "production_code"),

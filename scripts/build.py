@@ -33,9 +33,11 @@ SOURCE_CATEGORIES = {
 }
 API_VERSION = 2
 SCHEMES = ("production", "tvdb", "tmdb", "imdb", "wikidata")
-EXTERNAL_ID_KEYS = {"tvdb_episode", "tvdb_season", "tvdb_movie",
+EXTERNAL_ID_KEYS = {"imdb", "tvdb_episode", "tvdb_season", "tvdb_movie",
                     "tmdb_episode", "tmdb_movie", "wikidata"}
-WIKIDATA_ID = re.compile(r"^Q[1-9][0-9]*$")
+# IDs stored as strings, with an example for error messages; all others are integers.
+STRING_IDS = {"imdb": (re.compile(r"^tt[0-9]{7,}$"), "tt0348034"),
+              "wikidata": (re.compile(r"^Q[1-9][0-9]*$"), "Q886")}
 # Pragmatic subset of BCP 47: common language, script, region and variant tags.
 LANG_TAG = re.compile(r"^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?(?:-[a-zA-Z0-9]{4,8})*$")
 EPISODE_ID = re.compile(r"^s[0-9]{2,}e[0-9]{2,}$")
@@ -165,11 +167,13 @@ def parse_record(path, dataset, as_of=None):
     for lang, title in titles.items():
         if not LANG_TAG.fullmatch(lang) or not isinstance(title, str) or not title.strip():
             raise ValidationError(f"{path}: invalid language tag/title {lang!r}")
-    for field in ("production_code", "imdb"):
-        if field in record and (not isinstance(record[field], str) or not record[field].strip()):
-            raise ValidationError(f"{path}: {field} must be a nonempty string when present")
+    if "production_code" in record and (not isinstance(record["production_code"], str)
+                                        or not record["production_code"].strip()):
+        raise ValidationError(f"{path}: production_code must be a nonempty string when present")
     if "tvdb" in record or "tmdb" in record:
         raise ValidationError(f"{path}: move tvdb and tmdb IDs into external_ids with a type-specific key")
+    if "imdb" in record:
+        raise ValidationError(f"{path}: move imdb into external_ids")
     if "external_ids" in record:
         external_ids = record["external_ids"]
         if not isinstance(external_ids, dict) or not external_ids:
@@ -177,9 +181,10 @@ def parse_record(path, dataset, as_of=None):
         if set(external_ids) - EXTERNAL_ID_KEYS:
             raise ValidationError(f"{path}: unsupported external_ids keys: {sorted(set(external_ids) - EXTERNAL_ID_KEYS)}")
         for key, value in external_ids.items():
-            if key == "wikidata":
-                if not isinstance(value, str) or not WIKIDATA_ID.fullmatch(value):
-                    raise ValidationError(f"{path}: external_ids.wikidata must be an item ID such as Q886")
+            if key in STRING_IDS:
+                pattern, example = STRING_IDS[key]
+                if not isinstance(value, str) or not pattern.fullmatch(value):
+                    raise ValidationError(f"{path}: external_ids.{key} must be an ID such as {example}")
                 continue
             if type(value) is not int or value <= 0:
                 raise ValidationError(f"{path}: external_ids.{key} must be a positive integer")
@@ -364,8 +369,6 @@ def collect(source, as_of=None):
                     values = record.get("production_codes", [])
                     if "production_code" in record:
                         values = [record["production_code"]]
-                elif scheme == "imdb":
-                    values = [record["imdb"]] if "imdb" in record else []
                 else:
                     values = [str(value) for key, value in record.get("external_ids", {}).items()
                               if key == scheme or key.startswith(scheme + "_")]
@@ -441,9 +444,9 @@ def openapi_document():
             },
             "ExternalIds": {
                 "type": "object", "minProperties": 1,
-                "description": "External database IDs. TVDB and TMDB values are positive integers; wikidata is an item ID string.",
-                "properties": {key: {"type": "string", "pattern": WIKIDATA_ID.pattern}
-                               if key == "wikidata" else {"type": "integer", "minimum": 1}
+                "description": "External database IDs. TVDB and TMDB values are positive integers; imdb and wikidata are ID strings.",
+                "properties": {key: {"type": "string", "pattern": STRING_IDS[key][0].pattern}
+                               if key in STRING_IDS else {"type": "integer", "minimum": 1}
                                for key in sorted(EXTERNAL_ID_KEYS)},
                 "additionalProperties": False,
             },

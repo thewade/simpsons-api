@@ -3,7 +3,6 @@
   "titles": {
     "en": "Deep, Deep Trouble"
   },
-  "imdb": "tt6143884",
   "releases": [
     {
       "language": "en",
@@ -12,6 +11,9 @@
       "network": "FOX"
     }
   ],
+  "external_ids": {
+    "imdb": "tt6143884"
+  },
   "sources": [
     {
       "publisher": "Radio & Records",

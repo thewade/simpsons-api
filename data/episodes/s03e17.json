@@ -27,11 +27,11 @@
     }
   ],
   "external_ids": {
+    "imdb": "tt0701114",
     "tvdb_episode": 55503,
     "tmdb_episode": 62284,
     "wikidata": "Q2662792"
   },
-  "imdb": "tt0701114",
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F13.html",
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_at_the_Bat",
