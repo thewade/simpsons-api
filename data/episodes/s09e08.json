@@ -1,12 +1,13 @@
 {
   "id": "s09e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 186,
   "titles": {
     "en": "Lisa the Skeptic",
     "fr-FR": "Les Ailes du délire",
     "fr-CA": "Les ailes du délire"
   },
   "production_code": "5F05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 186,
   "external_ids": {
     "tvdb_episode": 55638,
-    "tmdb_episode": 62422
+    "tmdb_episode": 62422,
+    "wikidata": "Q2984201"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F05.html",

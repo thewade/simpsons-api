@@ -1,12 +1,13 @@
 {
   "id": "s11e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 234,
   "titles": {
     "en": "Take My Wife, Sleaze",
     "fr-FR": "Homer et sa bande",
     "fr-CA": "Vieux Motard que jamais"
   },
   "production_code": "BABF05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 234,
   "external_ids": {
     "tvdb_episode": 55686,
-    "tmdb_episode": 62461
+    "tmdb_episode": 62461,
+    "wikidata": "Q2600727"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1553917.001/homer-et-sa-bande-take-my-wife-slize",

@@ -1,12 +1,13 @@
 {
   "id": "s06e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 110,
   "titles": {
     "en": "Bart's Girlfriend",
     "fr-FR": "La Petite Amie de Bart",
     "fr-CA": "La petite amie de Bart"
   },
   "production_code": "2F04",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 110,
   "external_ids": {
     "tvdb_episode": 55561,
-    "tmdb_episode": 62331
+    "tmdb_episode": 62331,
+    "wikidata": "Q3211498"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_139563.001/la-petite-amie-de-bart",

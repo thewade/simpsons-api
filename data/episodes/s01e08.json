@@ -1,12 +1,13 @@
 {
   "id": "s01e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 8,
   "titles": {
     "en": "The Telltale Head",
     "fr-FR": "Bart a perdu la tête",
     "fr-CA": "Bart, chasseur de tête"
   },
   "production_code": "7G07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Super Écran"
     }
   ],
-  "overall_number": 8,
   "external_ids": {
     "tvdb_episode": 55459,
-    "tmdb_episode": 62229
+    "tmdb_episode": 62229,
+    "wikidata": "Q2344846"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G07.html",

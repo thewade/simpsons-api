@@ -1,12 +1,13 @@
 {
   "id": "s29e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 628,
   "titles": {
     "en": "Haw-Haw Land",
     "fr-FR": "Ha-Ha Land",
     "fr-CA": "Ha-Ha Land"
   },
   "production_code": "XABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 628,
   "external_ids": {
     "tvdb_episode": 6420936,
-    "tmdb_episode": 1406765
+    "tmdb_episode": 1406765,
+    "wikidata": "Q47106445"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Haw-Haw_Land",

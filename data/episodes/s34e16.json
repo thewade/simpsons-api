@@ -1,12 +1,13 @@
 {
   "id": "s34e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 744,
   "titles": {
     "en": "Hostile Kirk Place",
     "fr-FR": "Kirk la Menace",
     "fr-CA": "Le Kirk a ses raisons"
   },
   "production_code": "OABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 744,
   "external_ids": {
     "tvdb_episode": 9624912,
-    "tmdb_episode": 4166364
+    "tmdb_episode": 4166364,
+    "wikidata": "Q117112796"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Hostile_Kirk_Place",

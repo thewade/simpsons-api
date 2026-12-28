@@ -1,12 +1,13 @@
 {
   "id": "s14e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 305,
   "titles": {
     "en": "Mr. Spritz Goes to Washington",
     "fr-FR": "Le Député Krusty",
     "fr-CA": "À hauteur de clown"
   },
   "production_code": "EABF09",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 305,
   "external_ids": {
     "tvdb_episode": 55757,
-    "tmdb_episode": 62521
+    "tmdb_episode": 62521,
+    "wikidata": "Q3222569"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2467883.001/le-depute-krusty",

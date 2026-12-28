@@ -1,12 +1,13 @@
 {
   "id": "s13e12",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 281,
   "titles": {
     "en": "The Lastest Gun in the West",
     "fr-FR": "Adieu cow-boy",
     "fr-CA": "Le cowboy fait le tour de Springfield"
   },
   "production_code": "DABF07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 281,
   "external_ids": {
     "tvdb_episode": 55733,
-    "tmdb_episode": 62500
+    "tmdb_episode": 62500,
+    "wikidata": "Q3179882"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Lastest_Gun_in_the_West",

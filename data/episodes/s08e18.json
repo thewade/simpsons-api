@@ -1,12 +1,13 @@
 {
   "id": "s08e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 171,
   "titles": {
     "en": "Homer vs. the Eighteenth Amendment",
     "fr-FR": "Homer, le baron de la bière",
     "fr-CA": "Homer le baron de la bière"
   },
   "production_code": "4F15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 171,
   "external_ids": {
     "tvdb_episode": 55623,
-    "tmdb_episode": 62394
+    "tmdb_episode": 62394,
+    "wikidata": "Q2984096"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_768437.001/homer-le-baron-de-la-biere",

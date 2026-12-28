@@ -1,12 +1,13 @@
 {
   "id": "s02e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 21,
   "titles": {
     "en": "Bart the Daredevil",
     "fr-FR": "Le Saut de la mort",
     "fr-CA": "Bart le casse-cou"
   },
   "production_code": "7F06",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 21,
   "external_ids": {
     "tvdb_episode": 55472,
-    "tmdb_episode": 62240
+    "tmdb_episode": 62240,
+    "wikidata": "Q2996273"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F06.html",

@@ -1,12 +1,13 @@
 {
   "id": "s10e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 210,
   "titles": {
     "en": "Lisa Gets an \"A\"",
     "fr-FR": "Lisa a la meilleure note",
     "fr-CA": "La bonne note de Lisa"
   },
   "production_code": "AABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 210,
   "external_ids": {
     "tvdb_episode": 55662,
-    "tmdb_episode": 62450
+    "tmdb_episode": 62450,
+    "wikidata": "Q2339144"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1235301.001/lisa-a-la-meilleure-note",

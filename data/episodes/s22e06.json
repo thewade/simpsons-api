@@ -1,12 +1,13 @@
 {
   "id": "s22e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 470,
   "titles": {
     "en": "The Fool Monty",
     "fr-FR": "Ce fou d'Monty",
     "fr-CA": "Le Monty coune"
   },
   "production_code": "NABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 470,
   "external_ids": {
     "tvdb_episode": 2845721,
-    "tmdb_episode": 62696
+    "tmdb_episode": 62696,
+    "wikidata": "Q2579605"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616277.001/ce-fou-d-monty",

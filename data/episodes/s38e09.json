@@ -1,14 +1,11 @@
 {
   "id": "s38e09",
-  "external_ids": {
-    "tvdb_episode": 12038465,
-    "tmdb_episode": 8011199
-  },
-  "original_aspect_ratio": "16:9",
+  "overall_number": 818,
   "titles": {
     "en": "Jersey Score"
   },
   "production_code": "37ABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -17,7 +14,11 @@
       "network": "FOX"
     }
   ],
-  "overall_number": 818,
+  "external_ids": {
+    "tvdb_episode": 12038465,
+    "tmdb_episode": 8011199,
+    "wikidata": "Q142348353"
+  },
   "streaming": {
     "disney_plus": {
       "content_id": "d74b0e1c-fab7-4182-bac4-38c1cddbe977",

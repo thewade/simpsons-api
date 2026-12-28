@@ -1,12 +1,13 @@
 {
   "id": "s13e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 271,
   "titles": {
     "en": "The Parent Rap",
     "fr-FR": "Les parents trinquent",
     "fr-CA": "Outrage aux parents"
   },
   "production_code": "CABF22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 271,
   "external_ids": {
     "tvdb_episode": 55723,
-    "tmdb_episode": 62514
+    "tmdb_episode": 62514,
+    "wikidata": "Q2975625"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2107127.001/les-parents-trinquent-the-parent-rap",

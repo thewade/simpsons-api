@@ -1,11 +1,12 @@
 {
   "id": "s37e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 792,
   "titles": {
     "en": "Keep Chalm and Gary On",
     "fr-FR": "Chalmers en bave"
   },
   "production_code": "36ABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -19,10 +20,10 @@
       "country": "FR"
     }
   ],
-  "overall_number": 792,
   "external_ids": {
     "tvdb_episode": 11324995,
-    "tmdb_episode": 6524121
+    "tmdb_episode": 6524121,
+    "wikidata": "Q136464226"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Keep_Chalm_and_Gary_On",

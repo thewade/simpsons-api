@@ -1,12 +1,13 @@
 {
   "id": "s21e22",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 463,
   "titles": {
     "en": "The Bob Next Door",
     "fr-FR": "Mon voisin le Bob",
     "fr-CA": "Visage à deux Bob"
   },
   "production_code": "MABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 463,
   "external_ids": {
     "tvdb_episode": 2052411,
-    "tmdb_episode": 62676
+    "tmdb_episode": 62676,
+    "wikidata": "Q3043725"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4410304.001/mon-voisin-le-bob",

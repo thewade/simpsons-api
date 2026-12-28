@@ -1,12 +1,13 @@
 {
   "id": "s13e11",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 280,
   "titles": {
     "en": "The Bart Wants What It Wants",
     "fr-FR": "La Passion selon Bart",
     "fr-CA": "Le Bart a ses raisons"
   },
   "production_code": "DABF06",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 280,
   "external_ids": {
     "tvdb_episode": 55732,
-    "tmdb_episode": 62510
+    "tmdb_episode": 62510,
+    "wikidata": "Q584789"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/DABF06.txt",

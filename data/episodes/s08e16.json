@@ -1,12 +1,13 @@
 {
   "id": "s08e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 169,
   "titles": {
     "en": "Brother from Another Series",
     "fr-FR": "Les Frères ennemis",
     "fr-CA": "Les frères ennemis"
   },
   "production_code": "4F14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 169,
   "external_ids": {
     "tvdb_episode": 55621,
-    "tmdb_episode": 62400
+    "tmdb_episode": 62400,
+    "wikidata": "Q655950"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_760483.001/les-freres-ennemis",

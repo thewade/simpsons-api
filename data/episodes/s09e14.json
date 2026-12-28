@@ -1,12 +1,13 @@
 {
   "id": "s09e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 192,
   "titles": {
     "en": "Das Bus",
     "fr-FR": "Les Petits Sauvages",
     "fr-CA": "Les petits sauvages"
   },
   "production_code": "5F11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 192,
   "external_ids": {
     "tvdb_episode": 55644,
-    "tmdb_episode": 62426
+    "tmdb_episode": 62426,
+    "wikidata": "Q2984843"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1019961.001/les-petits-sauvages",

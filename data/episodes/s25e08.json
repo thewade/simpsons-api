@@ -1,12 +1,13 @@
 {
   "id": "s25e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 538,
   "titles": {
     "en": "White Christmas Blues",
     "fr-FR": "Noël blanc",
     "fr-CA": "Le blues du Noël blanc"
   },
   "production_code": "SABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 538,
   "external_ids": {
     "tvdb_episode": 4721163,
-    "tmdb_episode": 968955
+    "tmdb_episode": 968955,
+    "wikidata": "Q15303814"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_715153.019/noel-blanc",

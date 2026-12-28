@@ -1,12 +1,13 @@
 {
   "id": "s18e12",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 390,
   "titles": {
     "en": "Little Big Girl",
     "fr-FR": "Little Big Lisa",
     "fr-CA": "Un gars, une fille"
   },
   "production_code": "JABF04",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 390,
   "external_ids": {
     "tvdb_episode": 313749,
-    "tmdb_episode": 62614
+    "tmdb_episode": 62614,
+    "wikidata": "Q2632126"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Little_Big_Girl",

@@ -1,12 +1,13 @@
 {
   "id": "s16e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 348,
   "titles": {
     "en": "Mobile Homer",
     "fr-FR": "Mobile Homer",
     "fr-CA": "Marge de crédit"
   },
   "production_code": "GABF07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 348,
   "external_ids": {
     "tvdb_episode": 55800,
-    "tmdb_episode": 62577
+    "tmdb_episode": 62577,
+    "wikidata": "Q2750574"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2931007.001/mobile-homer",

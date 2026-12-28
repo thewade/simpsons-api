@@ -1,12 +1,13 @@
 {
   "id": "s03e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 49,
   "titles": {
     "en": "Lisa the Greek",
     "fr-FR": "L'Enfer du jeu",
     "fr-CA": "Les Pronostics de Lisa"
   },
   "production_code": "8F12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 49,
   "external_ids": {
     "tvdb_episode": 55500,
-    "tmdb_episode": 62273
+    "tmdb_episode": 62273,
+    "wikidata": "Q1198048"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F12.html",

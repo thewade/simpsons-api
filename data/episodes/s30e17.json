@@ -36,7 +36,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 7053240,
-    "tmdb_episode": 1730443
+    "tmdb_episode": 1730443,
+    "wikidata": "Q62033415"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_985456.015/sports-d-e-quipe",

@@ -1,12 +1,13 @@
 {
   "id": "s06e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 111,
   "titles": {
     "en": "Lisa on Ice",
     "fr-FR": "Le Hockey qui tue",
     "fr-CA": "Lisa gardien de but"
   },
   "production_code": "2F05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 111,
   "external_ids": {
     "tvdb_episode": 55562,
-    "tmdb_episode": 62342
+    "tmdb_episode": 62342,
+    "wikidata": "Q2598685"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_145508.001/le-hockey-qui-tue",

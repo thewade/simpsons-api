@@ -1,12 +1,13 @@
 {
   "id": "s02e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 29,
   "titles": {
     "en": "Bart's Dog Gets an F",
     "fr-FR": "Une vie de chien",
     "fr-CA": "Chien fou"
   },
   "production_code": "7F14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 29,
   "external_ids": {
     "tvdb_episode": 55480,
-    "tmdb_episode": 62255
+    "tmdb_episode": 62255,
+    "wikidata": "Q2633031"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F14.html",

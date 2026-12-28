@@ -1,12 +1,13 @@
 {
   "id": "s14e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 299,
   "titles": {
     "en": "The Dad Who Knew Too Little",
     "fr-FR": "Pour l'amour de Lisa",
     "fr-CA": "Le Père qui en savait trop peu"
   },
   "production_code": "EABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 299,
   "external_ids": {
     "tvdb_episode": 55751,
-    "tmdb_episode": 62531
+    "tmdb_episode": 62531,
+    "wikidata": "Q1197784"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2428680.001/pour-l-amour-de-lisa",

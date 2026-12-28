@@ -1,12 +1,13 @@
 {
   "id": "s22e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 465,
   "titles": {
     "en": "Elementary School Musical",
     "fr-FR": "Cours élémentaire musical",
     "fr-CA": "Les jaunesses musicales"
   },
   "production_code": "MABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 465,
   "external_ids": {
     "tvdb_episode": 2240091,
-    "tmdb_episode": 62690
+    "tmdb_episode": 62690,
+    "wikidata": "Q2574069"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4615063.001/cours-elementaire-musical",

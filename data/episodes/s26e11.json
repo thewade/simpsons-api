@@ -1,12 +1,13 @@
 {
   "id": "s26e11",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 563,
   "titles": {
     "en": "Bart's New Friend",
     "fr-FR": "Le Nouvel Ami de Bart",
     "fr-CA": "Dix ans fermes"
   },
   "production_code": "TABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 563,
   "external_ids": {
     "tvdb_episode": 5044938,
-    "tmdb_episode": 1004855
+    "tmdb_episode": 1004855,
+    "wikidata": "Q18643656"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.016/le-nouvel-ami-de-bart",

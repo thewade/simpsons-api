@@ -1,12 +1,13 @@
 {
   "id": "s04e04",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 63,
   "titles": {
     "en": "Lisa the Beauty Queen",
     "fr-FR": "Lisa, la reine de beauté",
     "fr-CA": "Lisa la reine de beauté"
   },
   "production_code": "9F02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 63,
   "external_ids": {
     "tvdb_episode": 55514,
-    "tmdb_episode": 62296
+    "tmdb_episode": 62296,
+    "wikidata": "Q2043260"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F02.html",

@@ -1,12 +1,13 @@
 {
   "id": "s32e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 686,
   "titles": {
     "en": "I, Carumbus",
     "fr-FR": "Aïe, Carumbus",
     "fr-CA": "Aïe, Carambus"
   },
   "production_code": "ZABF18",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 686,
   "external_ids": {
     "tvdb_episode": 7859510,
-    "tmdb_episode": 2445645
+    "tmdb_episode": 2445645,
+    "wikidata": "Q99362017"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/I,_Carumbus",

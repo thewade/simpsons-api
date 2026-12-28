@@ -1,12 +1,13 @@
 {
   "id": "s28e20",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 616,
   "titles": {
     "en": "Looking for Mr. Goodbart",
     "fr-FR": "À la recherche de Mister Goodbart",
     "fr-CA": "Bart cynique et Vieilles Dentelles"
   },
   "production_code": "WABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 616,
   "external_ids": {
     "tvdb_episode": 6028560,
-    "tmdb_episode": 1310664
+    "tmdb_episode": 1310664,
+    "wikidata": "Q29642116"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Looking_for_Mr._Goodbart",

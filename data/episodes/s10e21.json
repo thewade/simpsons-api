@@ -1,12 +1,13 @@
 {
   "id": "s10e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 224,
   "titles": {
     "en": "Monty Can't Buy Me Love",
     "fr-FR": "L'amour ne s'achète pas",
     "fr-CA": "Le monde aime mieux Montgomery Burns"
   },
   "production_code": "AABF17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 224,
   "external_ids": {
     "tvdb_episode": 55676,
-    "tmdb_episode": 62446
+    "tmdb_episode": 62446,
+    "wikidata": "Q2355762"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1321631.001/l-amour-ne-s-achete-pas",

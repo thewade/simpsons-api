@@ -1,12 +1,13 @@
 {
   "id": "s18e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 399,
   "titles": {
     "en": "24 Minutes",
     "fr-FR": "24 Minutes",
     "fr-CA": "24 minutes chrono"
   },
   "production_code": "JABF14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 399,
   "external_ids": {
     "tvdb_episode": 324348,
-    "tmdb_episode": 62618
+    "tmdb_episode": 62618,
+    "wikidata": "Q26164"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3453808.001/24-minutes",

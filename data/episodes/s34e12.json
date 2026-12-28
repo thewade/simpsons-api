@@ -1,12 +1,13 @@
 {
   "id": "s34e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 740,
   "titles": {
     "en": "My Life as a Vlog",
     "fr-FR": "Ma vie en vlog",
     "fr-CA": "Canal Famille"
   },
   "production_code": "OABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 740,
   "external_ids": {
     "tvdb_episode": 9491689,
-    "tmdb_episode": 4090730
+    "tmdb_episode": 4090730,
+    "wikidata": "Q116019408"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/My_Life_as_a_Vlog",

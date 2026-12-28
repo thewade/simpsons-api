@@ -1,12 +1,13 @@
 {
   "id": "s26e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 560,
   "titles": {
     "en": "Covercraft",
     "fr-FR": "Covercraft",
     "fr-CA": "Covercraft"
   },
   "production_code": "TABF02",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 560,
   "external_ids": {
     "tvdb_episode": 5032293,
-    "tmdb_episode": 1004856
+    "tmdb_episode": 1004856,
+    "wikidata": "Q18419133"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_722705.015/covercraft",

@@ -1,12 +1,13 @@
 {
   "id": "s34e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 731,
   "titles": {
     "en": "Lisa the Boy Scout",
     "fr-FR": "Lisa la scout",
     "fr-CA": "Lisa chez les scouts"
   },
   "production_code": "UABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 731,
   "external_ids": {
     "tvdb_episode": 9352168,
-    "tmdb_episode": 3961036
+    "tmdb_episode": 3961036,
+    "wikidata": "Q114443961"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_the_Boy_Scout",

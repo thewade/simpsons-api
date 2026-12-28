@@ -1,12 +1,13 @@
 {
   "id": "s10e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 217,
   "titles": {
     "en": "I'm with Cupid",
     "fr-FR": "L'Amour au curry",
     "fr-CA": "Massacre de la Saint-Valentin"
   },
   "production_code": "AABF11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 217,
   "external_ids": {
     "tvdb_episode": 55669,
-    "tmdb_episode": 62444
+    "tmdb_episode": 62444,
+    "wikidata": "Q2356285"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1327921.001/l-amour-au-curry",

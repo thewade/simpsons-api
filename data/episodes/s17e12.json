@@ -1,12 +1,13 @@
 {
   "id": "s17e12",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 368,
   "titles": {
     "en": "My Fair Laddy",
     "fr-FR": "Willie le gentleman",
     "fr-CA": "La mélodie du concierge"
   },
   "production_code": "HABF05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 368,
   "external_ids": {
     "tvdb_episode": 302873,
-    "tmdb_episode": 62588
+    "tmdb_episode": 62588,
+    "wikidata": "Q3569116"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3220438.001/willie-le-gentleman",

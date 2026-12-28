@@ -1,12 +1,13 @@
 {
   "id": "s27e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 587,
   "titles": {
     "en": "Love Is in the N2-O2-Ar-CO2-Ne-He-CH4",
     "fr-FR": "L'amour est dans le N2-O2-Ar-CO2-Ne-He-CH4",
     "fr-CA": "Y'a de l'amour dans le N2-O2-Ar-CO2-Ne-He-CH4"
   },
   "production_code": "VABF07",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 587,
   "external_ids": {
     "tvdb_episode": 5278969,
-    "tmdb_episode": 1161119
+    "tmdb_episode": 1161119,
+    "wikidata": "Q22807297"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Love_Is_in_the_N2-O2-Ar-CO2-Ne-He-CH4",

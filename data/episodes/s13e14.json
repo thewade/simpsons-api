@@ -1,12 +1,13 @@
 {
   "id": "s13e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 283,
   "titles": {
     "en": "Tales from the Public Domain",
     "fr-FR": "To Bart or not to Bart",
     "fr-CA": "Contes du domaine public"
   },
   "production_code": "DABF08",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 283,
   "external_ids": {
     "tvdb_episode": 55735,
-    "tmdb_episode": 62511
+    "tmdb_episode": 62511,
+    "wikidata": "Q2578584"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Tales_from_the_Public_Domain",

@@ -1,12 +1,13 @@
 {
   "id": "s30e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 653,
   "titles": {
     "en": "The Clown Stays in the Picture",
     "fr-FR": "Le clown reste sur la photo",
     "fr-CA": "Scènes de la vue conjugale"
   },
   "production_code": "YABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 653,
   "external_ids": {
     "tvdb_episode": 7013940,
-    "tmdb_episode": 1693638
+    "tmdb_episode": 1693638,
+    "wikidata": "Q61748990"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Clown_Stays_in_the_Picture",

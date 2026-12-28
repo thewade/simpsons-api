@@ -1,12 +1,13 @@
 {
   "id": "s03e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 40,
   "titles": {
     "en": "Homer Defined",
     "fr-FR": "Une belle simpsonnerie",
     "fr-CA": "Homer au dictionnaire"
   },
   "production_code": "8F04",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 40,
   "external_ids": {
     "tvdb_episode": 55491,
-    "tmdb_episode": 62270
+    "tmdb_episode": 62270,
+    "wikidata": "Q287245"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F04.html",

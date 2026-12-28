@@ -1,12 +1,13 @@
 {
   "id": "s14e03",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 294,
   "titles": {
     "en": "Bart vs. Lisa vs. the Third Grade",
     "fr-FR": "Frère et Sœur ennemis",
     "fr-CA": "L'Un redouble, l'autre pas"
   },
   "production_code": "DABF20",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 294,
   "external_ids": {
     "tvdb_episode": 55746,
-    "tmdb_episode": 62526
+    "tmdb_episode": 62526,
+    "wikidata": "Q2748392"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_vs._Lisa_vs._the_Third_Grade",

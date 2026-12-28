@@ -1,12 +1,13 @@
 {
   "id": "s16e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 344,
   "titles": {
     "en": "Pranksta Rap",
     "fr-FR": "Le Rap de Bart",
     "fr-CA": "Le Rap du Rapt"
   },
   "production_code": "GABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 344,
   "external_ids": {
     "tvdb_episode": 55796,
-    "tmdb_episode": 62561
+    "tmdb_episode": 62561,
+    "wikidata": "Q3098598"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2928979.001/le-rap-de-bart-pranka-rap",

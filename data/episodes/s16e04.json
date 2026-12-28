@@ -1,12 +1,13 @@
 {
   "id": "s16e04",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 339,
   "titles": {
     "en": "She Used to Be My Girl",
     "fr-FR": "Le Mal de mère",
     "fr-CA": "Profession: Reporter (et baveuse)"
   },
   "production_code": "FABF22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 339,
   "external_ids": {
     "tvdb_episode": 55791,
-    "tmdb_episode": 62576
+    "tmdb_episode": 62576,
+    "wikidata": "Q3224205"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/She_Used_to_Be_My_Girl",

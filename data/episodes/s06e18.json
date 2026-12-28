@@ -1,12 +1,13 @@
 {
   "id": "s06e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 121,
   "titles": {
     "en": "A Star Is Burns",
     "fr-FR": "Burns fait son cinéma",
     "fr-CA": "Le Festival du film"
   },
   "production_code": "2F31",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 121,
   "external_ids": {
     "tvdb_episode": 55572,
-    "tmdb_episode": 62330
+    "tmdb_episode": 62330,
+    "wikidata": "Q2659927"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_99690.015/burns-fait-son-cinema",

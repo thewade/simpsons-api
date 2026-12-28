@@ -1,12 +1,13 @@
 {
   "id": "s26e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 570,
   "titles": {
     "en": "Peeping Mom",
     "fr-FR": "Maman Bulldozer",
     "fr-CA": "Big Mother vous regarde"
   },
   "production_code": "TABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 570,
   "external_ids": {
     "tvdb_episode": 5137481,
-    "tmdb_episode": 1049363
+    "tmdb_episode": 1049363,
+    "wikidata": "Q19788649"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.016/maman-bulldozer",

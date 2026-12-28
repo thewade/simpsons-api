@@ -1,12 +1,13 @@
 {
   "id": "s06e11",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 114,
   "titles": {
     "en": "Fear of Flying",
     "fr-FR": "La Peur de l'avion",
     "fr-CA": "La peur de voler"
   },
   "production_code": "2F08",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 114,
   "external_ids": {
     "tvdb_episode": 55565,
-    "tmdb_episode": 62345
+    "tmdb_episode": 62345,
+    "wikidata": "Q3211591"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_158832.001/la-peur-de-l-avion",

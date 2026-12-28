@@ -1,12 +1,13 @@
 {
   "id": "s03e22",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 57,
   "titles": {
     "en": "The Otto Show",
     "fr-FR": "Le Permis d'Otto Bus",
     "fr-CA": "Le show d'Otto"
   },
   "production_code": "8F21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 57,
   "external_ids": {
     "tvdb_episode": 55508,
-    "tmdb_episode": 62271
+    "tmdb_episode": 62271,
+    "wikidata": "Q2500134"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F21.html",

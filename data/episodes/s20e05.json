@@ -1,12 +1,13 @@
 {
   "id": "s20e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 425,
   "titles": {
     "en": "Dangerous Curves",
     "fr-FR": "Souvenirs dangereux",
     "fr-CA": "Le(s) plus beau(x) voyage(s)"
   },
   "production_code": "KABF18",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 425,
   "external_ids": {
     "tvdb_episode": 404890,
-    "tmdb_episode": 62656
+    "tmdb_episode": 62656,
+    "wikidata": "Q387711"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4041942.001/souvenirs-dangereux",

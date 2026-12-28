@@ -1,12 +1,13 @@
 {
   "id": "s12e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 269,
   "titles": {
     "en": "Simpsons Tall Tales",
     "fr-FR": "Histoires de clochard",
     "fr-CA": "La Légende du géant Homer"
   },
   "production_code": "CABF17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 269,
   "external_ids": {
     "tvdb_episode": 55721,
-    "tmdb_episode": 62480
+    "tmdb_episode": 62480,
+    "wikidata": "Q2661588"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1861872.001/histoires-de-clochard-tall-tales",

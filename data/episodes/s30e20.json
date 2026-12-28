@@ -1,12 +1,13 @@
 {
   "id": "s30e20",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 659,
   "titles": {
     "en": "I'm Just a Girl Who Can't Say D'oh",
     "fr-FR": "Je suis juste une fille qui peut pas dire T'oh",
     "fr-CA": "Demain matin, Springfield m'attend"
   },
   "production_code": "YABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 659,
   "external_ids": {
     "tvdb_episode": 7086676,
-    "tmdb_episode": 1737345
+    "tmdb_episode": 1737345,
+    "wikidata": "Q55987098"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_987245.016/je-suis-juste-une-petite-fille-qui-ne-peut-pas-dire-t-oh",

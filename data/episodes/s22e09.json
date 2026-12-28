@@ -1,12 +1,13 @@
 {
   "id": "s22e09",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 473,
   "titles": {
     "en": "Donnie Fatso",
     "fr-FR": "Gym Tony",
     "fr-CA": "Gros Merda"
   },
   "production_code": "MABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 473,
   "external_ids": {
     "tvdb_episode": 3232031,
-    "tmdb_episode": 973697
+    "tmdb_episode": 973697,
+    "wikidata": "Q2976745"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4617400.001/gym-tonic",

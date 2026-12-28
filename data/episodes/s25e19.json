@@ -1,12 +1,13 @@
 {
   "id": "s25e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 549,
   "titles": {
     "en": "What to Expect When Bart's Expecting",
     "fr-FR": "Bart fait des bébés",
     "fr-CA": "Fertilisation in verrat"
   },
   "production_code": "SABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 549,
   "external_ids": {
     "tvdb_episode": 4835126,
-    "tmdb_episode": 974707
+    "tmdb_episode": 974707,
+    "wikidata": "Q16632330"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_718039.016/bart-fait-des-bebes",

@@ -1,12 +1,13 @@
 {
   "id": "s21e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 445,
   "titles": {
     "en": "Treehouse of Horror XX",
     "fr-FR": "Simpson Horror Show XX",
     "fr-CA": "Spécial d’Halloween XX"
   },
   "production_code": "LABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 445,
   "external_ids": {
     "tvdb_episode": 1129251,
-    "tmdb_episode": 62689
+    "tmdb_episode": 62689,
+    "wikidata": "Q129498"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XX",

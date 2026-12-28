@@ -1,12 +1,13 @@
 {
   "id": "s09e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 194,
   "titles": {
     "en": "Dumbbell Indemnity",
     "fr-FR": "Pour l'amour de Moe",
     "fr-CA": "Pour l'amour de Moe"
   },
   "production_code": "5F12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 194,
   "external_ids": {
     "tvdb_episode": 55646,
-    "tmdb_episode": 62408
+    "tmdb_episode": 62408,
+    "wikidata": "Q2342730"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F12.html",

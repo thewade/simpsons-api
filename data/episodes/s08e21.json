@@ -1,12 +1,13 @@
 {
   "id": "s08e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 174,
   "titles": {
     "en": "The Old Man and the Lisa",
     "fr-FR": "Le Vieil Homme et Lisa",
     "fr-CA": "Le Vieil Homme et Lisa"
   },
   "production_code": "4F17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 174,
   "external_ids": {
     "tvdb_episode": 55626,
-    "tmdb_episode": 62401
+    "tmdb_episode": 62401,
+    "wikidata": "Q2627902"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_779538.001/le-vieil-homme-et-lisa",

@@ -1,12 +1,13 @@
 {
   "id": "s24e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 521,
   "titles": {
     "en": "Hardly Kirk-ing",
     "fr-FR": "Adulte une fois",
     "fr-CA": "Capitaine Mini-Kirk"
   },
   "production_code": "RABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 521,
   "external_ids": {
     "tvdb_episode": 4377352,
-    "tmdb_episode": 62744
+    "tmdb_episode": 62744,
+    "wikidata": "Q3468194"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.016/adulte-une-fois",

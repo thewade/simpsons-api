@@ -1,12 +1,13 @@
 {
   "id": "s05e10",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 91,
   "titles": {
     "en": "$pringfield",
     "fr-FR": "L'Enfer du jeu",
     "fr-CA": "L'Enfer du jeu"
   },
   "production_code": "1F08",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 91,
   "external_ids": {
     "tvdb_episode": 55542,
-    "tmdb_episode": 62316
+    "tmdb_episode": 62316,
+    "wikidata": "Q2597172"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F08.html",

@@ -1,12 +1,13 @@
 {
   "id": "s19e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 413,
   "titles": {
     "en": "The Debarted",
     "fr-FR": "L'Infiltré",
     "fr-CA": "La revanche du directeur : La pire contre-attaque"
   },
   "production_code": "KABF06",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 413,
   "external_ids": {
     "tvdb_episode": 352332,
-    "tmdb_episode": 62644
+    "tmdb_episode": 62644,
+    "wikidata": "Q2609144"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3722619.001/l-infiltre",

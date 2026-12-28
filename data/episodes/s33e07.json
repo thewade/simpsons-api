@@ -1,12 +1,13 @@
 {
   "id": "s33e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 713,
   "titles": {
     "en": "A Serious Flanders (Part Two)",
     "fr-FR": "Un sérieux Flanders (Partie 2)",
     "fr-CA": "Un sérieux Flanders (Partie 2)"
   },
   "production_code": "QABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 713,
   "external_ids": {
     "tvdb_episode": 8766830,
-    "tmdb_episode": 3271554
+    "tmdb_episode": 3271554,
+    "wikidata": "Q109276329"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/A_Serious_Flanders",

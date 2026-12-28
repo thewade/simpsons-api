@@ -1,12 +1,13 @@
 {
   "id": "s33e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 716,
   "titles": {
     "en": "A Made Maggie",
     "fr-FR": "Maggie et les Gangsters",
     "fr-CA": "Maggie, Inc."
   },
   "production_code": "UABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 716,
   "external_ids": {
     "tvdb_episode": 8766833,
-    "tmdb_episode": 3271557
+    "tmdb_episode": 3271557,
+    "wikidata": "Q109276620"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/A_Made_Maggie",

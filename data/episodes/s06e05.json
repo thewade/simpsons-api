@@ -1,12 +1,13 @@
 {
   "id": "s06e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 108,
   "titles": {
     "en": "Sideshow Bob Roberts",
     "fr-FR": "Le maire est amer",
     "fr-CA": "Le retour de Sideshow Bob"
   },
   "production_code": "2F02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 108,
   "external_ids": {
     "tvdb_episode": 55559,
-    "tmdb_episode": 62332
+    "tmdb_episode": 62332,
+    "wikidata": "Q2587686"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_137474.001/le-maire-est-amer",

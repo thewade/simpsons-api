@@ -1,12 +1,13 @@
 {
   "id": "s14e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 310,
   "titles": {
     "en": "Old Yeller Belly",
     "fr-FR": "Le Chien-chien à son Homer",
     "fr-CA": "Les Dents de la bière"
   },
   "production_code": "EABF14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 310,
   "external_ids": {
     "tvdb_episode": 55762,
-    "tmdb_episode": 62524
+    "tmdb_episode": 62524,
+    "wikidata": "Q3221273"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Old_Yeller-Belly",

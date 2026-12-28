@@ -1,12 +1,13 @@
 {
   "id": "s13e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 277,
   "titles": {
     "en": "Sweets and Sour Marge",
     "fr-FR": "La Chasse au sucre",
     "fr-CA": "La méthode Marge-tignac"
   },
   "production_code": "DABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 277,
   "external_ids": {
     "tvdb_episode": 55729,
-    "tmdb_episode": 62515
+    "tmdb_episode": 62515,
+    "wikidata": "Q3108257"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2164343.001/la-chasse-au-sucre-sweets-and-sour-marge",

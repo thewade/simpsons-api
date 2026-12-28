@@ -1,12 +1,13 @@
 {
   "id": "s21e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 443,
   "titles": {
     "en": "Bart Gets a 'Z'",
     "fr-FR": "La Réponse de Bart",
     "fr-CA": "L'ivresse au maître"
   },
   "production_code": "LABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 443,
   "external_ids": {
     "tvdb_episode": 1129231,
-    "tmdb_episode": 62688
+    "tmdb_episode": 62688,
+    "wikidata": "Q2506176"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_Gets_a_%22Z%22",

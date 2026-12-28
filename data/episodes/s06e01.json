@@ -1,12 +1,13 @@
 {
   "id": "s06e01",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 104,
   "titles": {
     "en": "Bart of Darkness",
     "fr-FR": "Bart des ténèbres",
     "fr-CA": "Bart des ténèbres"
   },
   "production_code": "1F22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 104,
   "external_ids": {
     "tvdb_episode": 55555,
-    "tmdb_episode": 62337
+    "tmdb_episode": 62337,
+    "wikidata": "Q2498174"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_28775.001/bart-des-tenebres",

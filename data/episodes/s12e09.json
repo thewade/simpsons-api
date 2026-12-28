@@ -1,12 +1,13 @@
 {
   "id": "s12e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 257,
   "titles": {
     "en": "HOMR",
     "fr-FR": "Le Cerveau",
     "fr-CA": "Activité coloriage"
   },
   "production_code": "BABF22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 257,
   "external_ids": {
     "tvdb_episode": 55709,
-    "tmdb_episode": 62489
+    "tmdb_episode": 62489,
+    "wikidata": "Q1198344"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1813054.002/le-cerveau",

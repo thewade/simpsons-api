@@ -1,12 +1,13 @@
 {
   "id": "s01e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 5,
   "titles": {
     "en": "Bart the General",
     "fr-FR": "Terreur à la récré",
     "fr-CA": "Bart s'en va-t-en guerre"
   },
   "production_code": "7G05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Super Écran"
     }
   ],
-  "overall_number": 5,
   "external_ids": {
     "tvdb_episode": 55456,
-    "tmdb_episode": 62234
+    "tmdb_episode": 62234,
+    "wikidata": "Q790830"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G05.html",

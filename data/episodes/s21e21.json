@@ -1,12 +1,13 @@
 {
   "id": "s21e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 462,
   "titles": {
     "en": "Moe Letter Blues",
     "fr-FR": "Le Mot de Moe",
     "fr-CA": "Des Moe pour le dire"
   },
   "production_code": "MABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 462,
   "external_ids": {
     "tvdb_episode": 1793891,
-    "tmdb_episode": 62675
+    "tmdb_episode": 62675,
+    "wikidata": "Q3044796"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4405992.001/le-mot-de-moe",

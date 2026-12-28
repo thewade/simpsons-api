@@ -1,12 +1,13 @@
 {
   "id": "s27e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 590,
   "titles": {
     "en": "The Marge-ian Chronicles",
     "fr-FR": "Les Chroniques Marge-iennes",
     "fr-CA": "Les Chroniques Margi-ennes"
   },
   "production_code": "VABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 590,
   "external_ids": {
     "tvdb_episode": 5278971,
-    "tmdb_episode": 1172008
+    "tmdb_episode": 1172008,
+    "wikidata": "Q23058726"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Marge-ian_Chronicles",

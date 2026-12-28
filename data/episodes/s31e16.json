@@ -1,12 +1,13 @@
 {
   "id": "s31e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 678,
   "titles": {
     "en": "Better Off Ned",
     "fr-FR": "Mieux sans Ned",
     "fr-CA": "Odieux guide"
   },
   "production_code": "ZABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 678,
   "external_ids": {
     "tvdb_episode": 7593157,
-    "tmdb_episode": 2178477
+    "tmdb_episode": 2178477,
+    "wikidata": "Q87587701"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Better_Off_Ned",

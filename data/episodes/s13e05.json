@@ -1,12 +1,13 @@
 {
   "id": "s13e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 274,
   "titles": {
     "en": "The Blunder Years",
     "fr-FR": "La Vieille Peur d'Homer",
     "fr-CA": "Les 400 D'oh"
   },
   "production_code": "CABF21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 274,
   "external_ids": {
     "tvdb_episode": 55726,
-    "tmdb_episode": 62505
+    "tmdb_episode": 62505,
+    "wikidata": "Q3213745"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2133144.001/la-vieille-peur-d-homer-the-blunder-years",

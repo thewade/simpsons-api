@@ -1,12 +1,13 @@
 {
   "id": "s17e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 364,
   "titles": {
     "en": "The Italian Bob",
     "fr-FR": "Vendetta",
     "fr-CA": "Arrivederci Bob"
   },
   "production_code": "HABF02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 364,
   "external_ids": {
     "tvdb_episode": 302869,
-    "tmdb_episode": 62600
+    "tmdb_episode": 62600,
+    "wikidata": "Q733459"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Italian_Bob",

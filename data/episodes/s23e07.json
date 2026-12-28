@@ -1,12 +1,13 @@
 {
   "id": "s23e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 493,
   "titles": {
     "en": "The Man in the Blue Flannel Pants",
     "fr-FR": "Homer homme d'affaires",
     "fr-CA": "Mad Démène"
   },
   "production_code": "PABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 493,
   "external_ids": {
     "tvdb_episode": 4203050,
-    "tmdb_episode": 62717
+    "tmdb_episode": 62717,
+    "wikidata": "Q2602540"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4801209.001/homer-homme-d-affaires",

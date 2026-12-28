@@ -1,11 +1,12 @@
 {
   "id": "s37e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 800,
   "titles": {
     "en": "Guess Who's Coming to Skinner",
     "fr-FR": "Devine qui vient chez Skinner"
   },
   "production_code": "37ABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -14,10 +15,10 @@
       "network": "FOX"
     }
   ],
-  "overall_number": 800,
   "external_ids": {
     "tvdb_episode": 11442562,
-    "tmdb_episode": 6670895
+    "tmdb_episode": 6670895,
+    "wikidata": "Q137339721"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Guess_Who's_Coming_to_Skinner",

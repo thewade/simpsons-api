@@ -1,12 +1,13 @@
 {
   "id": "s23e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 503,
   "titles": {
     "en": "Them, Robot",
     "fr-FR": "Aïe, robot !",
     "fr-CA": "Messieurs les robots"
   },
   "production_code": "PABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 503,
   "external_ids": {
     "tvdb_episode": 4245851,
-    "tmdb_episode": 62728
+    "tmdb_episode": 62728,
+    "wikidata": "Q580703"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Them,_Robot",

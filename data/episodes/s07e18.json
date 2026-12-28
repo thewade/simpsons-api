@@ -1,12 +1,13 @@
 {
   "id": "s07e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 146,
   "titles": {
     "en": "The Day the Violence Died",
     "fr-FR": "Le Jour où la violence s'est éteinte",
     "fr-CA": "Le jour où la violence est morte"
   },
   "production_code": "3F16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 146,
   "external_ids": {
     "tvdb_episode": 55598,
-    "tmdb_episode": 62360
+    "tmdb_episode": 62360,
+    "wikidata": "Q2749142"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_569766.001/le-jour-ou-la-violence-s-est-eteinte",

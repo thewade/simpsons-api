@@ -1,12 +1,13 @@
 {
   "id": "s18e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 391,
   "titles": {
     "en": "Springfield Up",
     "fr-FR": "Tous les huit ans",
     "fr-CA": "Springfield en cinq temps!"
   },
   "production_code": "JABF07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 391,
   "external_ids": {
     "tvdb_episode": 313750,
-    "tmdb_episode": 62622
+    "tmdb_episode": 62622,
+    "wikidata": "Q2632147"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Springfield_Up",

@@ -29,7 +29,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 55554,
-    "tmdb_episode": 62328
+    "tmdb_episode": 62328,
+    "wikidata": "Q2042199"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_19397.001/les-secrets-d-un-mariage-reussi",

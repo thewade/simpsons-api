@@ -1,12 +1,13 @@
 {
   "id": "s18e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 397,
   "titles": {
     "en": "Crook and Ladder",
     "fr-FR": "Escroc à grande échelle",
     "fr-CA": "L'Étoffe des zéros"
   },
   "production_code": "JABF13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 397,
   "external_ids": {
     "tvdb_episode": 319717,
-    "tmdb_episode": 62607
+    "tmdb_episode": 62607,
+    "wikidata": "Q3058009"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3453002.001/escroc-a-grande-echelle",

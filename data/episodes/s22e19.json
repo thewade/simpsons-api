@@ -1,12 +1,13 @@
 {
   "id": "s22e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 483,
   "titles": {
     "en": "The Real Housewives of Fat Tony",
     "fr-FR": "La Vraie Femme de Gros Tony",
     "fr-CA": "Maîtresse, décolle!"
   },
   "production_code": "NABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 483,
   "external_ids": {
     "tvdb_episode": 3286761,
-    "tmdb_episode": 62703
+    "tmdb_episode": 62703,
+    "wikidata": "Q3062946"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4620395.001/la-vraie-femme-de-gros-tony",

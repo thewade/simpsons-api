@@ -32,16 +32,17 @@ SOURCE_CATEGORIES = {
     "specials": "specials",
 }
 API_VERSION = 2
-SCHEMES = ("production", "tvdb", "tmdb", "imdb")
+SCHEMES = ("production", "tvdb", "tmdb", "imdb", "wikidata")
 EXTERNAL_ID_KEYS = {"tvdb_episode", "tvdb_season", "tvdb_movie",
-                    "tmdb_episode", "tmdb_movie"}
+                    "tmdb_episode", "tmdb_movie", "wikidata"}
+WIKIDATA_ID = re.compile(r"^Q[1-9][0-9]*$")
 # Pragmatic subset of BCP 47: common language, script, region and variant tags.
 LANG_TAG = re.compile(r"^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?(?:-[a-zA-Z0-9]{4,8})*$")
 EPISODE_ID = re.compile(r"^s[0-9]{2,}e[0-9]{2,}$")
 DISNEY_EPISODE_ID = re.compile(r"^sdpe[0-9]{2,}$")
 OTHER_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 TITLE_SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-LINK_KEYS = {"wikipedia", "wikipedia_fr", "wikidata", "simpsonspark", "simpsonspark_part_2",
+LINK_KEYS = {"wikipedia", "wikipedia_fr", "simpsonspark", "simpsonspark_part_2",
              "ina", "simpsons_archive", "simpsonswiki", "tvdb_movie"}
 SOURCE_TYPES = {"press_release", "news_article", "television_listing", "archival_record",
                 "official_website", "reference_database", "print_publication"}
@@ -176,6 +177,10 @@ def parse_record(path, dataset, as_of=None):
         if set(external_ids) - EXTERNAL_ID_KEYS:
             raise ValidationError(f"{path}: unsupported external_ids keys: {sorted(set(external_ids) - EXTERNAL_ID_KEYS)}")
         for key, value in external_ids.items():
+            if key == "wikidata":
+                if not isinstance(value, str) or not WIKIDATA_ID.fullmatch(value):
+                    raise ValidationError(f"{path}: external_ids.wikidata must be an item ID such as Q886")
+                continue
             if type(value) is not int or value <= 0:
                 raise ValidationError(f"{path}: external_ids.{key} must be a positive integer")
     for singular, plural in (("production_code", "production_codes"),
@@ -363,7 +368,7 @@ def collect(source, as_of=None):
                     values = [record["imdb"]] if "imdb" in record else []
                 else:
                     values = [str(value) for key, value in record.get("external_ids", {}).items()
-                              if key.startswith(scheme + "_")]
+                              if key == scheme or key.startswith(scheme + "_")]
                 for value in values:
                     if value in index[scheme] and index[scheme][value] != target:
                         raise ValidationError(f"Duplicate {scheme} ID {value!r}: {index[scheme][value]} and {target}")
@@ -390,6 +395,7 @@ def openapi_document():
         "tvdb": "TVDB identifier to dataset and internal ID.",
         "tmdb": "TMDB identifier to dataset and internal ID.",
         "imdb": "IMDb identifier to dataset and internal ID.",
+        "wikidata": "Wikidata item ID to dataset and internal ID.",
         "manifest": "Published filenames and their SHA-256 hashes.",
     }
     paths = {}
@@ -435,8 +441,9 @@ def openapi_document():
             },
             "ExternalIds": {
                 "type": "object", "minProperties": 1,
-                "description": "Type-specific external database IDs. Values are positive integers.",
-                "properties": {key: {"type": "integer", "minimum": 1}
+                "description": "External database IDs. TVDB and TMDB values are positive integers; wikidata is an item ID string.",
+                "properties": {key: {"type": "string", "pattern": WIKIDATA_ID.pattern}
+                               if key == "wikidata" else {"type": "integer", "minimum": 1}
                                for key in sorted(EXTERNAL_ID_KEYS)},
                 "additionalProperties": False,
             },

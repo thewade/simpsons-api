@@ -1,12 +1,13 @@
 {
   "id": "s36e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 769,
   "titles": {
     "en": "Bart's Birthday",
     "fr-FR": "L'Anniversaire de Bart",
     "fr-CA": "La fête de Bart"
   },
   "production_code": "35ABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network_episode_number": 1
     }
   ],
-  "overall_number": 769,
   "external_ids": {
     "tvdb_episode": 10503812,
-    "tmdb_episode": 5221102
+    "tmdb_episode": 5221102,
+    "wikidata": "Q129602938"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Birthday",

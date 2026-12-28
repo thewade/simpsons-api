@@ -1,12 +1,13 @@
 {
   "id": "s21e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 459,
   "titles": {
     "en": "Chief of Hearts",
     "fr-FR": "Chef de cœur",
     "fr-CA": "Ma nuit chez Clancy"
   },
   "production_code": "MABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 459,
   "external_ids": {
     "tvdb_episode": 1962611,
-    "tmdb_episode": 62685
+    "tmdb_episode": 62685,
+    "wikidata": "Q2083507"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Chief_of_Hearts",

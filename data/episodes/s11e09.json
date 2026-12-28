@@ -1,12 +1,13 @@
 {
   "id": "s11e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 235,
   "titles": {
     "en": "Grift of the Magi",
     "fr-FR": "Le jouet qui tue",
     "fr-CA": "Le Père Noël est un escroc"
   },
   "production_code": "BABF07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 235,
   "external_ids": {
     "tvdb_episode": 55687,
-    "tmdb_episode": 62457
+    "tmdb_episode": 62457,
+    "wikidata": "Q608162"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF07.html",

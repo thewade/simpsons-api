@@ -44,12 +44,12 @@ Les chemins ci-dessous sont relatifs à `https://api.simpsonseh.com/v2/`.
 | [manifest.json](https://api.simpsonseh.com/v2/manifest.json) | Inventaire des fichiers publiés et sommes de contrôle |
 | [openapi.json](https://api.simpsonseh.com/v2/openapi.json) | Description de l’API lisible par machine |
 
-Index d’identifiants : [production](https://api.simpsonseh.com/v2/production.json), [TVDB](https://api.simpsonseh.com/v2/tvdb.json), [TMDB](https://api.simpsonseh.com/v2/tmdb.json) et [IMDb](https://api.simpsonseh.com/v2/imdb.json). Certains jeux de données peuvent être incomplets ou vides.
+Index d’identifiants : [production](https://api.simpsonseh.com/v2/production.json), [TVDB](https://api.simpsonseh.com/v2/tvdb.json), [TMDB](https://api.simpsonseh.com/v2/tmdb.json), [IMDb](https://api.simpsonseh.com/v2/imdb.json) et [Wikidata](https://api.simpsonseh.com/v2/wikidata.json). Certains jeux de données peuvent être incomplets ou vides.
 
 ## Comprendre les données
 
 - Les identifiants de référence suivent l’ordre de diffusion retenu par le projet, et non la numérotation d’une plateforme.
-- `external_ids` regroupe les identifiants TVDB et TMDB typés (`tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode`, `tmdb_movie`). Les valeurs sont des entiers positifs; les index des fournisseurs utilisent leur représentation décimale comme clé.
+- `external_ids` regroupe les identifiants TVDB et TMDB typés (`tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode`, `tmdb_movie`). Les valeurs sont des entiers positifs; les index des fournisseurs utilisent leur représentation décimale comme clé. `wikidata` contient l’identifiant d’un élément [Wikidata](https://www.wikidata.org/) sous forme de chaîne, par exemple `"Q277882"`.
 - Les identifiants TMDB sont des références d'identité facultatives. L'API ne dépend pas de TMDB à l'exécution et ne reprend ni sa numérotation des épisodes ni ses métadonnées descriptives.
 - La langue et le territoire de diffusion sont distincts : `fr-CA` et `fr-FR` désignent les variantes linguistiques, tandis que `CA`, `FR` et `BE` désignent les pays.
 - Les dates concernent les premières diffusions ou sorties, et non l’ensemble des rediffusions. Pour chaque version linguistique prise en charge, la sortie dans son marché de référence est conservée. Les sorties antérieures de cette même version dans d’autres marchés peuvent aussi être répertoriées. Voir les [règles de couverture](DECISIONS.md#home-market-and-earlier-out-of-market-releases).

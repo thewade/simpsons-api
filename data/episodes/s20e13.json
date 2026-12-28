@@ -1,12 +1,13 @@
 {
   "id": "s20e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 433,
   "titles": {
     "en": "Gone Maggie Gone",
     "fr-FR": "Maggie s'éclipse",
     "fr-CA": "Et la sœur?"
   },
   "production_code": "LABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 433,
   "external_ids": {
     "tvdb_episode": 420652,
-    "tmdb_episode": 62660
+    "tmdb_episode": 62660,
+    "wikidata": "Q2668482"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4047837.001/maggie-s-eclipse",

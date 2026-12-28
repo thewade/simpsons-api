@@ -1,12 +1,13 @@
 {
   "id": "s07e04",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 132,
   "titles": {
     "en": "Bart Sells His Soul",
     "fr-FR": "Bart vend son âme",
     "fr-CA": "Bart vend son âme"
   },
   "production_code": "3F02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 132,
   "external_ids": {
     "tvdb_episode": 55584,
-    "tmdb_episode": 62366
+    "tmdb_episode": 62366,
+    "wikidata": "Q2542046"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_498161.001/bart-vend-son-ame",

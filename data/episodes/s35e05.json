@@ -1,12 +1,13 @@
 {
   "id": "s35e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 755,
   "titles": {
     "en": "Treehouse of Horror XXXIV",
     "fr-FR": "Simpson Horror Show XXXIV",
     "fr-CA": "Spécial d'Halloween XXXIV"
   },
   "production_code": "OABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 755,
   "external_ids": {
     "tvdb_episode": 10026131,
-    "tmdb_episode": 4777201
+    "tmdb_episode": 4777201,
+    "wikidata": "Q123380969"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXXIV",

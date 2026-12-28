@@ -1,12 +1,13 @@
 {
   "id": "s03e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 56,
   "titles": {
     "en": "Black Widower",
     "fr-FR": "La Veuve noire",
     "fr-CA": "La veuve noire"
   },
   "production_code": "8F20",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 56,
   "external_ids": {
     "tvdb_episode": 55507,
-    "tmdb_episode": 62265
+    "tmdb_episode": 62265,
+    "wikidata": "Q2499472"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F20.html",

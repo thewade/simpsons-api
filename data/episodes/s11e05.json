@@ -1,12 +1,13 @@
 {
   "id": "s11e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 231,
   "titles": {
     "en": "E-I-E-I-(Annoyed Grunt)",
     "fr-FR": "Une récolte d'enfer",
     "fr-CA": "EIEI : Les Arpents Bruns"
   },
   "production_code": "AABF19",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 231,
   "external_ids": {
     "tvdb_episode": 55683,
-    "tmdb_episode": 62473
+    "tmdb_episode": 62473,
+    "wikidata": "Q838742"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF19.html",

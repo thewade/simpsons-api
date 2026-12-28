@@ -1,12 +1,13 @@
 {
   "id": "s33e22",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 728,
   "titles": {
     "en": "Poorhouse Rock",
     "fr-FR": "Rock à la maison des pauvres",
     "fr-CA": "Ce n'était qu'un rêve (américain)"
   },
   "production_code": "UABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 728,
   "external_ids": {
     "tvdb_episode": 9040325,
-    "tmdb_episode": 3680070
+    "tmdb_episode": 3680070,
+    "wikidata": "Q111043553"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Poorhouse_Rock",

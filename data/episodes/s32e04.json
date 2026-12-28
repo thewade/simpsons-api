@@ -1,12 +1,13 @@
 {
   "id": "s32e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 688,
   "titles": {
     "en": "Treehouse of Horror XXXI",
     "fr-FR": "Simpson Horror Show XXXI",
     "fr-CA": "Spécial d'Halloween XXXI"
   },
   "production_code": "ZABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 688,
   "external_ids": {
     "tvdb_episode": 7891635,
-    "tmdb_episode": 2445655
+    "tmdb_episode": 2445655,
+    "wikidata": "Q98974444"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXXI",

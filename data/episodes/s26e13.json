@@ -1,12 +1,13 @@
 {
   "id": "s26e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 565,
   "titles": {
     "en": "Walking Big and Tall",
     "fr-FR": "Grand et Fort",
     "fr-CA": "Tailles et têtes fortes"
   },
   "production_code": "TABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 565,
   "external_ids": {
     "tvdb_episode": 5102283,
-    "tmdb_episode": 1037294
+    "tmdb_episode": 1037294,
+    "wikidata": "Q19057890"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_737657.015/grand-et-fort",

@@ -1,12 +1,13 @@
 {
   "id": "s30e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 641,
   "titles": {
     "en": "Heartbreak Hotel",
     "fr-FR": "Hôtel des cœurs brisés",
     "fr-CA": "L'Hôtel des rêves brisés"
   },
   "production_code": "XABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 641,
   "external_ids": {
     "tvdb_episode": 6822703,
-    "tmdb_episode": 1582217
+    "tmdb_episode": 1582217,
+    "wikidata": "Q56526475"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Heartbreak_Hotel_(The_Simpsons)",

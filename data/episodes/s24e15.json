@@ -1,12 +1,13 @@
 {
   "id": "s24e15",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 523,
   "titles": {
     "en": "Black Eyed, Please",
     "fr-FR": "Au beurre noir",
     "fr-CA": "Un poing c'est tout"
   },
   "production_code": "RABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 523,
   "external_ids": {
     "tvdb_episode": 4377349,
-    "tmdb_episode": 62747
+    "tmdb_episode": 62747,
+    "wikidata": "Q6806893"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.018/au-beurre-noir",

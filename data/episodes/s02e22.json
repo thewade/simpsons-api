@@ -1,12 +1,13 @@
 {
   "id": "s02e22",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 35,
   "titles": {
     "en": "Blood Feud",
     "fr-FR": "Le sang, c'est de l'argent",
     "fr-CA": "Transfusion sanguine"
   },
   "production_code": "7F22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 35,
   "external_ids": {
     "tvdb_episode": 55486,
-    "tmdb_episode": 62245
+    "tmdb_episode": 62245,
+    "wikidata": "Q2496249"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F22.html",

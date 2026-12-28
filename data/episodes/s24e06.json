@@ -1,12 +1,13 @@
 {
   "id": "s24e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 514,
   "titles": {
     "en": "A Tree Grows in Springfield",
     "fr-FR": "L'Arbre miraculeux",
     "fr-CA": "L'arbre qui plantait des hommes"
   },
   "production_code": "PABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 514,
   "external_ids": {
     "tvdb_episode": 4377345,
-    "tmdb_episode": 62739
+    "tmdb_episode": 62739,
+    "wikidata": "Q1278975"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_706839.014/l-arbre-miraculeux",

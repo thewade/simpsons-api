@@ -1,12 +1,13 @@
 {
   "id": "s23e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 505,
   "titles": {
     "en": "A Totally Fun Thing That Bart Will Never Do Again",
     "fr-FR": "Un truc super à ne jamais refaire",
     "fr-CA": "La croisière s'abuse"
   },
   "production_code": "PABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 505,
   "external_ids": {
     "tvdb_episode": 4289350,
-    "tmdb_episode": 62726
+    "tmdb_episode": 62726,
+    "wikidata": "Q2336770"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/A_Totally_Fun_Thing_Bart_Will_Never_Do_Again",

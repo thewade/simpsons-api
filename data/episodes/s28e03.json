@@ -1,12 +1,13 @@
 {
   "id": "s28e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 599,
   "titles": {
     "en": "The Town",
     "fr-FR": "La Ville",
     "fr-CA": "Boston, Crime, Bye"
   },
   "production_code": "VABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 599,
   "external_ids": {
     "tvdb_episode": 5709096,
-    "tmdb_episode": 1229930
+    "tmdb_episode": 1229930,
+    "wikidata": "Q27181047"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Town_(The_Simpsons)",

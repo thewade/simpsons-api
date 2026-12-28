@@ -1,12 +1,13 @@
 {
   "id": "s29e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 635,
   "titles": {
     "en": "Lisa Gets the Blues",
     "fr-FR": "Lisa a le blues",
     "fr-CA": "Mes blues passent pus dans l'sax"
   },
   "production_code": "XABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 635,
   "external_ids": {
     "tvdb_episode": 6614297,
-    "tmdb_episode": 1472123
+    "tmdb_episode": 1472123,
+    "wikidata": "Q52152064"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_812168.015/lisa-a-le-blues",

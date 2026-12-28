@@ -1,12 +1,13 @@
 {
   "id": "s13e06",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 275,
   "titles": {
     "en": "She of Little Faith",
     "fr-FR": "Sans foi ni toit",
     "fr-CA": "Femme de peu de foi"
   },
   "production_code": "DABF02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 275,
   "external_ids": {
     "tvdb_episode": 55727,
-    "tmdb_episode": 62497
+    "tmdb_episode": 62497,
+    "wikidata": "Q3109909"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2138658.001/sans-foi-ni-toit-she-of-little-faith",

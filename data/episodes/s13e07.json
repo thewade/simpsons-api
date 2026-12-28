@@ -1,12 +1,13 @@
 {
   "id": "s13e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 276,
   "titles": {
     "en": "Brawl in the Family",
     "fr-FR": "Un homme et deux femmes",
     "fr-CA": "Quelle chicane de famille"
   },
   "production_code": "DABF01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 276,
   "external_ids": {
     "tvdb_episode": 6101717,
-    "tmdb_episode": 62506
+    "tmdb_episode": 62506,
+    "wikidata": "Q3110536"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2157704.001/un-homme-et-deux-femmes-brawl-in-the-family",

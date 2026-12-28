@@ -1,12 +1,13 @@
 {
   "id": "s36e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 772,
   "titles": {
     "en": "Shoddy Heat",
     "fr-FR": "Chaleur intenable",
     "fr-CA": "Au bois dormant"
   },
   "production_code": "35ABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network_episode_number": 4
     }
   ],
-  "overall_number": 772,
   "external_ids": {
     "tvdb_episode": 10742754,
-    "tmdb_episode": 5474939
+    "tmdb_episode": 5474939,
+    "wikidata": "Q130729180"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Shoddy_Heat",

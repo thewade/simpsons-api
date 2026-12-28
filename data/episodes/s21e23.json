@@ -1,12 +1,13 @@
 {
   "id": "s21e23",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 464,
   "titles": {
     "en": "Judge Me Tender",
     "fr-FR": "Moe, moche et méchant",
     "fr-CA": "Le jugement de saloMoe"
   },
   "production_code": "MABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 464,
   "external_ids": {
     "tvdb_episode": 1793881,
-    "tmdb_episode": 62686
+    "tmdb_episode": 62686,
+    "wikidata": "Q3044928"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Judge_Me_Tender",

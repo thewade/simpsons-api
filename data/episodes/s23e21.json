@@ -1,12 +1,13 @@
 {
   "id": "s23e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 507,
   "titles": {
     "en": "Ned 'n Edna's Blend",
     "fr-FR": "Les Ned et Edna unis",
     "fr-CA": "Un mariage et deux ajustements"
   },
   "production_code": "PABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 507,
   "external_ids": {
     "tvdb_episode": 4321753,
-    "tmdb_episode": 62731
+    "tmdb_episode": 62731,
+    "wikidata": "Q2615525"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Ned_'n'_Edna's_Blend_Agenda",

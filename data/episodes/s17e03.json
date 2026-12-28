@@ -1,12 +1,13 @@
 {
   "id": "s17e03",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 359,
   "titles": {
     "en": "Milhouse of Sand and Fog",
     "fr-FR": "Serial piégeurs",
     "fr-CA": "Milhouse se fait du cinéma"
   },
   "production_code": "GABF19",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 359,
   "external_ids": {
     "tvdb_episode": 302864,
-    "tmdb_episode": 62591
+    "tmdb_episode": 62591,
+    "wikidata": "Q2720497"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3181255.001/serial-piegeurs",

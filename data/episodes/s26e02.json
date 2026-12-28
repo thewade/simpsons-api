@@ -1,12 +1,13 @@
 {
   "id": "s26e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 554,
   "titles": {
     "en": "The Wreck of the Relationship",
     "fr-FR": "Le Naufrage des relations",
     "fr-CA": "Le naufrage du Thérapeutitanic"
   },
   "production_code": "SABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 554,
   "external_ids": {
     "tvdb_episode": 4955009,
-    "tmdb_episode": 1001514
+    "tmdb_episode": 1001514,
+    "wikidata": "Q18175528"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_719894.015/le-naufrage-des-relations",

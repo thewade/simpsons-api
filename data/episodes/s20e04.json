@@ -1,12 +1,13 @@
 {
   "id": "s20e04",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 424,
   "titles": {
     "en": "Treehouse of Horror XIX",
     "fr-FR": "Simpson Horror Show XIX",
     "fr-CA": "Spécial d’Halloween XIX"
   },
   "production_code": "KABF16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 424,
   "external_ids": {
     "tvdb_episode": 392137,
-    "tmdb_episode": 62646
+    "tmdb_episode": 62646,
+    "wikidata": "Q2567436"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4039039.001/simpsons-horror-show-xix",

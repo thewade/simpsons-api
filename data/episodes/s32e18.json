@@ -1,12 +1,13 @@
 {
   "id": "s32e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 702,
   "titles": {
     "en": "Burger Kings",
     "fr-FR": "Les Rois du burger",
     "fr-CA": "Effet Bœuf"
   },
   "production_code": "QABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 702,
   "external_ids": {
     "tvdb_episode": 8175279,
-    "tmdb_episode": 2753203
+    "tmdb_episode": 2753203,
+    "wikidata": "Q105549191"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Burger_Kings",

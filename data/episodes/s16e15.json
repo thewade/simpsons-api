@@ -1,12 +1,13 @@
 {
   "id": "s16e15",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 350,
   "titles": {
     "en": "Future-Drama",
     "fr-FR": "Future Drama",
     "fr-CA": "Les enfants de l'avenir"
   },
   "production_code": "GABF12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 350,
   "external_ids": {
     "tvdb_episode": 55802,
-    "tmdb_episode": 62568
+    "tmdb_episode": 62568,
+    "wikidata": "Q2088947"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Future-Drama",

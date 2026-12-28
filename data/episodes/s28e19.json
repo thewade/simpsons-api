@@ -1,12 +1,13 @@
 {
   "id": "s28e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 615,
   "titles": {
     "en": "The Caper Chase",
     "fr-FR": "Professeur Homer",
     "fr-CA": "Le D'oh-ctorat"
   },
   "production_code": "WABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 615,
   "external_ids": {
     "tvdb_episode": 6000756,
-    "tmdb_episode": 1296180
+    "tmdb_episode": 1296180,
+    "wikidata": "Q29168898"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Caper_Chase",

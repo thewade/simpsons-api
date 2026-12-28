@@ -1,12 +1,13 @@
 {
   "id": "s23e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 496,
   "titles": {
     "en": "Politically Inept, with Homer Simpson",
     "fr-FR": "Politiquement inepte",
     "fr-CA": "À droite, toute!"
   },
   "production_code": "PABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 496,
   "external_ids": {
     "tvdb_episode": 4220304,
-    "tmdb_episode": 62719
+    "tmdb_episode": 62719,
+    "wikidata": "Q2715733"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4806478.001/politiquement-inepte",

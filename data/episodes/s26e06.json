@@ -1,12 +1,13 @@
 {
   "id": "s26e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 558,
   "titles": {
     "en": "Simpsorama",
     "fr-FR": "Simpsorama",
     "fr-CA": "Simpsorama"
   },
   "production_code": "SABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 558,
   "external_ids": {
     "tvdb_episode": 4955012,
-    "tmdb_episode": 1001518
+    "tmdb_episode": 1001518,
+    "wikidata": "Q18011340"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_721810.015/simpsorama",

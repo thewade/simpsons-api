@@ -1,12 +1,13 @@
 {
   "id": "s04e01",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 60,
   "titles": {
     "en": "Kamp Krusty",
     "fr-FR": "Les Jolies Colonies de vacances",
     "fr-CA": "Le Camp de Krusty"
   },
   "production_code": "8F24",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 60,
   "external_ids": {
     "tvdb_episode": 55511,
-    "tmdb_episode": 62294
+    "tmdb_episode": 62294,
+    "wikidata": "Q1635095"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F24.html",

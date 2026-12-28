@@ -1,12 +1,13 @@
 {
   "id": "s24e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 526,
   "titles": {
     "en": "Pulpit Friction",
     "fr-FR": "Pinaise fiction",
     "fr-CA": "Prêtre, pas prêtre, j'y vais"
   },
   "production_code": "RABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 526,
   "external_ids": {
     "tvdb_episode": 4504895,
-    "tmdb_episode": 62748
+    "tmdb_episode": 62748,
+    "wikidata": "Q12252390"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.016/pinaise-fiction",

@@ -1,12 +1,13 @@
 {
   "id": "s08e04",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 157,
   "titles": {
     "en": "Burns, Baby Burns",
     "fr-FR": "Le Fils indigne de M. Burns",
     "fr-CA": "Le fils indigne de M. Burns"
   },
   "production_code": "4F05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 157,
   "external_ids": {
     "tvdb_episode": 55609,
-    "tmdb_episode": 62391
+    "tmdb_episode": 62391,
+    "wikidata": "Q2983619"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F05.html",

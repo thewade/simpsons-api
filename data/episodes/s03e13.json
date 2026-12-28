@@ -1,12 +1,13 @@
 {
   "id": "s03e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 48,
   "titles": {
     "en": "Radio Bart",
     "fr-FR": "Un puits de mensonges",
     "fr-CA": "Radio Bart"
   },
   "production_code": "8F11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 48,
   "external_ids": {
     "tvdb_episode": 55499,
-    "tmdb_episode": 62279
+    "tmdb_episode": 62279,
+    "wikidata": "Q2661832"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F11.html",

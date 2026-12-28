@@ -1,12 +1,13 @@
 {
   "id": "s16e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 337,
   "titles": {
     "en": "All's Fair in Oven War",
     "fr-FR": "Tous les goûts sont permis",
     "fr-CA": "Cuisiner c'est trop dur"
   },
   "production_code": "FABF20",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 337,
   "external_ids": {
     "tvdb_episode": 55789,
-    "tmdb_episode": 62578
+    "tmdb_episode": 62578,
+    "wikidata": "Q2738769"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2917768.001/tous-les-gouts-sont-permis",

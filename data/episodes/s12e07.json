@@ -1,12 +1,13 @@
 {
   "id": "s12e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 255,
   "titles": {
     "en": "The Great Money Caper",
     "fr-FR": "Les Escrocs",
     "fr-CA": "L'Arnaque 2 : une affaire de famille"
   },
   "production_code": "CABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 255,
   "external_ids": {
     "tvdb_episode": 55707,
-    "tmdb_episode": 62477
+    "tmdb_episode": 62477,
+    "wikidata": "Q3019180"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1803853.003/les-escrocs",

@@ -1,12 +1,13 @@
 {
   "id": "s08e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 160,
   "titles": {
     "en": "Lisa's Date with Density",
     "fr-FR": "Le Gros Petit Ami de Lisa",
     "fr-CA": "Le gros petit ami de Lisa"
   },
   "production_code": "4F01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 160,
   "external_ids": {
     "tvdb_episode": 55612,
-    "tmdb_episode": 62380
+    "tmdb_episode": 62380,
+    "wikidata": "Q2628370"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_691449.001/le-gros-petit-ami-de-lisa",

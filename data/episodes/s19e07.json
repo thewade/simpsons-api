@@ -1,12 +1,13 @@
 {
   "id": "s19e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 407,
   "titles": {
     "en": "Husbands and Knives",
     "fr-FR": "Maris et larmes",
     "fr-CA": "Problèmes de taille"
   },
   "production_code": "JABF17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 407,
   "external_ids": {
     "tvdb_episode": 341083,
-    "tmdb_episode": 62630
+    "tmdb_episode": 62630,
+    "wikidata": "Q2993570"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3711255.001/maris-et-larmes",

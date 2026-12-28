@@ -1,12 +1,13 @@
 {
   "id": "s14e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 304,
   "titles": {
     "en": "A Star Is Born-Again",
     "fr-FR": "Le Péché de Ned",
     "fr-CA": "La Conversion d'une star"
   },
   "production_code": "EABF08",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 304,
   "external_ids": {
     "tvdb_episode": 55756,
-    "tmdb_episode": 62523
+    "tmdb_episode": 62523,
+    "wikidata": "Q3226149"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2461986.001/le-peche-de-ned",

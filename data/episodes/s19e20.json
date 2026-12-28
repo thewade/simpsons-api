@@ -1,12 +1,13 @@
 {
   "id": "s19e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 420,
   "titles": {
     "en": "All About Lisa",
     "fr-FR": "Tout sur Lisa",
     "fr-CA": "Laissez dépasser"
   },
   "production_code": "KABF13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 420,
   "external_ids": {
     "tvdb_episode": 365754,
-    "tmdb_episode": 62634
+    "tmdb_episode": 62634,
+    "wikidata": "Q2579631"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/All_About_Lisa",

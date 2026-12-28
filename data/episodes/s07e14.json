@@ -1,12 +1,13 @@
 {
   "id": "s07e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 142,
   "titles": {
     "en": "Scenes from the Class Struggle in Springfield",
     "fr-FR": "Premier Pas dans le grand monde",
     "fr-CA": "Scènes de la lutte des classes à Springfield"
   },
   "production_code": "3F11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 142,
   "external_ids": {
     "tvdb_episode": 55594,
-    "tmdb_episode": 62375
+    "tmdb_episode": 62375,
+    "wikidata": "Q2749133"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_544307.001/premiers-pas-dans-le-grand-monde",

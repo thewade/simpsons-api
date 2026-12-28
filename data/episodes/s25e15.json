@@ -1,12 +1,13 @@
 {
   "id": "s25e15",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 545,
   "titles": {
     "en": "The War of Art",
     "fr-FR": "La Guerre de l'art",
     "fr-CA": "Lard de la guerre"
   },
   "production_code": "SABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 545,
   "external_ids": {
     "tvdb_episode": 4771199,
-    "tmdb_episode": 1013042
+    "tmdb_episode": 1013042,
+    "wikidata": "Q15975319"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_717106.015/la-guerre-de-l-art",

@@ -1,12 +1,13 @@
 {
   "id": "s30e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 660,
   "titles": {
     "en": "D'oh Canada",
     "fr-FR": "T'oh Canada",
     "fr-CA": "D'oh Canada"
   },
   "production_code": "YABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 660,
   "external_ids": {
     "tvdb_episode": 7120632,
-    "tmdb_episode": 1754576
+    "tmdb_episode": 1754576,
+    "wikidata": "Q63041243"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_988711.015/t-oh-canada",

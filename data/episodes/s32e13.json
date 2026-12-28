@@ -1,12 +1,13 @@
 {
   "id": "s32e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 697,
   "titles": {
     "en": "Wad Goals",
     "fr-FR": "Objectif fric",
     "fr-CA": "La grosse liasse"
   },
   "production_code": "QABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 697,
   "external_ids": {
     "tvdb_episode": 8041334,
-    "tmdb_episode": 2528754
+    "tmdb_episode": 2528754,
+    "wikidata": "Q104664627"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Wad_Goals",

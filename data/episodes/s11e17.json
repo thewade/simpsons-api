@@ -1,12 +1,13 @@
 {
   "id": "s11e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 243,
   "titles": {
     "en": "Bart to the Future",
     "fr-FR": "Les Simpson dans 30 ans",
     "fr-CA": "Les Enfants de l'avenir"
   },
   "production_code": "BABF13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 243,
   "external_ids": {
     "tvdb_episode": 55695,
-    "tmdb_episode": 62452
+    "tmdb_episode": 62452,
+    "wikidata": "Q2597748"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1553807.001/les-simpson-dans-30-ans-bart-to-the-future",

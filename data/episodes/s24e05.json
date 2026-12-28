@@ -1,12 +1,13 @@
 {
   "id": "s24e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 513,
   "titles": {
     "en": "Penny-Wiseguys",
     "fr-FR": "Dan le bouclier",
     "fr-CA": "Vire-capo"
   },
   "production_code": "PABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 513,
   "external_ids": {
     "tvdb_episode": 4377340,
-    "tmdb_episode": 62737
+    "tmdb_episode": 62737,
+    "wikidata": "Q285611"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.018/dan-le-bouclier",

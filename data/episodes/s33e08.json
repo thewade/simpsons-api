@@ -1,12 +1,13 @@
 {
   "id": "s33e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 714,
   "titles": {
     "en": "Portrait of a Lackey on Fire",
     "fr-FR": "Portrait du jeune homme en feu",
     "fr-CA": "Les feux (toxiques) de l'amour"
   },
   "production_code": "UABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 714,
   "external_ids": {
     "tvdb_episode": 8766831,
-    "tmdb_episode": 3271555
+    "tmdb_episode": 3271555,
+    "wikidata": "Q109276618"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Portrait_of_a_Lackey_on_Fire",

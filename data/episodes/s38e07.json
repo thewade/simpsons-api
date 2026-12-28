@@ -1,10 +1,11 @@
 {
   "id": "s38e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 816,
   "titles": {
     "en": "Dream Scenari-Moe"
   },
   "production_code": "37ABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -13,10 +14,10 @@
       "network": "FOX"
     }
   ],
-  "overall_number": 816,
   "external_ids": {
     "tvdb_episode": 12038466,
-    "tmdb_episode": 7970233
+    "tmdb_episode": 7970233,
+    "wikidata": "Q142191880"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Dream_Scenari-Moe"

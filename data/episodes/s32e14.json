@@ -1,12 +1,13 @@
 {
   "id": "s32e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 698,
   "titles": {
     "en": "Yokel Hero",
     "fr-FR": "Yokel Hero",
     "fr-CA": "Mille après mille je suis riche"
   },
   "production_code": "QABF07",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 698,
   "external_ids": {
     "tvdb_episode": 8041335,
-    "tmdb_episode": 2528755
+    "tmdb_episode": 2528755,
+    "wikidata": "Q104889328"
   },
   "links": {
     "wikipedia": null,

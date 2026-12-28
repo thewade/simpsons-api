@@ -36,7 +36,7 @@ Keep identifiers stable across title changes, rescheduling and provider renumber
 | `production_codes` | Multiple production parts of a single combined record |
 | `overall_number` / `overall_numbers` | Series numbering, where established |
 | `original_aspect_ratio` | Original presentation format, not platform playback format |
-| `external_ids` | Typed TVDB and TMDB IDs stored as positive integers |
+| `external_ids` | Typed TVDB and TMDB IDs stored as positive integers, and the Wikidata item ID stored as a string |
 | `imdb` | IMDb ID stored as a string |
 | `releases` | Known premieres and officially scheduled territorial releases |
 | `links` | First-class external reference records, or explicitly checked absence |
@@ -44,9 +44,11 @@ Keep identifiers stable across title changes, rescheduling and provider renumber
 | `streaming` | Provider-specific observations |
 | `category` | Build-generated shorts subtype or promotion campaign |
 
-`external_ids` accepts `tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode` and `tmdb_movie`. Use the external database's record type, which may differ from this project's dataset. The 2007 film, for example, has both a TVDB episode entry and a TVDB movie entry. Omit unknown IDs. Provider lookup files (`tvdb.json`, `tmdb.json`) keep decimal-string keys for JSON compatibility and point to the canonical dataset and ID.
+`external_ids` accepts `tvdb_episode`, `tvdb_season`, `tvdb_movie`, `tmdb_episode`, `tmdb_movie` and `wikidata`. Use the external database's record type, which may differ from this project's dataset. The 2007 film, for example, has both a TVDB episode entry and a TVDB movie entry. Omit unknown IDs. Provider lookup files (`tvdb.json`, `tmdb.json`) keep decimal-string keys for JSON compatibility and point to the canonical dataset and ID.
 
 An external `tmdb_episode` may belong to a TMDB series other than series 456. Disney+ shorts catalogued by TMDB as movies use `tmdb_movie`, even when this project groups them with shorts, specials or Disney+ exclusive episodes. These identifiers never imply a change to the local classification.
+
+`wikidata` is the item ID, such as `"Q277882"`, not a URL; its page is `https://www.wikidata.org/wiki/` followed by the ID. Each item belongs to one record. Parts of a two-part episode use the item for that part, and a combined record uses the combined item. The `wikidata.json` lookup uses the item ID as its key.
 
 TMDB identifiers are optional external identity references. They do not determine canonical record IDs, episode order, classifications, titles or release dates. Do not store TMDB season or episode sequence numbers, descriptions, artwork or ratings in these records.
 
@@ -96,7 +98,7 @@ Film `release_date` describes the completed domestic theatrical release in the o
 
 ## Missing values, links and sources
 
-Omit unknown fields. Reserve `links` for recognized external reference records directly associated with a production, such as Wikipedia articles, Wikidata items, Simpsons Park pages and INA notices. Existing `simpsons_archive`, `simpsonswiki` and `tvdb_movie` references also qualify. News articles, press releases and individual announcements belong in `sources`, not publisher-specific link keys. In `links`, `null` is reserved for a destination whose absence has been checked; an omitted link means its status has not been established. Links use direct HTTPS URLs.
+Omit unknown fields. Reserve `links` for recognized external reference records directly associated with a production, such as Wikipedia articles, Simpsons Park pages and INA notices. Existing `simpsons_archive`, `simpsonswiki` and `tvdb_movie` references also qualify. News articles, press releases and individual announcements belong in `sources`, not publisher-specific link keys. In `links`, `null` is reserved for a destination whose absence has been checked; an omitted link means its status has not been established. Links use direct HTTPS URLs.
 
 `sources` is an optional, nonempty array when present. Each object requires `publisher`, the publication's original `title`, and a descriptive `type`: `press_release`, `news_article`, `television_listing`, `archival_record`, `official_website`, `reference_database` or `print_publication`. Online sources require an HTTPS `url` and a full `accessed_at` date documenting an actual consultation. Physical sources instead require a `locator` sufficient to locate the item; if an `archive_url` is supplied, record its actual access date. Optional fields are `published_at`, `language`, `author`, `archive_url`, `locator` and `supports`. Use `YYYY-MM-DD` for access dates and `YYYY`, `YYYY-MM` or `YYYY-MM-DD` for publication dates according to the known precision. Do not infer missing citation details.
 

@@ -1,12 +1,13 @@
 {
   "id": "s22e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 467,
   "titles": {
     "en": "MoneyBART",
     "fr-FR": "Bart-ball",
     "fr-CA": "Parties honteuses"
   },
   "production_code": "MABF18",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 467,
   "external_ids": {
     "tvdb_episode": 2831711,
-    "tmdb_episode": 62693
+    "tmdb_episode": 62693,
+    "wikidata": "Q2885860"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616024.001/bart-ball",

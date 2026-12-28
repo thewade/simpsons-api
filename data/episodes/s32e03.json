@@ -1,12 +1,13 @@
 {
   "id": "s32e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 687,
   "titles": {
     "en": "Now Museum, Now You Don't",
     "fr-FR": "Non, musée, ne fais pas ça",
     "fr-CA": "Histoire de lard"
   },
   "production_code": "ZABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 687,
   "external_ids": {
     "tvdb_episode": 7891631,
-    "tmdb_episode": 2445652
+    "tmdb_episode": 2445652,
+    "wikidata": "Q99433148"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Now_Museum,_Now_You_Don't_(The_Simpsons)",

@@ -1,12 +1,13 @@
 {
   "id": "s30e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 643,
   "titles": {
     "en": "Treehouse of Horror XXIX",
     "fr-FR": "Simpson Horror Show XXIX",
     "fr-CA": "Spécial d'Halloween XXIX"
   },
   "production_code": "XABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 643,
   "external_ids": {
     "tvdb_episode": 6822716,
-    "tmdb_episode": 1582219
+    "tmdb_episode": 1582219,
+    "wikidata": "Q54869736"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXIX",

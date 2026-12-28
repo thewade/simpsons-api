@@ -1,12 +1,13 @@
 {
   "id": "s32e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 705,
   "titles": {
     "en": "The Man from G.R.A.M.P.A.",
     "fr-FR": "Code G.R.A.N.D.-P.È.R.E.",
     "fr-CA": "Bons baisers de Springfield"
   },
   "production_code": "QABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 705,
   "external_ids": {
     "tvdb_episode": 8295097,
-    "tmdb_episode": 2804132
+    "tmdb_episode": 2804132,
+    "wikidata": "Q106869868"
   },
   "links": {
     "wikipedia": null,

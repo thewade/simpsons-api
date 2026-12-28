@@ -1,12 +1,13 @@
 {
   "id": "s29e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 626,
   "titles": {
     "en": "Mr. Lisa's Opus",
     "fr-FR": "L'Opus de Lisa",
     "fr-CA": "L'Opus de Monsieur Lisa"
   },
   "production_code": "XABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 626,
   "external_ids": {
     "tvdb_episode": 6387839,
-    "tmdb_episode": 1395280
+    "tmdb_episode": 1395280,
+    "wikidata": "Q44594727"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mr._Lisa's_Opus",

@@ -1,12 +1,13 @@
 {
   "id": "s02e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 33,
   "titles": {
     "en": "The War of the Simpsons",
     "fr-FR": "La Guerre des Simpson",
     "fr-CA": "La guerre des Simpson"
   },
   "production_code": "7F20",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 33,
   "external_ids": {
     "tvdb_episode": 55484,
-    "tmdb_episode": 62248
+    "tmdb_episode": 62248,
+    "wikidata": "Q2496237"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F20.html",

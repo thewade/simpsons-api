@@ -1,12 +1,13 @@
 {
   "id": "s31e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 670,
   "titles": {
     "en": "Thanksgiving of Horror",
     "fr-FR": "Le Thanksgiving de l'horreur",
     "fr-CA": "Un après-midi de dinde"
   },
   "production_code": "YABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 670,
   "external_ids": {
     "tvdb_episode": 7435279,
-    "tmdb_episode": 1975375
+    "tmdb_episode": 1975375,
+    "wikidata": "Q76290549"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Thanksgiving_of_Horror",

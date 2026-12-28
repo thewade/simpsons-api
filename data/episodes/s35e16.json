@@ -1,12 +1,13 @@
 {
   "id": "s35e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 766,
   "titles": {
     "en": "The Tell-Tale Pants",
     "fr-FR": "La Culotte révélatrice",
     "fr-CA": "Les culottes qui en savaient trop"
   },
   "production_code": "35ABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 766,
   "external_ids": {
     "tvdb_episode": 10449411,
-    "tmdb_episode": 5258145
+    "tmdb_episode": 5258145,
+    "wikidata": "Q125824678"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Tell-Tale_Pants",

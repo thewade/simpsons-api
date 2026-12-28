@@ -1,12 +1,13 @@
 {
   "id": "s16e11",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 346,
   "titles": {
     "en": "On a Clear Day I Can't See My Sister",
     "fr-FR": "Qui s'y frotte s'y pique",
     "fr-CA": "Cent pieds de solitude"
   },
   "production_code": "GABF05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 346,
   "external_ids": {
     "tvdb_episode": 55798,
-    "tmdb_episode": 62580
+    "tmdb_episode": 62580,
+    "wikidata": "Q3030820"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2927018.001/qui-s-y-frotte-s-y-pique",

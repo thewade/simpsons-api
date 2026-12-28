@@ -1,12 +1,13 @@
 {
   "id": "s19e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 402,
   "titles": {
     "en": "Homer of Seville",
     "fr-FR": "Le Barbier de Springfield",
     "fr-CA": "D'ohpéra de quatre sous"
   },
   "production_code": "JABF18",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 402,
   "external_ids": {
     "tvdb_episode": 335965,
-    "tmdb_episode": 62628
+    "tmdb_episode": 62628,
+    "wikidata": "Q3109360"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3710649.001/le-barbier-de-springfield",

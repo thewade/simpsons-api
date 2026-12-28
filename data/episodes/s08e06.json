@@ -1,12 +1,13 @@
 {
   "id": "s08e06",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 159,
   "titles": {
     "en": "A Milhouse Divided",
     "fr-FR": "Un Milhouse pour deux",
     "fr-CA": "Un Milhouse pour deux"
   },
   "production_code": "4F04",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 159,
   "external_ids": {
     "tvdb_episode": 55611,
-    "tmdb_episode": 62381
+    "tmdb_episode": 62381,
+    "wikidata": "Q2614353"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_704607.001/un-milhouse-pour-deux",

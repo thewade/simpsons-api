@@ -1,12 +1,13 @@
 {
   "id": "s12e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 267,
   "titles": {
     "en": "I'm Goin' to Praiseland",
     "fr-FR": "Le Miracle de Maude",
     "fr-CA": "Le seigneur est mon parc Belmont"
   },
   "production_code": "CABF15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 267,
   "external_ids": {
     "tvdb_episode": 55719,
-    "tmdb_episode": 62494
+    "tmdb_episode": 62494,
+    "wikidata": "Q2583033"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1849356.001/le-miracle-de-maude-i-m-going-to-praiseland",

@@ -1,12 +1,13 @@
 {
   "id": "s33e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 722,
   "titles": {
     "en": "Pretty Whittle Liar",
     "fr-FR": "Pieuse Menteuse",
     "fr-CA": "Génie dans l'herbe"
   },
   "production_code": "UABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 722,
   "external_ids": {
     "tvdb_episode": 9040154,
-    "tmdb_episode": 3608735
+    "tmdb_episode": 3608735,
+    "wikidata": "Q111263092"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Pretty_Whittle_Liar",

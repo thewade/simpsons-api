@@ -1,12 +1,13 @@
 {
   "id": "s31e11",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 673,
   "titles": {
     "en": "Hail to the Teeth",
     "fr-FR": "Gloire aux dents",
     "fr-CA": "Broche, broche tes dents"
   },
   "production_code": "ZABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 673,
   "external_ids": {
     "tvdb_episode": 7495019,
-    "tmdb_episode": 2017503
+    "tmdb_episode": 2017503,
+    "wikidata": "Q81195134"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Hail_to_the_Teeth",

@@ -1,12 +1,13 @@
 {
   "id": "s20e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 430,
   "titles": {
     "en": "Take My Life, Please",
     "fr-FR": "Prenez ma vie, je vous en prie",
     "fr-CA": "Le choix du président"
   },
   "production_code": "LABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 430,
   "external_ids": {
     "tvdb_episode": 420648,
-    "tmdb_episode": 62665
+    "tmdb_episode": 62665,
+    "wikidata": "Q2507392"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4044874.001/prenez-ma-vie-je-vous-en-prie",

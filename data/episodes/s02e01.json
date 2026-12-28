@@ -1,12 +1,13 @@
 {
   "id": "s02e01",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 14,
   "titles": {
     "en": "Bart Gets an F",
     "fr-FR": "Aide-toi, le ciel t'aidera",
     "fr-CA": "Mauvais quart d'heure"
   },
   "production_code": "7F03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 14,
   "external_ids": {
     "tvdb_episode": 55465,
-    "tmdb_episode": 62256
+    "tmdb_episode": 62256,
+    "wikidata": "Q1195919"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F03.html",

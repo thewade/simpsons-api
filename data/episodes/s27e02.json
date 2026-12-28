@@ -1,12 +1,13 @@
 {
   "id": "s27e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 576,
   "titles": {
     "en": "Cue Detective",
     "fr-FR": "Enquête fumeuse",
     "fr-CA": "Bart-becue détective"
   },
   "production_code": "TABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 576,
   "external_ids": {
     "tvdb_episode": 5278959,
-    "tmdb_episode": 1106281
+    "tmdb_episode": 1106281,
+    "wikidata": "Q21001946"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Cue_Detective",

@@ -1,12 +1,13 @@
 {
   "id": "s33e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 712,
   "titles": {
     "en": "A Serious Flanders (Part One)",
     "fr-FR": "Un sérieux Flanders (Partie 1)",
     "fr-CA": "Un sérieux Flanders (Partie 1)"
   },
   "production_code": "QABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 712,
   "external_ids": {
     "tvdb_episode": 8766829,
-    "tmdb_episode": 3271553
+    "tmdb_episode": 3271553,
+    "wikidata": "Q109276330"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/A_Serious_Flanders",

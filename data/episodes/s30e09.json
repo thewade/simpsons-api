@@ -1,12 +1,13 @@
 {
   "id": "s30e09",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 648,
   "titles": {
     "en": "Daddicus Finch",
     "fr-FR": "Daddicus Finch",
     "fr-CA": "Pôpatticus Finch"
   },
   "production_code": "YABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 648,
   "external_ids": {
     "tvdb_episode": 6877875,
-    "tmdb_episode": 1617016
+    "tmdb_episode": 1617016,
+    "wikidata": "Q58079924"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Daddicus_Finch",

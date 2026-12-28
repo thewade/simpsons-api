@@ -1,12 +1,13 @@
 {
   "id": "s09e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 195,
   "titles": {
     "en": "Lisa the Simpson",
     "fr-FR": "La Malédiction des Simpson",
     "fr-CA": "La malédiction des Simpson"
   },
   "production_code": "4F24",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 195,
   "external_ids": {
     "tvdb_episode": 55647,
-    "tmdb_episode": 62416
+    "tmdb_episode": 62416,
+    "wikidata": "Q2984662"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F24.html",

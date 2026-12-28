@@ -1,12 +1,13 @@
 {
   "id": "s24e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 527,
   "titles": {
     "en": "Whiskey Business",
     "fr-FR": "Whisky Bizness",
     "fr-CA": "L'habit fait pas le Moe"
   },
   "production_code": "RABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 527,
   "external_ids": {
     "tvdb_episode": 4438644,
-    "tmdb_episode": 62750
+    "tmdb_episode": 62750,
+    "wikidata": "Q12857128"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.017/whisky-bizness",

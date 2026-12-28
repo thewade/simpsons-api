@@ -1,12 +1,13 @@
 {
   "id": "s26e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 571,
   "titles": {
     "en": "The Kids Are All Fight",
     "fr-FR": "Les enfants se battent bien",
     "fr-CA": "Recherche et développement"
   },
   "production_code": "TABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 571,
   "external_ids": {
     "tvdb_episode": 5137482,
-    "tmdb_episode": 1050520
+    "tmdb_episode": 1050520,
+    "wikidata": "Q19831584"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_758716.017/les-enfants-se-battent-bien",

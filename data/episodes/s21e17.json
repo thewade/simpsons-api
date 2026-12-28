@@ -1,12 +1,13 @@
 {
   "id": "s21e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 458,
   "titles": {
     "en": "American History X-cellent",
     "fr-FR": "À tyran, tyran et demi",
     "fr-CA": "La ligne jaune"
   },
   "production_code": "MABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 458,
   "external_ids": {
     "tvdb_episode": 1922461,
-    "tmdb_episode": 62684
+    "tmdb_episode": 62684,
+    "wikidata": "Q588112"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4375437.001/a-tyran-tyran-et-demi",

@@ -1,12 +1,13 @@
 {
   "id": "s12e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 265,
   "titles": {
     "en": "Simpson Safari",
     "fr-FR": "Le Safari des Simpson",
     "fr-CA": "Les Simpson au Congo"
   },
   "production_code": "CABF13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 265,
   "external_ids": {
     "tvdb_episode": 55717,
-    "tmdb_episode": 62486
+    "tmdb_episode": 62486,
+    "wikidata": "Q3180536"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1811415.002/le-safari-des-simpson-simpson-safary",

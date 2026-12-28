@@ -1,10 +1,11 @@
 {
   "id": "s38e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 817,
   "titles": {
     "en": "Curb Your Expectations"
   },
   "production_code": "37ABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -13,10 +14,10 @@
       "network": "FOX"
     }
   ],
-  "overall_number": 817,
   "external_ids": {
     "tvdb_episode": 12035044,
-    "tmdb_episode": 8011197
+    "tmdb_episode": 8011197,
+    "wikidata": "Q142260740"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Curb_Your_Expectations"

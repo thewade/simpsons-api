@@ -1,12 +1,13 @@
 {
   "id": "s36e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 773,
   "titles": {
     "en": "Treehouse of Horror XXXV",
     "fr-FR": "Simpson Horror Show XXXV",
     "fr-CA": "Spécial d'Halloween XXXV"
   },
   "production_code": "35ABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network_episode_number": 5
     }
   ],
-  "overall_number": 773,
   "external_ids": {
     "tvdb_episode": 10762704,
-    "tmdb_episode": 5474940
+    "tmdb_episode": 5474940,
+    "wikidata": "Q130898029"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXXV",

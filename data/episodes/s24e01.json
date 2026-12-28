@@ -1,12 +1,13 @@
 {
   "id": "s24e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 509,
   "titles": {
     "en": "Moonshine River",
     "fr-FR": "À la recherche de l'ex",
     "fr-CA": "Zirconias cubiques sur canapé"
   },
   "production_code": "PABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 509,
   "external_ids": {
     "tvdb_episode": 4292790,
-    "tmdb_episode": 62733
+    "tmdb_episode": 62733,
+    "wikidata": "Q218073"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.014/a-la-recherche-de-l-ex",

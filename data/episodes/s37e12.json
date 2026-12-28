@@ -1,11 +1,12 @@
 {
   "id": "s37e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 802,
   "titles": {
     "en": "¡The Fall Guy-Yi-Yi!",
     "fr-FR": "L'Homme qui tombe à pique"
   },
   "production_code": "37ABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -14,10 +15,10 @@
       "network": "FOX"
     }
   ],
-  "overall_number": 802,
   "external_ids": {
     "tvdb_episode": 11421157,
-    "tmdb_episode": 6663890
+    "tmdb_episode": 6663890,
+    "wikidata": "Q137649916"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/¡The_Fall_Guy-Yi-Yi!",

@@ -1,12 +1,13 @@
 {
   "id": "s28e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 598,
   "titles": {
     "en": "Friends and Family",
     "fr-FR": "Amis et Famille",
     "fr-CA": "Vie-rtuelle de famille"
   },
   "production_code": "VABF18",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 598,
   "external_ids": {
     "tvdb_episode": 5709095,
-    "tmdb_episode": 1225237
+    "tmdb_episode": 1225237,
+    "wikidata": "Q27038679"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Friends_and_Family_(The_Simpsons)",

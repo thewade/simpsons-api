@@ -1,12 +1,13 @@
 {
   "id": "s18e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 387,
   "titles": {
     "en": "Kill Gil, Volumes I & II",
     "fr-FR": "Kill Gil, volumes 1 et 2",
     "fr-CA": "Tuer Gil, parties 1 et 2"
   },
   "production_code": "JABF01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 387,
   "external_ids": {
     "tvdb_episode": 313746,
-    "tmdb_episode": 62620
+    "tmdb_episode": 62620,
+    "wikidata": "Q1741322"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3443515.001/kill-gil",

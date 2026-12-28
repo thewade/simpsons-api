@@ -1,12 +1,13 @@
 {
   "id": "s23e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 487,
   "titles": {
     "en": "The Falcon and the D'ohman",
     "fr-FR": "Mémoire effacée",
     "fr-CA": "Les D'oh-gereux"
   },
   "production_code": "NABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 487,
   "external_ids": {
     "tvdb_episode": 4121028,
-    "tmdb_episode": 62711
+    "tmdb_episode": 62711,
+    "wikidata": "Q2599531"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4796533.001/memoire-effacee",

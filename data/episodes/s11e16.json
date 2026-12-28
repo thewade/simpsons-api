@@ -1,12 +1,13 @@
 {
   "id": "s11e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 242,
   "titles": {
     "en": "Pygmoelian",
     "fr-FR": "Bière qui coule amasse mousse",
     "fr-CA": "Pygmoelion"
   },
   "production_code": "BABF12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 242,
   "external_ids": {
     "tvdb_episode": 55694,
-    "tmdb_episode": 62459
+    "tmdb_episode": 62459,
+    "wikidata": "Q2444986"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF12.html",

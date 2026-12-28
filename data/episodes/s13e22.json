@@ -1,12 +1,13 @@
 {
   "id": "s13e22",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 291,
   "titles": {
     "en": "Papa's Got a Brand New Badge",
     "fr-FR": "Flic de choc",
     "fr-CA": "Les enquêtes gros-bedon"
   },
   "production_code": "DABF17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 291,
   "external_ids": {
     "tvdb_episode": 55743,
-    "tmdb_episode": 62509
+    "tmdb_episode": 62509,
+    "wikidata": "Q2495794"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Poppa's_Got_a_Brand_New_Badge",

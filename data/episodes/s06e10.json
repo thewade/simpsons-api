@@ -1,12 +1,13 @@
 {
   "id": "s06e10",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 113,
   "titles": {
     "en": "Grampa vs. Sexual Inadequacy",
     "fr-FR": "La Potion magique",
     "fr-CA": "Le tonique"
   },
   "production_code": "2F07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 113,
   "external_ids": {
     "tvdb_episode": 55564,
-    "tmdb_episode": 62334
+    "tmdb_episode": 62334,
+    "wikidata": "Q2719593"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_154051.001/la-potion-magique",

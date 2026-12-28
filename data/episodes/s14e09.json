@@ -1,12 +1,13 @@
 {
   "id": "s14e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 300,
   "titles": {
     "en": "Strong Arms of the Ma",
     "fr-FR": "Les Muscles de Marge",
     "fr-CA": "Quand elle me tient dans ses bras"
   },
   "production_code": "EABF04",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 300,
   "external_ids": {
     "tvdb_episode": 55752,
-    "tmdb_episode": 62538
+    "tmdb_episode": 62538,
+    "wikidata": "Q7877705"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2443274.001/les-muscles-de-marge",

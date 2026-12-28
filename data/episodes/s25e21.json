@@ -36,7 +36,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 4835128,
-    "tmdb_episode": 975262
+    "tmdb_episode": 975262,
+    "wikidata": "Q16775364"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.015/la-fete-de-quartier",

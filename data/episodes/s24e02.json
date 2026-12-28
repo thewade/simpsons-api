@@ -1,12 +1,13 @@
 {
   "id": "s24e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 510,
   "titles": {
     "en": "Treehouse of Horror XXIII",
     "fr-FR": "Simpson Horror Show XXIII",
     "fr-CA": "Spécial d'Halloween XXIII"
   },
   "production_code": "PABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 510,
   "external_ids": {
     "tvdb_episode": 4377341,
-    "tmdb_episode": 62734
+    "tmdb_episode": 62734,
+    "wikidata": "Q285628"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.015/simpson-horror-show-xxiii",

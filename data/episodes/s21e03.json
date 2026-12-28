@@ -1,12 +1,13 @@
 {
   "id": "s21e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 444,
   "titles": {
     "en": "The Great Wife Hope",
     "fr-FR": "L'insurgée",
     "fr-CA": "Les gants de vaisselle dorés"
   },
   "production_code": "LABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 444,
   "external_ids": {
     "tvdb_episode": 1129241,
-    "tmdb_episode": 62668
+    "tmdb_episode": 62668,
+    "wikidata": "Q2506243"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Wife_Hope",

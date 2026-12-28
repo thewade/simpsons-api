@@ -1,12 +1,13 @@
 {
   "id": "s31e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 664,
   "titles": {
     "en": "Go Big or Go Homer",
     "fr-FR": "Vise haut ou vise Homer",
     "fr-CA": "Mentor, mentor"
   },
   "production_code": "YABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 664,
   "external_ids": {
     "tvdb_episode": 7363499,
-    "tmdb_episode": 1942102
+    "tmdb_episode": 1942102,
+    "wikidata": "Q68173986"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Go_Big_or_Go_Homer",

@@ -1,12 +1,13 @@
 {
   "id": "s14e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 308,
   "titles": {
     "en": "Three Gays of the Condo",
     "fr-FR": "Le Gay Pied",
     "fr-CA": "Le cœur brisé d'Homer"
   },
   "production_code": "EABF12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 308,
   "external_ids": {
     "tvdb_episode": 55760,
-    "tmdb_episode": 62520
+    "tmdb_episode": 62520,
+    "wikidata": "Q937169"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Three_Gays_of_the_Condo",

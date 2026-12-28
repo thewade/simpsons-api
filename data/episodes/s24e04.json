@@ -1,12 +1,13 @@
 {
   "id": "s24e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 512,
   "titles": {
     "en": "Gone Abie Gone",
     "fr-FR": "Gone Papi Gone",
     "fr-CA": "Le mari de la chanteuse"
   },
   "production_code": "PABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 512,
   "external_ids": {
     "tvdb_episode": 4377342,
-    "tmdb_episode": 62736
+    "tmdb_episode": 62736,
+    "wikidata": "Q1031707"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_705830.017/gone-papi-gone",

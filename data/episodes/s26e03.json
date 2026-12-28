@@ -1,12 +1,13 @@
 {
   "id": "s26e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 555,
   "titles": {
     "en": "Super Franchise Me",
     "fr-FR": "Super franchise-moi",
     "fr-CA": "En toute franchise"
   },
   "production_code": "SABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 555,
   "external_ids": {
     "tvdb_episode": 4955010,
-    "tmdb_episode": 1001515
+    "tmdb_episode": 1001515,
+    "wikidata": "Q18209812"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_720900.014/super-franchise-moi",

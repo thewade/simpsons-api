@@ -1,12 +1,13 @@
 {
   "id": "s07e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 133,
   "titles": {
     "en": "Lisa the Vegetarian",
     "fr-FR": "Lisa la végétarienne",
     "fr-CA": "Lisa la végétarienne"
   },
   "production_code": "3F03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 133,
   "external_ids": {
     "tvdb_episode": 55585,
-    "tmdb_episode": 62359
+    "tmdb_episode": 62359,
+    "wikidata": "Q1827853"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_503471.001/lisa-la-vegetarienne",

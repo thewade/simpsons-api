@@ -1,12 +1,13 @@
 {
   "id": "s23e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 500,
   "titles": {
     "en": "At Long Last Leave",
     "fr-FR": "Enfin la liberté",
     "fr-CA": "Enfin, ils partent"
   },
   "production_code": "PABF07",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 500,
   "external_ids": {
     "tvdb_episode": 4245848,
-    "tmdb_episode": 62722
+    "tmdb_episode": 62722,
+    "wikidata": "Q752947"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4809898.001/enfin-la-liberte",

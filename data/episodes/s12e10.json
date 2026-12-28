@@ -1,12 +1,13 @@
 {
   "id": "s12e10",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 258,
   "titles": {
     "en": "Pokey Mom",
     "fr-FR": "L'Orgueil du puma",
     "fr-CA": "Marge et ses prisonniers"
   },
   "production_code": "CABF05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 258,
   "external_ids": {
     "tvdb_episode": 55710,
-    "tmdb_episode": 62484
+    "tmdb_episode": 62484,
+    "wikidata": "Q2973316"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1818480.003/l-orgueil-du-puma",

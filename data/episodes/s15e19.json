@@ -1,12 +1,13 @@
 {
   "id": "s15e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 332,
   "titles": {
     "en": "Simple Simpson",
     "fr-FR": "Tartman, le vengeur masqué",
     "fr-CA": "J'aurais voulu être un tartiste"
   },
   "production_code": "FABF15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 332,
   "external_ids": {
     "tvdb_episode": 55784,
-    "tmdb_episode": 62543
+    "tmdb_episode": 62543,
+    "wikidata": "Q387913"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Simple_Simpson",

@@ -1,12 +1,13 @@
 {
   "id": "s21e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 448,
   "titles": {
     "en": "Rednecks and Broomsticks",
     "fr-FR": "Les Apprenties sorcières",
     "fr-CA": "Alambics et vieille robine"
   },
   "production_code": "LABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 448,
   "external_ids": {
     "tvdb_episode": 1129271,
-    "tmdb_episode": 62678
+    "tmdb_episode": 62678,
+    "wikidata": "Q2064602"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Rednecks_and_Broomsticks",

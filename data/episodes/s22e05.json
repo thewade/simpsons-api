@@ -1,12 +1,13 @@
 {
   "id": "s22e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 469,
   "titles": {
     "en": "Lisa Simpson, This Isn't Your Life",
     "fr-FR": "Pas comme ma mère",
     "fr-CA": "Personne ne touche à la vie de Lisa"
   },
   "production_code": "MABF20",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 469,
   "external_ids": {
     "tvdb_episode": 2845761,
-    "tmdb_episode": 62692
+    "tmdb_episode": 62692,
+    "wikidata": "Q945427"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616260.001/pas-comme-ma-mere",

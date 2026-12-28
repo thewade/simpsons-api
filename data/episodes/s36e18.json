@@ -1,11 +1,12 @@
 {
   "id": "s36e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 790,
   "titles": {
     "en": "Estranger Things",
     "fr-FR": "Des choses étranges"
   },
   "production_code": "36ABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -19,10 +20,10 @@
       "country": "FR"
     }
   ],
-  "overall_number": 790,
   "external_ids": {
     "tvdb_episode": 11107794,
-    "tmdb_episode": 6210189
+    "tmdb_episode": 6210189,
+    "wikidata": "Q134524947"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Estranger_Things",

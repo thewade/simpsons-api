@@ -1,12 +1,13 @@
 {
   "id": "s09e15",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 193,
   "titles": {
     "en": "The Last Temptation of Krust",
     "fr-FR": "La Dernière Tentation de Krusty",
     "fr-CA": "La dernière tentation de Krusty"
   },
   "production_code": "5F10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 193,
   "external_ids": {
     "tvdb_episode": 55645,
-    "tmdb_episode": 62413
+    "tmdb_episode": 62413,
+    "wikidata": "Q2616136"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F10.html",

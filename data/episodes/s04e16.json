@@ -1,12 +1,13 @@
 {
   "id": "s04e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 75,
   "titles": {
     "en": "Duffless",
     "fr-FR": "Ne lui jetez pas la première bière",
     "fr-CA": "La Bonne bière Duff"
   },
   "production_code": "9F14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 75,
   "external_ids": {
     "tvdb_episode": 55526,
-    "tmdb_episode": 62303
+    "tmdb_episode": 62303,
+    "wikidata": "Q2747983"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F14.html",

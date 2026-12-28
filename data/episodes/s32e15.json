@@ -1,12 +1,13 @@
 {
   "id": "s32e15",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 699,
   "titles": {
     "en": "Do Pizza Bots Dream of Electric Guitars",
     "fr-FR": "Est-ce que les bots de pizza rêvent de guitare électrique ?",
     "fr-CA": "Quatre morceaux de robots"
   },
   "production_code": "QABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 699,
   "external_ids": {
     "tvdb_episode": 8041336,
-    "tmdb_episode": 2528756
+    "tmdb_episode": 2528756,
+    "wikidata": "Q105234753"
   },
   "links": {
     "wikipedia": null,

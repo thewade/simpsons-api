@@ -1,12 +1,13 @@
 {
   "id": "s25e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 537,
   "titles": {
     "en": "Yellow Subterfuge",
     "fr-FR": "Bart se fait avoir",
     "fr-CA": "Vain Skinner sous les mers"
   },
   "production_code": "SABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 537,
   "external_ids": {
     "tvdb_episode": 4717074,
-    "tmdb_episode": 968808
+    "tmdb_episode": 968808,
+    "wikidata": "Q15280110"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_714215.016/bart-se-fait-avoir",

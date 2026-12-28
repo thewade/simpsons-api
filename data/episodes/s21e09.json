@@ -1,12 +1,13 @@
 {
   "id": "s21e09",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 450,
   "titles": {
     "en": "Thursdays with Abie",
     "fr-FR": "Une leçon de vie",
     "fr-CA": "Une journée avec Abie, et une journée de folie"
   },
   "production_code": "MABF02",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 450,
   "external_ids": {
     "tvdb_episode": 1129301,
-    "tmdb_episode": 62671
+    "tmdb_episode": 62671,
+    "wikidata": "Q2068586"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4323137.001/une-lecon-de-vie",

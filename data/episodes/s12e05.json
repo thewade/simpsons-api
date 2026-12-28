@@ -1,12 +1,13 @@
 {
   "id": "s12e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 253,
   "titles": {
     "en": "Homer vs. Dignity",
     "fr-FR": "La Dignité d'Homer",
     "fr-CA": "Le Fou du roi"
   },
   "production_code": "CABF04",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 253,
   "external_ids": {
     "tvdb_episode": 55705,
-    "tmdb_episode": 62488
+    "tmdb_episode": 62488,
+    "wikidata": "Q2752592"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1795514.003/la-dignite-d-homer",

@@ -1,12 +1,13 @@
 {
   "id": "s06e24",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 127,
   "titles": {
     "en": "Lemon of Troy",
     "fr-FR": "Le Citron de la discorde",
     "fr-CA": "Le citronnier"
   },
   "production_code": "2F22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 127,
   "external_ids": {
     "tvdb_episode": 55578,
-    "tmdb_episode": 62341
+    "tmdb_episode": 62341,
+    "wikidata": "Q2992287"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F22.html",

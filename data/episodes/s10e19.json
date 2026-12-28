@@ -1,12 +1,13 @@
 {
   "id": "s10e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 222,
   "titles": {
     "en": "Mom and Pop Art",
     "fr-FR": "Le Chef-d'œuvre d'Homer",
     "fr-CA": "Le raté global"
   },
   "production_code": "AABF15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 222,
   "external_ids": {
     "tvdb_episode": 55674,
-    "tmdb_episode": 62431
+    "tmdb_episode": 62431,
+    "wikidata": "Q2355715"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1309710.001/le-chef-d-oeuvre-d-homer",

@@ -1,12 +1,13 @@
 {
   "id": "s14e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 293,
   "titles": {
     "en": "How I Spent My Strummer Vacation",
     "fr-FR": "Homer Like a Rolling Stone",
     "fr-CA": "Homer revient toujours au Rock'n'Roll"
   },
   "production_code": "DABF22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 293,
   "external_ids": {
     "tvdb_episode": 55745,
-    "tmdb_episode": 62525
+    "tmdb_episode": 62525,
+    "wikidata": "Q3139669"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2437896.001/homer-like-a-rolling-stone",

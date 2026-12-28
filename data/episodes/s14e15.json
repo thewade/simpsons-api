@@ -1,12 +1,13 @@
 {
   "id": "s14e15",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 306,
   "titles": {
     "en": "C.E. D'oh",
     "fr-FR": "Homer patron de la centrale",
     "fr-CA": "Le Beigne du businessman"
   },
   "production_code": "EABF10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 306,
   "external_ids": {
     "tvdb_episode": 55758,
-    "tmdb_episode": 62522
+    "tmdb_episode": 62522,
+    "wikidata": "Q3139683"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2470382.001/homer-patron-de-la-centrale",

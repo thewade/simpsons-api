@@ -1,12 +1,13 @@
 {
   "id": "s18e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 396,
   "titles": {
     "en": "The Boys of Bummer",
     "fr-FR": "L'Équipe des nuls",
     "fr-CA": "Mauvais perdants"
   },
   "production_code": "JABF11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 396,
   "external_ids": {
     "tvdb_episode": 319716,
-    "tmdb_episode": 62610
+    "tmdb_episode": 62610,
+    "wikidata": "Q3177955"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3452227.001/l-equipe-des-nuls",

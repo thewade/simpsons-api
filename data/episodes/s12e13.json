@@ -1,12 +1,13 @@
 {
   "id": "s12e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 261,
   "titles": {
     "en": "Day of the Jackanapes",
     "fr-FR": "La Vengeance du clown",
     "fr-CA": "Dernier Tour de piste"
   },
   "production_code": "CABF10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 261,
   "external_ids": {
     "tvdb_episode": 55713,
-    "tmdb_episode": 62487
+    "tmdb_episode": 62487,
+    "wikidata": "Q3213506"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1825508.001/la-vengeance-du-clown-day-the-jacknapes",

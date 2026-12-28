@@ -1,12 +1,13 @@
 {
   "id": "s30e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 640,
   "titles": {
     "en": "Bart's Not Dead",
     "fr-FR": "Bart n'est pas mort",
     "fr-CA": "Bart n'est pas mort"
   },
   "production_code": "XABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 640,
   "external_ids": {
     "tvdb_episode": 6695838,
-    "tmdb_episode": 1582216
+    "tmdb_episode": 1582216,
+    "wikidata": "Q56490329"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_Not_Dead",

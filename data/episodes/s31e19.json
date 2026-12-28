@@ -1,12 +1,13 @@
 {
   "id": "s31e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 681,
   "titles": {
     "en": "Warrin' Priests",
     "fr-FR": "Prêtres en guerre",
     "fr-CA": "Prêtre, pas prête, j'y vas"
   },
   "production_code": "ZABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 681,
   "external_ids": {
     "tvdb_episode": 7644962,
-    "tmdb_episode": 2234005
+    "tmdb_episode": 2234005,
+    "wikidata": "Q89281056"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Warrin'_Priests",

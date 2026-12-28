@@ -1,12 +1,13 @@
 {
   "id": "s34e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 732,
   "titles": {
     "en": "The King of Nice",
     "fr-FR": "Le Roi de la gentillesse",
     "fr-CA": "Heille, heille, bonjour !"
   },
   "production_code": "UABF20",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 732,
   "external_ids": {
     "tvdb_episode": 9364054,
-    "tmdb_episode": 3972271
+    "tmdb_episode": 3972271,
+    "wikidata": "Q114775098"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_King_of_Nice",

@@ -1,12 +1,13 @@
 {
   "id": "s17e11",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 367,
   "titles": {
     "en": "We're on the Road to D'ohwhere",
     "fr-FR": "L'Indomptable",
     "fr-CA": "Onze, jaune, le père et le manque"
   },
   "production_code": "HABF04",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 367,
   "external_ids": {
     "tvdb_episode": 302872,
-    "tmdb_episode": 62589
+    "tmdb_episode": 62589,
+    "wikidata": "Q2720530"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3217292.001/l-indomptable",

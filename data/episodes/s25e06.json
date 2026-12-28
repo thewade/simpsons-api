@@ -1,12 +1,13 @@
 {
   "id": "s25e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 536,
   "titles": {
     "en": "The Kid Is All Right",
     "fr-FR": "Belle Lisa ou Isabelle",
     "fr-CA": "Élection Douloureuse"
   },
   "production_code": "SABF02",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 536,
   "external_ids": {
     "tvdb_episode": 4715358,
-    "tmdb_episode": 968360
+    "tmdb_episode": 968360,
+    "wikidata": "Q15221477"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_714215.015/belle-lisa-ou-isabelle",

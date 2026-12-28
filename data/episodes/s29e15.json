@@ -1,12 +1,13 @@
 {
   "id": "s29e15",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 633,
   "titles": {
     "en": "No Good Read Goes Unpunished",
     "fr-FR": "Une bonne lecture ne reste pas impunie",
     "fr-CA": "L'Art de la guerre du lard"
   },
   "production_code": "XABF07",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 633,
   "external_ids": {
     "tvdb_episode": 6525903,
-    "tmdb_episode": 1460468
+    "tmdb_episode": 1460468,
+    "wikidata": "Q51669557"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/No_Good_Read_Goes_Unpunished",

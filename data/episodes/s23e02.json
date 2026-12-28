@@ -1,12 +1,13 @@
 {
   "id": "s23e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 488,
   "titles": {
     "en": "Bart Stops to Smell the Roosevelts",
     "fr-FR": "L'important, c'est les Roosevelt",
     "fr-CA": "L'étoffe des Théo"
   },
   "production_code": "NABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 488,
   "external_ids": {
     "tvdb_episode": 4160156,
-    "tmdb_episode": 62712
+    "tmdb_episode": 62712,
+    "wikidata": "Q2981790"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4796606.001/l-important-c-est-les-roosevelt",

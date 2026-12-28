@@ -1,12 +1,13 @@
 {
   "id": "s17e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 375,
   "titles": {
     "en": "Girls Just Want to Have Sums",
     "fr-FR": "Échec et math pour les filles",
     "fr-CA": "Comme un garçon"
   },
   "production_code": "HABF12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 375,
   "external_ids": {
     "tvdb_episode": 307096,
-    "tmdb_episode": 62590
+    "tmdb_episode": 62590,
+    "wikidata": "Q2023722"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Girls_Just_Want_to_Have_Sums",

@@ -1,12 +1,13 @@
 {
   "id": "s07e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 144,
   "titles": {
     "en": "Lisa the Iconoclast",
     "fr-FR": "Le Vrai Faux Héros",
     "fr-CA": "Lisa l'iconoclaste"
   },
   "production_code": "3F13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 144,
   "external_ids": {
     "tvdb_episode": 55596,
-    "tmdb_episode": 62365
+    "tmdb_episode": 62365,
+    "wikidata": "Q2982249"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_553430.001/le-vrai-faux-heros",

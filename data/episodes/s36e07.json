@@ -1,12 +1,13 @@
 {
   "id": "s36e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 775,
   "titles": {
     "en": "Treehouse of Horror Presents: Simpsons Wicked This Way Comes",
     "fr-FR": "Le Simpson Horror Show : Quelque chose de maléfique approche",
     "fr-CA": "Le spécial d'Halloween présente La Foire des Simpson"
   },
   "production_code": "35ABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network_episode_number": 7
     }
   ],
-  "overall_number": 775,
   "external_ids": {
     "tvdb_episode": 10796759,
-    "tmdb_episode": 5652045
+    "tmdb_episode": 5652045,
+    "wikidata": "Q131124470"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_Presents:_Simpsons_Wicked_This_Way_Comes",

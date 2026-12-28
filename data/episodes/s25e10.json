@@ -1,12 +1,13 @@
 {
   "id": "s25e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 540,
   "titles": {
     "en": "Married to the Blob",
     "fr-FR": "Le Mariage du blob",
     "fr-CA": "Le taon, la brute et le croulant"
   },
   "production_code": "SABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 540,
   "external_ids": {
     "tvdb_episode": 4721165,
-    "tmdb_episode": 970374
+    "tmdb_episode": 970374,
+    "wikidata": "Q15622203"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_715153.022/le-mariage-du-blob",

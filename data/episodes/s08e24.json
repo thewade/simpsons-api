@@ -1,12 +1,13 @@
 {
   "id": "s08e24",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 177,
   "titles": {
     "en": "The Simpsons Spin-Off Showcase",
     "fr-FR": "Les Vrais-Faux Simpson",
     "fr-CA": "Les vrais-faux Simpson"
   },
   "production_code": "4F20",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 177,
   "external_ids": {
     "tvdb_episode": 55629,
-    "tmdb_episode": 62389
+    "tmdb_episode": 62389,
+    "wikidata": "Q2615303"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F20.html",

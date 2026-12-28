@@ -1,12 +1,13 @@
 {
   "id": "s30e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 647,
   "titles": {
     "en": "Krusty the Clown",
     "fr-FR": "Krusty le clown",
     "fr-CA": "Krusty complètement cirque"
   },
   "production_code": "XABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 647,
   "external_ids": {
     "tvdb_episode": 6877869,
-    "tmdb_episode": 1617015
+    "tmdb_episode": 1617015,
+    "wikidata": "Q57746023"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Krusty_the_Clown_(The_Simpsons_episode)",

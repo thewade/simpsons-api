@@ -1,12 +1,13 @@
 {
   "id": "s07e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 130,
   "titles": {
     "en": "Radioactive Man",
     "fr-FR": "Radioactive Man",
     "fr-CA": "L'homme radioactif"
   },
   "production_code": "2F17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 130,
   "external_ids": {
     "tvdb_episode": 55582,
-    "tmdb_episode": 62369
+    "tmdb_episode": 62369,
+    "wikidata": "Q1953829"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_210359.001/radioactive-man",

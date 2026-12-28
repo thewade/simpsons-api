@@ -1,12 +1,13 @@
 {
   "id": "s07e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 145,
   "titles": {
     "en": "Homer the Smithers",
     "fr-FR": "Homer fait son Smithers",
     "fr-CA": "Homer le substitut"
   },
   "production_code": "3F14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 145,
   "external_ids": {
     "tvdb_episode": 55597,
-    "tmdb_episode": 62370
+    "tmdb_episode": 62370,
+    "wikidata": "Q2604406"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_558615.001/homer-fait-son-smithers",

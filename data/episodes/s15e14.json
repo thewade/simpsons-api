@@ -30,7 +30,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 55779,
-    "tmdb_episode": 62560
+    "tmdb_episode": 62560,
+    "wikidata": "Q2578406"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2714251.001/coup-de-poker",

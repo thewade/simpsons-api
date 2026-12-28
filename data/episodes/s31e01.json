@@ -1,12 +1,13 @@
 {
   "id": "s31e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 663,
   "titles": {
     "en": "The Winter of Our Monetized Content",
     "fr-FR": "L'Hiver de nos contenus monétisés",
     "fr-CA": "110 pour sang"
   },
   "production_code": "YABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 663,
   "external_ids": {
     "tvdb_episode": 7250120,
-    "tmdb_episode": 1905561
+    "tmdb_episode": 1905561,
+    "wikidata": "Q66827001"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Winter_of_Our_Monetized_Content",

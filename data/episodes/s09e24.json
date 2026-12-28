@@ -1,12 +1,13 @@
 {
   "id": "s09e24",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 202,
   "titles": {
     "en": "Lost Our Lisa",
     "fr-FR": "Le Bus fatal",
     "fr-CA": "Le bus fatal"
   },
   "production_code": "5F17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 202,
   "external_ids": {
     "tvdb_episode": 55654,
-    "tmdb_episode": 62428
+    "tmdb_episode": 62428,
+    "wikidata": "Q2984354"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F17.html",

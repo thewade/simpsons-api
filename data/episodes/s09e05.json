@@ -1,12 +1,13 @@
 {
   "id": "s09e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 183,
   "titles": {
     "en": "The Cartridge Family",
     "fr-FR": "Le Papa flingueur",
     "fr-CA": "Le papa flingueur"
   },
   "production_code": "5F01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 183,
   "external_ids": {
     "tvdb_episode": 55635,
-    "tmdb_episode": 62415
+    "tmdb_episode": 62415,
+    "wikidata": "Q2983914"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F01.html",

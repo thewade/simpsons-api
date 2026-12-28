@@ -1,12 +1,13 @@
 {
   "id": "s26e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 557,
   "titles": {
     "en": "Opposites A-Frack",
     "fr-FR": "Fric-frack",
     "fr-CA": "Fracture du cœur"
   },
   "production_code": "SABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 557,
   "external_ids": {
     "tvdb_episode": 5011820,
-    "tmdb_episode": 1001517
+    "tmdb_episode": 1001517,
+    "wikidata": "Q18339960"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_721810.014/fric-frack",

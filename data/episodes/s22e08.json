@@ -1,12 +1,13 @@
 {
   "id": "s22e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 472,
   "titles": {
     "en": "The Fight Before Christmas",
     "fr-FR": "La Bataille de Noël",
     "fr-CA": "Lard de la guerre"
   },
   "production_code": "MABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 472,
   "external_ids": {
     "tvdb_episode": 2845751,
-    "tmdb_episode": 62694
+    "tmdb_episode": 62694,
+    "wikidata": "Q2593200"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4616922.001/la-bataille-de-noel",

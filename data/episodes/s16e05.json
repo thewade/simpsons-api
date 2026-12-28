@@ -1,12 +1,13 @@
 {
   "id": "s16e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 340,
   "titles": {
     "en": "Fat Man and Little Boy",
     "fr-FR": "Business Bart",
     "fr-CA": "Père moron, Fils manqué"
   },
   "production_code": "FABF21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 340,
   "external_ids": {
     "tvdb_episode": 55792,
-    "tmdb_episode": 62564
+    "tmdb_episode": 62564,
+    "wikidata": "Q2928741"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2921880.001/business-bart",

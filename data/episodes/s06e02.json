@@ -1,12 +1,13 @@
 {
   "id": "s06e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 105,
   "titles": {
     "en": "Lisa's Rival",
     "fr-FR": "La Rivale de Lisa",
     "fr-CA": "La Rivale de Lisa"
   },
   "production_code": "1F17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 105,
   "external_ids": {
     "tvdb_episode": 55556,
-    "tmdb_episode": 62335
+    "tmdb_episode": 62335,
+    "wikidata": "Q2560390"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_25178.001/la-rivale-de-lisa",

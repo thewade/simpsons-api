@@ -1,12 +1,13 @@
 {
   "id": "s15e06",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 319,
   "titles": {
     "en": "Today I Am a Clown",
     "fr-FR": "Enfin clown",
     "fr-CA": "Un Krusty sur le toit"
   },
   "production_code": "FABF01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 319,
   "external_ids": {
     "tvdb_episode": 55771,
-    "tmdb_episode": 62545
+    "tmdb_episode": 62545,
+    "wikidata": "Q2558200"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2667039.001/ca-choune-ma-poule-today-i-am-a-clown",

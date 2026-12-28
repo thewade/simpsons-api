@@ -1,12 +1,13 @@
 {
   "id": "s03e23",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 58,
   "titles": {
     "en": "Bart's Friend Falls in Love",
     "fr-FR": "Séparés par l'amour",
     "fr-CA": "Milhouse tombe amoureux"
   },
   "production_code": "8F22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 58,
   "external_ids": {
     "tvdb_episode": 55509,
-    "tmdb_episode": 62283
+    "tmdb_episode": 62283,
+    "wikidata": "Q2044238"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F22.html",

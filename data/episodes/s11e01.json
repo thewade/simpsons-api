@@ -1,12 +1,13 @@
 {
   "id": "s11e01",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 227,
   "titles": {
     "en": "Beyond Blunderdome",
     "fr-FR": "Mel Gibson les cloches",
     "fr-CA": "Mad Homer: Au-delà du d'Oh de tonnerre"
   },
   "production_code": "AABF23",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 227,
   "external_ids": {
     "tvdb_episode": 55679,
-    "tmdb_episode": 62458
+    "tmdb_episode": 62458,
+    "wikidata": "Q2499457"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF23.html",

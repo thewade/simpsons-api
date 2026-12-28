@@ -1,12 +1,13 @@
 {
   "id": "s22e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 481,
   "titles": {
     "en": "Love Is a Many Strangled Thing",
     "fr-FR": "L'Amour à couper le souffle",
     "fr-CA": "L'étrangleur de Springfield"
   },
   "production_code": "NABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 481,
   "external_ids": {
     "tvdb_episode": 3286691,
-    "tmdb_episode": 62708
+    "tmdb_episode": 62708,
+    "wikidata": "Q3062959"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618787.001/l-amour-a-couper-le-souffle",

@@ -1,12 +1,13 @@
 {
   "id": "s08e25",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 178,
   "titles": {
     "en": "The Secret War of Lisa Simpson",
     "fr-FR": "La Guerre secrète de Lisa Simpson",
     "fr-CA": "La guerre secrète de Lisa Simpson"
   },
   "production_code": "4F21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 178,
   "external_ids": {
     "tvdb_episode": 55630,
-    "tmdb_episode": 62384
+    "tmdb_episode": 62384,
+    "wikidata": "Q2042914"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F21.html",

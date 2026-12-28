@@ -1,12 +1,13 @@
 {
   "id": "s17e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 373,
   "titles": {
     "en": "Kiss Kiss, Bang Bangalore",
     "fr-FR": "Notre Homer qui êtes un dieu",
     "fr-CA": "Le temps d'une Inde"
   },
   "production_code": "HABF10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 373,
   "external_ids": {
     "tvdb_episode": 302878,
-    "tmdb_episode": 62599
+    "tmdb_episode": 62599,
+    "wikidata": "Q3344752"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Kiss_Kiss,_Bang_Bangalore",

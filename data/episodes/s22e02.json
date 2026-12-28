@@ -1,12 +1,13 @@
 {
   "id": "s22e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 466,
   "titles": {
     "en": "Loan-a Lisa",
     "fr-FR": "Drôle d'héritage",
     "fr-CA": "Un sacré héritage"
   },
   "production_code": "MABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 466,
   "external_ids": {
     "tvdb_episode": 2845731,
-    "tmdb_episode": 62691
+    "tmdb_episode": 62691,
+    "wikidata": "Q2578664"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4615080.001/drole-d-heritage",

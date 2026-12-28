@@ -1,12 +1,13 @@
 {
   "id": "s30e11",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 650,
   "titles": {
     "en": "Mad About the Toy",
     "fr-FR": "Le Petit Soldat de plomb",
     "fr-CA": "Guerre, épais"
   },
   "production_code": "YABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 650,
   "external_ids": {
     "tvdb_episode": 6937149,
-    "tmdb_episode": 1662599
+    "tmdb_episode": 1662599,
+    "wikidata": "Q59416070"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mad_About_the_Toy",

@@ -1,12 +1,13 @@
 {
   "id": "s30e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 642,
   "titles": {
     "en": "My Way or the Highway to Heaven",
     "fr-FR": "Autoroute pour le paradis",
     "fr-CA": "Tout le monde veut aller au ciel"
   },
   "production_code": "XABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 642,
   "external_ids": {
     "tvdb_episode": 6822713,
-    "tmdb_episode": 1582218
+    "tmdb_episode": 1582218,
+    "wikidata": "Q56887364"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/My_Way_or_the_Highway_to_Heaven",

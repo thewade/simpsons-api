@@ -1,12 +1,13 @@
 {
   "id": "s09e03",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 181,
   "titles": {
     "en": "Lisa's Sax",
     "fr-FR": "Le Saxe de Lisa",
     "fr-CA": "Le Saxe de Lisa"
   },
   "production_code": "3G02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 181,
   "external_ids": {
     "tvdb_episode": 55633,
-    "tmdb_episode": 62423
+    "tmdb_episode": 62423,
+    "wikidata": "Q961862"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3G02.html",

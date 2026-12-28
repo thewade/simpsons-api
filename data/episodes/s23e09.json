@@ -1,12 +1,13 @@
 {
   "id": "s23e09",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 495,
   "titles": {
     "en": "Holidays of Future Passed",
     "fr-FR": "Le Futur passé",
     "fr-CA": "Un Noël du futur antérieur"
   },
   "production_code": "NABF18",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 495,
   "external_ids": {
     "tvdb_episode": 4203051,
-    "tmdb_episode": 62718
+    "tmdb_episode": 62718,
+    "wikidata": "Q267556"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Holidays_of_Future_Passed",

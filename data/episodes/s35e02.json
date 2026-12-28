@@ -1,12 +1,13 @@
 {
   "id": "s35e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 752,
   "titles": {
     "en": "A Mid-Childhood Night's Dream",
     "fr-FR": "Songe d'une nuit d'enfance",
     "fr-CA": "Songe d'une crise de foie"
   },
   "production_code": "OABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 752,
   "external_ids": {
     "tvdb_episode": 10026130,
-    "tmdb_episode": 4727841
+    "tmdb_episode": 4727841,
+    "wikidata": "Q122891137"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/A_Mid-Childhood_Night's_Dream",

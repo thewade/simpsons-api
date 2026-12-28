@@ -1,12 +1,13 @@
 {
   "id": "s19e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 418,
   "titles": {
     "en": "Any Given Sundance",
     "fr-FR": "Lisa fait son festival",
     "fr-CA": "Et pourtant, elle tourne!"
   },
   "production_code": "KABF11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 418,
   "external_ids": {
     "tvdb_episode": 365752,
-    "tmdb_episode": 62631
+    "tmdb_episode": 62631,
+    "wikidata": "Q2984857"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Any_Given_Sundance",

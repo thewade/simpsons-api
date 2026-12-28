@@ -1,12 +1,13 @@
 {
   "id": "s12e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 262,
   "titles": {
     "en": "New Kids on the Blecch",
     "fr-FR": "Bart et son boys band",
     "fr-CA": "Les New Kids On The Bart"
   },
   "production_code": "CABF12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 262,
   "external_ids": {
     "tvdb_episode": 55714,
-    "tmdb_episode": 62485
+    "tmdb_episode": 62485,
+    "wikidata": "Q2885893"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF12.html",

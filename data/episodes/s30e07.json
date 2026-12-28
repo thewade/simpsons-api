@@ -1,12 +1,13 @@
 {
   "id": "s30e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 646,
   "titles": {
     "en": "Werking Mom",
     "fr-FR": "Maman travaille",
     "fr-CA": "Queer chevelu"
   },
   "production_code": "XABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 646,
   "external_ids": {
     "tvdb_episode": 6875316,
-    "tmdb_episode": 1617014
+    "tmdb_episode": 1617014,
+    "wikidata": "Q57618230"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Werking_Mom",

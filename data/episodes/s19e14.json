@@ -1,12 +1,13 @@
 {
   "id": "s19e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 414,
   "titles": {
     "en": "Dial 'N' for Nerder",
     "fr-FR": "C comme crétin",
     "fr-CA": "Un prince, deux meurtriers et beaucoup de papillons"
   },
   "production_code": "KABF07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 414,
   "external_ids": {
     "tvdb_episode": 352333,
-    "tmdb_episode": 62636
+    "tmdb_episode": 62636,
+    "wikidata": "Q2445473"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3721960.001/c-comme-cretin",

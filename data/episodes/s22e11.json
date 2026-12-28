@@ -1,12 +1,13 @@
 {
   "id": "s22e11",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 475,
   "titles": {
     "en": "Flaming Moe",
     "fr-FR": "Moe n'en loupe pas une",
     "fr-CA": "Ho-Moe"
   },
   "production_code": "NABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 475,
   "external_ids": {
     "tvdb_episode": 2845771,
-    "tmdb_episode": 62698
+    "tmdb_episode": 62698,
+    "wikidata": "Q2895011"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618187.001/moe-n-en-loupe-pas-une",

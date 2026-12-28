@@ -1,12 +1,13 @@
 {
   "id": "s35e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 762,
   "titles": {
     "en": "Lisa Gets an F1",
     "fr-FR": "Lisa pro de la F1",
     "fr-CA": "Super Lisa Kart"
   },
   "production_code": "35ABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 762,
   "external_ids": {
     "tvdb_episode": 10301609,
-    "tmdb_episode": 4977098
+    "tmdb_episode": 4977098,
+    "wikidata": "Q124672914"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Gets_an_F1",

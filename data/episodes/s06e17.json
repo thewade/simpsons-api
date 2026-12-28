@@ -1,12 +1,13 @@
 {
   "id": "s06e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 120,
   "titles": {
     "en": "Homer vs. Patty and Selma",
     "fr-FR": "Mes sorcières détestées",
     "fr-CA": "Homer contre Patty & Selma"
   },
   "production_code": "2F14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 120,
   "external_ids": {
     "tvdb_episode": 55571,
-    "tmdb_episode": 62348
+    "tmdb_episode": 62348,
+    "wikidata": "Q280779"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_185657.001/mes-sorcieres-detestees",

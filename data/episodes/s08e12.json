@@ -1,12 +1,13 @@
 {
   "id": "s08e12",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 165,
   "titles": {
     "en": "Mountain of Madness",
     "fr-FR": "La Montagne en folie",
     "fr-CA": "La montagne en folie"
   },
   "production_code": "4F10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 165,
   "external_ids": {
     "tvdb_episode": 55617,
-    "tmdb_episode": 62382
+    "tmdb_episode": 62382,
+    "wikidata": "Q2615176"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_735389.001/la-montagne-en-folie",

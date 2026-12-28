@@ -1,12 +1,13 @@
 {
   "id": "s25e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 543,
   "titles": {
     "en": "The Man Who Grew Too Much",
     "fr-FR": "L'Homme qui en voulait trop",
     "fr-CA": "L'homme qui plantait des gènes"
   },
   "production_code": "SABF07",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 543,
   "external_ids": {
     "tvdb_episode": 4771201,
-    "tmdb_episode": 972605
+    "tmdb_episode": 972605,
+    "wikidata": "Q15908236"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_716104.016/l-homme-qui-en-voulait-trop",

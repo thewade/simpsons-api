@@ -1,12 +1,13 @@
 {
   "id": "s05e11",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 92,
   "titles": {
     "en": "Homer the Vigilante",
     "fr-FR": "Erreur sur la ville",
     "fr-CA": "Erreur sur la ville"
   },
   "production_code": "1F09",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 92,
   "external_ids": {
     "tvdb_episode": 55543,
-    "tmdb_episode": 62317
+    "tmdb_episode": 62317,
+    "wikidata": "Q2597150"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F09.html",

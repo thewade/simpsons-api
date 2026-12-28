@@ -1,12 +1,13 @@
 {
   "id": "s30e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 651,
   "titles": {
     "en": "The Girl on the Bus",
     "fr-FR": "La Fille dans le bus",
     "fr-CA": "La Fille de l'autobus"
   },
   "production_code": "YABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 651,
   "external_ids": {
     "tvdb_episode": 6937151,
-    "tmdb_episode": 1662600
+    "tmdb_episode": 1662600,
+    "wikidata": "Q60480136"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Girl_on_the_Bus",

@@ -1,12 +1,13 @@
 {
   "id": "s07e15",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 143,
   "titles": {
     "en": "Bart the Fink",
     "fr-FR": "Krusty « le retour »",
     "fr-CA": "Bart le mouchard"
   },
   "production_code": "3F12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 143,
   "external_ids": {
     "tvdb_episode": 55595,
-    "tmdb_episode": 62363
+    "tmdb_episode": 62363,
+    "wikidata": "Q2452495"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F12.html",

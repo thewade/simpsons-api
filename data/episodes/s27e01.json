@@ -1,12 +1,13 @@
 {
   "id": "s27e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 575,
   "titles": {
     "en": "Every Man's Dream",
     "fr-FR": "Le Rêve de tout homme",
     "fr-CA": "Le Rêve de tout homme jaune"
   },
   "production_code": "TABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 575,
   "external_ids": {
     "tvdb_episode": 5261704,
-    "tmdb_episode": 1080740
+    "tmdb_episode": 1080740,
+    "wikidata": "Q19973646"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Every_Man's_Dream",

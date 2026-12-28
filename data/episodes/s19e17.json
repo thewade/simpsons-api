@@ -1,12 +1,13 @@
 {
   "id": "s19e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 417,
   "titles": {
     "en": "Apocalypse Cow",
     "fr-FR": "Tragédie bovine",
     "fr-CA": "Histoires de veau"
   },
   "production_code": "KABF10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 417,
   "external_ids": {
     "tvdb_episode": 363978,
-    "tmdb_episode": 62635
+    "tmdb_episode": 62635,
+    "wikidata": "Q2119772"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3749329.001/apocalypse-cow",

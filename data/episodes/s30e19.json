@@ -1,12 +1,13 @@
 {
   "id": "s30e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 658,
   "titles": {
     "en": "Girl's in the Band",
     "fr-FR": "Les Filles de l'orchestre",
     "fr-CA": "La Passion de Lisa"
   },
   "production_code": "YABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 658,
   "external_ids": {
     "tvdb_episode": 7086675,
-    "tmdb_episode": 1737344
+    "tmdb_episode": 1737344,
+    "wikidata": "Q55987087"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_987245.015/les-filles-de-l-orchestre",

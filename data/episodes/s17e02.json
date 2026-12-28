@@ -1,12 +1,13 @@
 {
   "id": "s17e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 358,
   "titles": {
     "en": "The Girl Who Slept Too Little",
     "fr-FR": "Voyage au bout de la peur",
     "fr-CA": "Madame et son fantôme"
   },
   "production_code": "GABF16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 358,
   "external_ids": {
     "tvdb_episode": 302863,
-    "tmdb_episode": 62584
+    "tmdb_episode": 62584,
+    "wikidata": "Q2385008"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3174698.001/voyage-au-bout-de-la-peur",

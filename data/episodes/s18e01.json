@@ -1,12 +1,13 @@
 {
   "id": "s18e01",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 379,
   "titles": {
     "en": "The Mook, the Chef, the Wife and Her Homer",
     "fr-FR": "Parrain par intérim",
     "fr-CA": "Pizza Nostra"
   },
   "production_code": "HABF15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 379,
   "external_ids": {
     "tvdb_episode": 308858,
-    "tmdb_episode": 62621
+    "tmdb_episode": 62621,
+    "wikidata": "Q2995837"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Mook,_the_Chef,_the_Wife_and_Her_Homer",

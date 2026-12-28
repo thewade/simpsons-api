@@ -1,12 +1,13 @@
 {
   "id": "s15e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 321,
   "titles": {
     "en": "Marge vs. Singles, Seniors, Childless Couples and Teens, and Gays",
     "fr-FR": "Allocutions familiales",
     "fr-CA": "Bébérama"
   },
   "production_code": "FABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 321,
   "external_ids": {
     "tvdb_episode": 55773,
-    "tmdb_episode": 62548
+    "tmdb_episode": 62548,
+    "wikidata": "Q2838621"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2677997.001/allocutions-familiales",

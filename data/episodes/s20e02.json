@@ -1,12 +1,13 @@
 {
   "id": "s20e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 422,
   "titles": {
     "en": "Lost Verizon",
     "fr-FR": "Fiston perdu",
     "fr-CA": "Fourgon cellulaire"
   },
   "production_code": "KABF15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 422,
   "external_ids": {
     "tvdb_episode": 392135,
-    "tmdb_episode": 62654
+    "tmdb_episode": 62654,
+    "wikidata": "Q2421417"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4036898.001/fiston-perdu",

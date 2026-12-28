@@ -1,12 +1,13 @@
 {
   "id": "s07e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 148,
   "titles": {
     "en": "Bart on the Road",
     "fr-FR": "Faux permis, vrais ennuis",
     "fr-CA": "Bart sur les routes"
   },
   "production_code": "3F17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 148,
   "external_ids": {
     "tvdb_episode": 55600,
-    "tmdb_episode": 62373
+    "tmdb_episode": 62373,
+    "wikidata": "Q2603430"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/3F17.html",

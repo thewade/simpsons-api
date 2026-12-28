@@ -1,12 +1,13 @@
 {
   "id": "s17e01",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 357,
   "titles": {
     "en": "Bonfire of the Manatees",
     "fr-FR": "Ma femme s'appelle reviens",
     "fr-CA": "La complainte des lamantins"
   },
   "production_code": "GABF18",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 357,
   "external_ids": {
     "tvdb_episode": 302862,
-    "tmdb_episode": 62603
+    "tmdb_episode": 62603,
+    "wikidata": "Q2662921"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3172188.001/ma-femme-s-appelle-reviens",

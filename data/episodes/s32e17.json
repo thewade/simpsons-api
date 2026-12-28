@@ -1,12 +1,13 @@
 {
   "id": "s32e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 701,
   "titles": {
     "en": "Uncut Femmes",
     "fr-FR": "Femmes à l'état brut",
     "fr-CA": "Une Marge sous influence"
   },
   "production_code": "QABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 701,
   "external_ids": {
     "tvdb_episode": 8175278,
-    "tmdb_episode": 2752755
+    "tmdb_episode": 2752755,
+    "wikidata": "Q105548857"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Uncut_Femmes",

@@ -1,12 +1,13 @@
 {
   "id": "s32e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 696,
   "titles": {
     "en": "Diary Queen",
     "fr-FR": "Reine du journal intime",
     "fr-CA": "Journal indigne"
   },
   "production_code": "QABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 696,
   "external_ids": {
     "tvdb_episode": 8007362,
-    "tmdb_episode": 2528753
+    "tmdb_episode": 2528753,
+    "wikidata": "Q104650574"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Diary_Queen",

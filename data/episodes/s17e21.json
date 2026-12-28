@@ -1,12 +1,13 @@
 {
   "id": "s17e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 377,
   "titles": {
     "en": "The Monkey Suit",
     "fr-FR": "Le Vrai Descendant du singe",
     "fr-CA": "Genèse d'aujourd'hui"
   },
   "production_code": "HABF14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 377,
   "external_ids": {
     "tvdb_episode": 307098,
-    "tmdb_episode": 62601
+    "tmdb_episode": 62601,
+    "wikidata": "Q2634195"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Monkey_Suit",

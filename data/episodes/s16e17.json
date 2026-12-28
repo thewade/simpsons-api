@@ -1,12 +1,13 @@
 {
   "id": "s16e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 352,
   "titles": {
     "en": "The Heartbroke Kid",
     "fr-FR": "La Grande Malbouffe",
     "fr-CA": "Le p'tit gros des glosettes"
   },
   "production_code": "GABF11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 352,
   "external_ids": {
     "tvdb_episode": 55804,
-    "tmdb_episode": 62570
+    "tmdb_episode": 62570,
+    "wikidata": "Q2891501"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2936294.001/la-grande-malbouffe-the-heartbroke-kid",

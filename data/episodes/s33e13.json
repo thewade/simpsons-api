@@ -1,12 +1,13 @@
 {
   "id": "s33e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 719,
   "titles": {
     "en": "Boyz N the Highlands",
     "fr-FR": "Les Hauteurs de l'horreur",
     "fr-CA": "Martin préfère la marche"
   },
   "production_code": "UABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 719,
   "external_ids": {
     "tvdb_episode": 8999439,
-    "tmdb_episode": 3529695
+    "tmdb_episode": 3529695,
+    "wikidata": "Q110551886"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Boyz_N_the_Highlands",

@@ -1,12 +1,13 @@
 {
   "id": "s13e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 278,
   "titles": {
     "en": "Jaws Wired Shut",
     "fr-FR": "Austère Homer",
     "fr-CA": "Le masque de fer blanc"
   },
   "production_code": "DABF05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 278,
   "external_ids": {
     "tvdb_episode": 55730,
-    "tmdb_episode": 62501
+    "tmdb_episode": 62501,
+    "wikidata": "Q2749888"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/DABF05.html",

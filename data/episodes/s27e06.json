@@ -1,12 +1,13 @@
 {
   "id": "s27e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 580,
   "titles": {
     "en": "Friend with Benefit",
     "fr-FR": "Une amie précieuse",
     "fr-CA": "Amie bénéficitaire"
   },
   "production_code": "TABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 580,
   "external_ids": {
     "tvdb_episode": 5278963,
-    "tmdb_episode": 1132940
+    "tmdb_episode": 1132940,
+    "wikidata": "Q21426041"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Friend_with_Benefit",

@@ -1,12 +1,13 @@
 {
   "id": "s22e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 478,
   "titles": {
     "en": "Angry Dad: The Movie",
     "fr-FR": "Papa furax : le film",
     "fr-CA": "Su-Père Choqué, le film"
   },
   "production_code": "NABF07",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 478,
   "external_ids": {
     "tvdb_episode": 3286771,
-    "tmdb_episode": 62699
+    "tmdb_episode": 62699,
+    "wikidata": "Q2581854"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619822.001/papa-furax-le-film",

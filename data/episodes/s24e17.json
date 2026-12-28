@@ -1,12 +1,13 @@
 {
   "id": "s24e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 525,
   "titles": {
     "en": "What Animated Women Want",
     "fr-FR": "Ce que veulent les femmes animées",
     "fr-CA": "Ce que femme de BD veut"
   },
   "production_code": "RABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 525,
   "external_ids": {
     "tvdb_episode": 4377355,
-    "tmdb_episode": 62746
+    "tmdb_episode": 62746,
+    "wikidata": "Q10904145"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.015/ce-que-veulent-les-femmes-animees",

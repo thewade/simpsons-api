@@ -1,12 +1,13 @@
 {
   "id": "s34e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 730,
   "titles": {
     "en": "One Angry Lisa",
     "fr-FR": "Lisa en colère",
     "fr-CA": "Une Lisa en colère"
   },
   "production_code": "UABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 730,
   "external_ids": {
     "tvdb_episode": 9311098,
-    "tmdb_episode": 3961025
+    "tmdb_episode": 3961025,
+    "wikidata": "Q113657440"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/One_Angry_Lisa",

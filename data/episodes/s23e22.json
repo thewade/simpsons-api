@@ -1,12 +1,13 @@
 {
   "id": "s23e22",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 508,
   "titles": {
     "en": "Lisa Goes Gaga",
     "fr-FR": "Lisa devient Gaga",
     "fr-CA": "Lisa vire Gaga"
   },
   "production_code": "PABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 508,
   "external_ids": {
     "tvdb_episode": 4289352,
-    "tmdb_episode": 62730
+    "tmdb_episode": 62730,
+    "wikidata": "Q861683"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_Goes_Gaga",

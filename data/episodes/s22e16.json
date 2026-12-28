@@ -1,12 +1,13 @@
 {
   "id": "s22e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 480,
   "titles": {
     "en": "A Midsummer's Nice Dream",
     "fr-FR": "Le Songe d'un ennui d'été",
     "fr-CA": "Le monde est moins stone"
   },
   "production_code": "NABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 480,
   "external_ids": {
     "tvdb_episode": 2845781,
-    "tmdb_episode": 62702
+    "tmdb_episode": 62702,
+    "wikidata": "Q3062627"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618767.001/songe-d-un-ennui-d-ete",

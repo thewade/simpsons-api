@@ -1,12 +1,13 @@
 {
   "id": "s19e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 419,
   "titles": {
     "en": "Mona Leaves-a",
     "fr-FR": "Mona de l'au-delà",
     "fr-CA": "Mal de mère"
   },
   "production_code": "KABF12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 419,
   "external_ids": {
     "tvdb_episode": 365753,
-    "tmdb_episode": 62632
+    "tmdb_episode": 62632,
+    "wikidata": "Q2332054"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mona_Leaves-a",

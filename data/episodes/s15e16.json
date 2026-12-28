@@ -1,12 +1,13 @@
 {
   "id": "s15e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 329,
   "titles": {
     "en": "The Wandering Juvie",
     "fr-FR": "Fugue pour menottes à quatre mains",
     "fr-CA": "La forte du pénitencier"
   },
   "production_code": "FABF11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 329,
   "external_ids": {
     "tvdb_episode": 55781,
-    "tmdb_episode": 62544
+    "tmdb_episode": 62544,
+    "wikidata": "Q3090575"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2722600.001/fugue-pour-menotte-a-4-mains-wandering-juvie",

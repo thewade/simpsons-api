@@ -1,11 +1,12 @@
 {
   "id": "s37e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 795,
   "titles": {
     "en": "Bad Boys...For Life?",
     "fr-FR": "Mauvais Garçon pour la vie"
   },
   "production_code": "36ABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -19,10 +20,10 @@
       "country": "FR"
     }
   ],
-  "overall_number": 795,
   "external_ids": {
     "tvdb_episode": 11324998,
-    "tmdb_episode": 6540949
+    "tmdb_episode": 6540949,
+    "wikidata": "Q136704224"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bad_Boys..._for_Life%3F",

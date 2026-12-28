@@ -1,12 +1,13 @@
 {
   "id": "s03e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 52,
   "titles": {
     "en": "Homer at the Bat",
     "fr-FR": "Homer la foudre",
     "fr-CA": "Homer au bâton"
   },
   "production_code": "8F13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 52,
   "external_ids": {
     "tvdb_episode": 55503,
-    "tmdb_episode": 62284
+    "tmdb_episode": 62284,
+    "wikidata": "Q2662792"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F13.html",

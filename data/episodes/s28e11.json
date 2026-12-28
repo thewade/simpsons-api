@@ -1,12 +1,13 @@
 {
   "id": "s28e11",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 607,
   "titles": {
     "en": "Pork and Burns",
     "fr-FR": "Cochon de Burns",
     "fr-CA": "Porc d'attache"
   },
   "production_code": "WABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 607,
   "external_ids": {
     "tvdb_episode": 5861448,
-    "tmdb_episode": 1251127
+    "tmdb_episode": 1251127,
+    "wikidata": "Q28154640"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Pork_and_Burns",

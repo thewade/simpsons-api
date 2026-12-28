@@ -1,12 +1,13 @@
 {
   "id": "s31e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 672,
   "titles": {
     "en": "Bobby, It's Cold Outside",
     "fr-FR": "Bobby, il fait froid dehors",
     "fr-CA": "Entre le Bob et l'âne gris"
   },
   "production_code": "ZABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 672,
   "external_ids": {
     "tvdb_episode": 7460303,
-    "tmdb_episode": 1987529
+    "tmdb_episode": 1987529,
+    "wikidata": "Q77092475"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bobby,_It's_Cold_Outside",

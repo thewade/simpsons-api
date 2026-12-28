@@ -1,12 +1,13 @@
 {
   "id": "s12e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 266,
   "titles": {
     "en": "Trilogy of Error",
     "fr-FR": "Triple Erreur",
     "fr-CA": "Si tu donnes un pouce..."
   },
   "production_code": "CABF14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 266,
   "external_ids": {
     "tvdb_episode": 55718,
-    "tmdb_episode": 62483
+    "tmdb_episode": 62483,
+    "wikidata": "Q2975730"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1847914.001/triple-erreur-trilogy-of-error",

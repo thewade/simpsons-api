@@ -1,12 +1,13 @@
 {
   "id": "s09e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 180,
   "titles": {
     "en": "The Principal and the Pauper",
     "fr-FR": "Le Principal principal",
     "fr-CA": "Le principal principal"
   },
   "production_code": "4F23",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 180,
   "external_ids": {
     "tvdb_episode": 55632,
-    "tmdb_episode": 62414
+    "tmdb_episode": 62414,
+    "wikidata": "Q2615578"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F23.html",

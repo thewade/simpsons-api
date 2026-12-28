@@ -1,12 +1,13 @@
 {
   "id": "s03e11",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 46,
   "titles": {
     "en": "Burns Verkaufen der Kraftwerk",
     "fr-FR": "Burns Verkaufen der Kraftwerk",
     "fr-CA": "Burns vend la centrale"
   },
   "production_code": "8F09",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 46,
   "external_ids": {
     "tvdb_episode": 55497,
-    "tmdb_episode": 62264
+    "tmdb_episode": 62264,
+    "wikidata": "Q1388973"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F09.html",

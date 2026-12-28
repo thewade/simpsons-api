@@ -1,12 +1,13 @@
 {
   "id": "s02e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 20,
   "titles": {
     "en": "Bart vs. Thanksgiving",
     "fr-FR": "La Fugue de Bart",
     "fr-CA": "Mauvaise farce"
   },
   "production_code": "7F07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 20,
   "external_ids": {
     "tvdb_episode": 55471,
-    "tmdb_episode": 62258
+    "tmdb_episode": 62258,
+    "wikidata": "Q1439572"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F07.html",

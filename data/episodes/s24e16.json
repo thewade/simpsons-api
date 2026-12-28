@@ -1,12 +1,13 @@
 {
   "id": "s24e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 524,
   "titles": {
     "en": "Dark Knight Court",
     "fr-FR": "Super Zéro",
     "fr-CA": "Le chevalier gris"
   },
   "production_code": "RABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 524,
   "external_ids": {
     "tvdb_episode": 4377354,
-    "tmdb_episode": 62752
+    "tmdb_episode": 62752,
+    "wikidata": "Q7589627"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_708731.014/super-zero-dark",

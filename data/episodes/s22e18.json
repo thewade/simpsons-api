@@ -1,12 +1,13 @@
 {
   "id": "s22e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 482,
   "titles": {
     "en": "The Great Simpsina",
     "fr-FR": "La Grande Simpsina",
     "fr-CA": "La grande Simpsina"
   },
   "production_code": "NABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 482,
   "external_ids": {
     "tvdb_episode": 3286751,
-    "tmdb_episode": 62704
+    "tmdb_episode": 62704,
+    "wikidata": "Q3062953"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4620374.001/la-grande-simpsina",

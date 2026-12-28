@@ -1,12 +1,13 @@
 {
   "id": "s29e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 639,
   "titles": {
     "en": "Flanders' Ladder",
     "fr-FR": "L'Échelle de Flanders",
     "fr-CA": "Connexion inter-Ned"
   },
   "production_code": "XABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 639,
   "external_ids": {
     "tvdb_episode": 6639014,
-    "tmdb_episode": 1472127
+    "tmdb_episode": 1472127,
+    "wikidata": "Q53858067"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_815152.015/l-echelle-de-flanders",

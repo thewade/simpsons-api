@@ -1,12 +1,13 @@
 {
   "id": "s08e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 167,
   "titles": {
     "en": "The Itchy & Scratchy & Poochie Show",
     "fr-FR": "Itchy, Scratchy et Poochie",
     "fr-CA": "Itchy & Scratchy et Poochie"
   },
   "production_code": "4F12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 167,
   "external_ids": {
     "tvdb_episode": 55619,
-    "tmdb_episode": 62387
+    "tmdb_episode": 62387,
+    "wikidata": "Q2615008"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_757108.001/itchy-scratchy-et-poochie",

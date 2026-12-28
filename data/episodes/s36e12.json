@@ -1,12 +1,13 @@
 {
   "id": "s36e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 783,
   "titles": {
     "en": "The Flandshees of Innersimpson",
     "fr-FR": "Les Flandshees d'Innersimpson",
     "fr-CA": "Flanders contre-attaque"
   },
   "production_code": "36ABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network_episode_number": 12
     }
   ],
-  "overall_number": 783,
   "external_ids": {
     "tvdb_episode": 10928598,
-    "tmdb_episode": 5928120
+    "tmdb_episode": 5928120,
+    "wikidata": "Q132643202"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Flandshees_of_Innersimpson",

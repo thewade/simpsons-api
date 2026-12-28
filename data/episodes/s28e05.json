@@ -1,12 +1,13 @@
 {
   "id": "s28e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 601,
   "titles": {
     "en": "Trust but Clarify",
     "fr-FR": "Faites confiance mais clarifiez",
     "fr-CA": "Poison-Clown"
   },
   "production_code": "VABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 601,
   "external_ids": {
     "tvdb_episode": 5745491,
-    "tmdb_episode": 1233504
+    "tmdb_episode": 1233504,
+    "wikidata": "Q27510881"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Trust_but_Clarify",

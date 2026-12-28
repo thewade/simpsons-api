@@ -1,12 +1,13 @@
 {
   "id": "s15e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 334,
   "titles": {
     "en": "Bart-Mangled Banner",
     "fr-FR": "Le Drapeau... potin de Bart",
     "fr-CA": "L'amer drapeau"
   },
   "production_code": "FABF17",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 334,
   "external_ids": {
     "tvdb_episode": 55786,
-    "tmdb_episode": 62540
+    "tmdb_episode": 62540,
+    "wikidata": "Q3222444"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2701314.001/le-drapeau-potin-de-bart-bart-mangled-banner",

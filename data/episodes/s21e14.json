@@ -1,12 +1,13 @@
 {
   "id": "s21e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 455,
   "titles": {
     "en": "Postcards from the Wedge",
     "fr-FR": "Élémentaire, mon cher Simpson",
     "fr-CA": "Diviser pour mieux niaiser"
   },
   "production_code": "MABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 455,
   "external_ids": {
     "tvdb_episode": 1765661,
-    "tmdb_episode": 62682
+    "tmdb_episode": 62682,
+    "wikidata": "Q1485782"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4352279.001/elementaire-mon-cher-simpson",

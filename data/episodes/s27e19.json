@@ -1,12 +1,13 @@
 {
   "id": "s27e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 593,
   "titles": {
     "en": "Fland Canyon",
     "fr-FR": "Fland canyon",
     "fr-CA": "T'es-tu comme une mule ?"
   },
   "production_code": "VABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 593,
   "external_ids": {
     "tvdb_episode": 5541949,
-    "tmdb_episode": 1184942
+    "tmdb_episode": 1184942,
+    "wikidata": "Q23907653"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Fland_Canyon",

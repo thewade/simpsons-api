@@ -1,12 +1,13 @@
 {
   "id": "s23e20",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 506,
   "titles": {
     "en": "The Spy Who Learned Me",
     "fr-FR": "L'Espion qui m'aidait",
     "fr-CA": "Bons baisers de Springfield"
   },
   "production_code": "PABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 506,
   "external_ids": {
     "tvdb_episode": 4289351,
-    "tmdb_episode": 62729
+    "tmdb_episode": 62729,
+    "wikidata": "Q2336061"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Spy_Who_Learned_Me",

@@ -1,12 +1,13 @@
 {
   "id": "s13e04",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 273,
   "titles": {
     "en": "A Hunka Hunka Burns in Love",
     "fr-FR": "Aphrodite Burns",
     "fr-CA": "Burns l'aime, elle non plus"
   },
   "production_code": "CABF18",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 273,
   "external_ids": {
     "tvdb_episode": 55725,
-    "tmdb_episode": 62503
+    "tmdb_episode": 62503,
+    "wikidata": "Q612690"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2124779.001/aphrodite-burns",

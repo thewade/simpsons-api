@@ -1,11 +1,12 @@
 {
   "id": "s37e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 793,
   "titles": {
     "en": "Treehouse of Horror XXXVI",
     "fr-FR": "Simpson Horror Show XXXVI"
   },
   "production_code": "36ABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -19,10 +20,10 @@
       "country": "FR"
     }
   ],
-  "overall_number": 793,
   "external_ids": {
     "tvdb_episode": 11324996,
-    "tmdb_episode": 6540948
+    "tmdb_episode": 6540948,
+    "wikidata": "Q136560003"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXXVI",

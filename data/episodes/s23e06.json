@@ -1,12 +1,13 @@
 {
   "id": "s23e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 492,
   "titles": {
     "en": "The Book Job",
     "fr-FR": "Le Coup du bouquin",
     "fr-CA": "Plan fouéreux"
   },
   "production_code": "NABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 492,
   "external_ids": {
     "tvdb_episode": 4195097,
-    "tmdb_episode": 62715
+    "tmdb_episode": 62715,
+    "wikidata": "Q2704474"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4800911.001/le-coup-du-bouquin",

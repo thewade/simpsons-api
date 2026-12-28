@@ -1,12 +1,13 @@
 {
   "id": "s34e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 745,
   "titles": {
     "en": "Pin Gal",
     "fr-FR": "Jeu de quilles",
     "fr-CA": "Devoir de réserve"
   },
   "production_code": "OABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 745,
   "external_ids": {
     "tvdb_episode": 9624913,
-    "tmdb_episode": 4166369
+    "tmdb_episode": 4166369,
+    "wikidata": "Q117238053"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Pin_Gal",

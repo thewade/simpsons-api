@@ -29,7 +29,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 55653,
-    "tmdb_episode": 62412
+    "tmdb_episode": 62412,
+    "wikidata": "Q2615891"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1048477.001/l-abominable-homer-des-neiges",

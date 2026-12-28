@@ -1,12 +1,13 @@
 {
   "id": "s10e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 221,
   "titles": {
     "en": "Simpsons Bible Stories",
     "fr-FR": "Les Simpson dans la Bible",
     "fr-CA": "Histoires bibliques"
   },
   "production_code": "AABF14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 221,
   "external_ids": {
     "tvdb_episode": 55673,
-    "tmdb_episode": 62435
+    "tmdb_episode": 62435,
+    "wikidata": "Q111693"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1300454.001/les-simpson-dans-la-bible",

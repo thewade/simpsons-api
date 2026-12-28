@@ -1,12 +1,13 @@
 {
   "id": "s18e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 398,
   "titles": {
     "en": "Stop or My Dog Will Shoot",
     "fr-FR": "Petit Papa Noël super flic",
     "fr-CA": "Bon Chien, Bad Cop"
   },
   "production_code": "JABF12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 398,
   "external_ids": {
     "tvdb_episode": 319718,
-    "tmdb_episode": 62611
+    "tmdb_episode": 62611,
+    "wikidata": "Q3107073"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3454059.001/petit-papa-noel-superflic",

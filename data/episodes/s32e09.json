@@ -1,12 +1,13 @@
 {
   "id": "s32e09",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 693,
   "titles": {
     "en": "Sorry Not Sorry",
     "fr-FR": "Pas d'excuse",
     "fr-CA": "Désœuvré, libéré"
   },
   "production_code": "QABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 693,
   "external_ids": {
     "tvdb_episode": 7948522,
-    "tmdb_episode": 2505404
+    "tmdb_episode": 2505404,
+    "wikidata": "Q101175795"
   },
   "links": {
     "wikipedia": null,

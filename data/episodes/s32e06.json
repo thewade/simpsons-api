@@ -1,12 +1,13 @@
 {
   "id": "s32e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 690,
   "titles": {
     "en": "Podcast News",
     "fr-FR": "Podcast News",
     "fr-CA": "Dans mon balado"
   },
   "production_code": "ZABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 690,
   "external_ids": {
     "tvdb_episode": 8007354,
-    "tmdb_episode": 2470481
+    "tmdb_episode": 2470481,
+    "wikidata": "Q100724804"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Podcast_News",

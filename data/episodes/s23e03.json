@@ -1,12 +1,13 @@
 {
   "id": "s23e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 489,
   "titles": {
     "en": "Treehouse of Horror XXII",
     "fr-FR": "Simpson Horror Show XXII",
     "fr-CA": "Spécial d'Halloween XXII"
   },
   "production_code": "NABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 489,
   "external_ids": {
     "tvdb_episode": 4164544,
-    "tmdb_episode": 62713
+    "tmdb_episode": 62713,
+    "wikidata": "Q1033309"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4797944.001/simpsons-horror-show-xxii",

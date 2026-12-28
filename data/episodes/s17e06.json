@@ -1,12 +1,13 @@
 {
   "id": "s17e06",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 362,
   "titles": {
     "en": "See Homer Run",
     "fr-FR": "Homer maire !",
     "fr-CA": "Si la tendance a pas de maintien"
   },
   "production_code": "GABF21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 362,
   "external_ids": {
     "tvdb_episode": 302867,
-    "tmdb_episode": 62585
+    "tmdb_episode": 62585,
+    "wikidata": "Q2064546"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/See_Homer_Run",

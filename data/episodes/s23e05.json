@@ -1,12 +1,13 @@
 {
   "id": "s23e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 491,
   "titles": {
     "en": "The Food Wife",
     "fr-FR": "La Gourmète",
     "fr-CA": "La clique sur un plateau d'argent"
   },
   "production_code": "NABF20",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 491,
   "external_ids": {
     "tvdb_episode": 4186617,
-    "tmdb_episode": 62716
+    "tmdb_episode": 62716,
+    "wikidata": "Q2601194"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4799693.001/la-gourmette",

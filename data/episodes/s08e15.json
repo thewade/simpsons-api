@@ -1,12 +1,13 @@
 {
   "id": "s08e15",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 168,
   "titles": {
     "en": "Homer's Phobia",
     "fr-FR": "La Phobie d'Homer",
     "fr-CA": "La phobie d'Homer"
   },
   "production_code": "4F11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 168,
   "external_ids": {
     "tvdb_episode": 55620,
-    "tmdb_episode": 62383
+    "tmdb_episode": 62383,
+    "wikidata": "Q1626049"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_738472.001/la-phobie-d-homer",

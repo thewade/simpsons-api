@@ -1,12 +1,13 @@
 {
   "id": "s36e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 771,
   "titles": {
     "en": "Desperately Seeking Lisa",
     "fr-FR": "Recherche Lisa désespérément",
     "fr-CA": "Recherche Lisa désespérément"
   },
   "production_code": "35ABF18",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network_episode_number": 3
     }
   ],
-  "overall_number": 771,
   "external_ids": {
     "tvdb_episode": 10730779,
-    "tmdb_episode": 5474938
+    "tmdb_episode": 5474938,
+    "wikidata": "Q130452960"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Desperately_Seeking_Lisa",

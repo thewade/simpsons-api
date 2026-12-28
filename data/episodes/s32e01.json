@@ -1,12 +1,13 @@
 {
   "id": "s32e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 685,
   "titles": {
     "en": "Undercover Burns",
     "fr-FR": "Burns infiltré",
     "fr-CA": "Le milionnaire masqué"
   },
   "production_code": "ZABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 685,
   "external_ids": {
     "tvdb_episode": 7827227,
-    "tmdb_episode": 2354524
+    "tmdb_episode": 2354524,
+    "wikidata": "Q98974363"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Undercover_Burns",

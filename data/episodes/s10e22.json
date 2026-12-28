@@ -1,12 +1,13 @@
 {
   "id": "s10e22",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 225,
   "titles": {
     "en": "They Saved Lisa's Brain",
     "fr-FR": "Les Gros Q.I.",
     "fr-CA": "La Bande des Q.I."
   },
   "production_code": "AABF18",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 225,
   "external_ids": {
     "tvdb_episode": 55677,
-    "tmdb_episode": 62433
+    "tmdb_episode": 62433,
+    "wikidata": "Q2618908"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF18.html",

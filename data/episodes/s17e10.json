@@ -1,12 +1,13 @@
 {
   "id": "s17e10",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 366,
   "titles": {
     "en": "Homer's Paternity Coot",
     "fr-FR": "Les deux font le père",
     "fr-CA": "Voyage au fond du père"
   },
   "production_code": "HABF03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 366,
   "external_ids": {
     "tvdb_episode": 302871,
-    "tmdb_episode": 62593
+    "tmdb_episode": 62593,
+    "wikidata": "Q3236317"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3209758.001/les-deux-font-le-pere",

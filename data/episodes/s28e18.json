@@ -1,12 +1,13 @@
 {
   "id": "s28e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 614,
   "titles": {
     "en": "A Father's Watch",
     "fr-FR": "La Montre paternelle",
     "fr-CA": "Le Vieil Homme et l'amer"
   },
   "production_code": "WABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 614,
   "external_ids": {
     "tvdb_episode": 5978612,
-    "tmdb_episode": 1281176
+    "tmdb_episode": 1281176,
+    "wikidata": "Q28977038"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/A_Father's_Watch",

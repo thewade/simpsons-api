@@ -1,12 +1,13 @@
 {
   "id": "s28e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 612,
   "titles": {
     "en": "Kamp Krustier",
     "fr-FR": "Kamp Krusty",
     "fr-CA": "Le Krusty de camp"
   },
   "production_code": "WABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 612,
   "external_ids": {
     "tvdb_episode": 5963131,
-    "tmdb_episode": 1273071
+    "tmdb_episode": 1273071,
+    "wikidata": "Q28910453"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Kamp_Krustier",

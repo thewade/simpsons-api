@@ -1,12 +1,13 @@
 {
   "id": "s27e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 592,
   "titles": {
     "en": "How Lisa Got Her Marge Back",
     "fr-FR": "Lisa retrouve Marge",
     "fr-CA": "Vivre dans la Marge"
   },
   "production_code": "VABF11",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 592,
   "external_ids": {
     "tvdb_episode": 5541948,
-    "tmdb_episode": 1184941
+    "tmdb_episode": 1184941,
+    "wikidata": "Q23772721"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/How_Lisa_Got_Her_Marge_Back",

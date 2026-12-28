@@ -1,12 +1,13 @@
 {
   "id": "s15e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 333,
   "titles": {
     "en": "The Way We Weren't",
     "fr-FR": "Ma plus belle histoire d'amour, c'est toi",
     "fr-CA": "Donne-moi ta bouche"
   },
   "production_code": "FABF13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 333,
   "external_ids": {
     "tvdb_episode": 55785,
-    "tmdb_episode": 62547
+    "tmdb_episode": 62547,
+    "wikidata": "Q2719882"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2700063.001/ma-plus-belle-histoire-d-amour-c-est-toi-the-way-we-weren-t",

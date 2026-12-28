@@ -1,12 +1,13 @@
 {
   "id": "s13e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 288,
   "titles": {
     "en": "The Sweetest Apu",
     "fr-FR": "Apu puni",
     "fr-CA": "Apu de souffle"
   },
   "production_code": "DABF14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 288,
   "external_ids": {
     "tvdb_episode": 55740,
-    "tmdb_episode": 62512
+    "tmdb_episode": 62512,
+    "wikidata": "Q2859074"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Sweetest_Apu",

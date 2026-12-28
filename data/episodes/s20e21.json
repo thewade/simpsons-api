@@ -1,12 +1,13 @@
 {
   "id": "s20e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 441,
   "titles": {
     "en": "Coming to Homerica",
     "fr-FR": "Un prince à New-Orge",
     "fr-CA": "Faites le mur, pas la guerre"
   },
   "production_code": "LABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 441,
   "external_ids": {
     "tvdb_episode": 445724,
-    "tmdb_episode": 62659
+    "tmdb_episode": 62659,
+    "wikidata": "Q2657514"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4061066.001/un-prince-a-new-orge",

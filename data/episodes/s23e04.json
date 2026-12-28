@@ -1,12 +1,13 @@
 {
   "id": "s23e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 490,
   "titles": {
     "en": "Replaceable You",
     "fr-FR": "Remplaçable",
     "fr-CA": "Ouate de phoque"
   },
   "production_code": "NABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 490,
   "external_ids": {
     "tvdb_episode": 4186616,
-    "tmdb_episode": 62714
+    "tmdb_episode": 62714,
+    "wikidata": "Q2601940"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4798457.001/remplacable",

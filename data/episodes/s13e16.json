@@ -1,12 +1,13 @@
 {
   "id": "s13e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 285,
   "titles": {
     "en": "Weekend at Burnsie's",
     "fr-FR": "L'Herbe médicinale",
     "fr-CA": "Stone, Homer est stone"
   },
   "production_code": "DABF11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 285,
   "external_ids": {
     "tvdb_episode": 55737,
-    "tmdb_episode": 62516
+    "tmdb_episode": 62516,
+    "wikidata": "Q2443344"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Weekend_at_Burnsie's",

@@ -1,12 +1,13 @@
 {
   "id": "s15e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 326,
   "titles": {
     "en": "Smart and Smarter",
     "fr-FR": "Quel gros Q.I. !",
     "fr-CA": "Génie en herbe"
   },
   "production_code": "FABF09",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 326,
   "external_ids": {
     "tvdb_episode": 55778,
-    "tmdb_episode": 62557
+    "tmdb_episode": 62557,
+    "wikidata": "Q2584768"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2712805.001/quel-gros-q-i",

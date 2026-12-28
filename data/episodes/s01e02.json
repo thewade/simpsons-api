@@ -1,12 +1,13 @@
 {
   "id": "s01e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 2,
   "titles": {
     "en": "Bart the Genius",
     "fr-FR": "Bart le génie",
     "fr-CA": "Bart le génie"
   },
   "production_code": "7G02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Super Écran"
     }
   ],
-  "overall_number": 2,
   "external_ids": {
     "tvdb_episode": 55453,
-    "tmdb_episode": 62227
+    "tmdb_episode": 62227,
+    "wikidata": "Q840556"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G02.html",

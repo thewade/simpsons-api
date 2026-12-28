@@ -1,12 +1,13 @@
 {
   "id": "s13e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 287,
   "titles": {
     "en": "I Am Furious Yellow",
     "fr-FR": "Papa furax",
     "fr-CA": "Su-Père Choqué"
   },
   "production_code": "DABF13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 287,
   "external_ids": {
     "tvdb_episode": 55739,
-    "tmdb_episode": 62508
+    "tmdb_episode": 62508,
+    "wikidata": "Q3362748"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/I_Am_Furious_(Yellow)",

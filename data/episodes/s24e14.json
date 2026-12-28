@@ -1,12 +1,13 @@
 {
   "id": "s24e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 522,
   "titles": {
     "en": "Gorgeous Grampa",
     "fr-FR": "Charmeur grand-père",
     "fr-CA": "Grand-p'pa le magnifique"
   },
   "production_code": "RABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 522,
   "external_ids": {
     "tvdb_episode": 4377353,
-    "tmdb_episode": 1005926
+    "tmdb_episode": 1005926,
+    "wikidata": "Q4273373"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.017/charmeur-grand-pere",

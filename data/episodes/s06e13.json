@@ -1,12 +1,13 @@
 {
   "id": "s06e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 116,
   "titles": {
     "en": "And Maggie Makes Three",
     "fr-FR": "Et avec Maggie ça fait trois",
     "fr-CA": "Et de trois pour Maggie"
   },
   "production_code": "2F10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 116,
   "external_ids": {
     "tvdb_episode": 55567,
-    "tmdb_episode": 62347
+    "tmdb_episode": 62347,
+    "wikidata": "Q2598367"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_168876.001/et-avec-maggie-ca-fait-trois",

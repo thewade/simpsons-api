@@ -1,12 +1,13 @@
 {
   "id": "s08e23",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 176,
   "titles": {
     "en": "Homer's Enemy",
     "fr-FR": "L'Ennemi d'Homer",
     "fr-CA": "L'ennemi d'Homer"
   },
   "production_code": "4F19",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 176,
   "external_ids": {
     "tvdb_episode": 55628,
-    "tmdb_episode": 62399
+    "tmdb_episode": 62399,
+    "wikidata": "Q2979779"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_789930.001/l-ennemi-d-homer",

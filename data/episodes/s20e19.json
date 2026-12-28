@@ -1,12 +1,13 @@
 {
   "id": "s20e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 439,
   "titles": {
     "en": "Waverly Hills 9-0-2-1-D'oh",
     "fr-FR": "Une adresse chic",
     "fr-CA": "Chambre en haute ville"
   },
   "production_code": "LABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 439,
   "external_ids": {
     "tvdb_episode": 420658,
-    "tmdb_episode": 62649
+    "tmdb_episode": 62649,
+    "wikidata": "Q2634371"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4056296.001/une-adresse-chic",

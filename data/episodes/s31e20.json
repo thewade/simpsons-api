@@ -1,12 +1,13 @@
 {
   "id": "s31e20",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 682,
   "titles": {
     "en": "Warrin' Priests Part Two",
     "fr-FR": "Prêtres en guerre (Partie 2)",
     "fr-CA": "Prêtre, pas prête, j'y vas (Partie 2)"
   },
   "production_code": "ZABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 682,
   "external_ids": {
     "tvdb_episode": 7644963,
-    "tmdb_episode": 2234006
+    "tmdb_episode": 2234006,
+    "wikidata": "Q89281061"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Warrin'_Priests",

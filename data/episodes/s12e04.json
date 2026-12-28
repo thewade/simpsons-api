@@ -1,12 +1,13 @@
 {
   "id": "s12e04",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 252,
   "titles": {
     "en": "Lisa the Tree Hugger",
     "fr-FR": "Touche pas à ma forêt",
     "fr-CA": "Lisa sauve la planète"
   },
   "production_code": "CABF01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 252,
   "external_ids": {
     "tvdb_episode": 55704,
-    "tmdb_episode": 62475
+    "tmdb_episode": 62475,
+    "wikidata": "Q2753077"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF01.html",

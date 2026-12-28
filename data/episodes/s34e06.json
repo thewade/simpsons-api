@@ -1,12 +1,13 @@
 {
   "id": "s34e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 734,
   "titles": {
     "en": "Treehouse of Horror XXXIII",
     "fr-FR": "Simpson Horror Show XXXIII",
     "fr-CA": "Spécial d'Halloween XXXIII"
   },
   "production_code": "UABF18",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 734,
   "external_ids": {
     "tvdb_episode": 9371326,
-    "tmdb_episode": 3983576
+    "tmdb_episode": 3983576,
+    "wikidata": "Q110218326"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXXIII",

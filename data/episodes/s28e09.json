@@ -1,12 +1,13 @@
 {
   "id": "s28e09",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 605,
   "titles": {
     "en": "The Last Traction Hero",
     "fr-FR": "Une journée particulière",
     "fr-CA": "Fractures impayées"
   },
   "production_code": "WABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 605,
   "external_ids": {
     "tvdb_episode": 5822388,
-    "tmdb_episode": 1241321
+    "tmdb_episode": 1241321,
+    "wikidata": "Q27967482"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Last_Traction_Hero",

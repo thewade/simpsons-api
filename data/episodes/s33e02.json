@@ -1,12 +1,13 @@
 {
   "id": "s33e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 708,
   "titles": {
     "en": "Bart's In Jail",
     "fr-FR": "Bart est en prison",
     "fr-CA": "Le Bart du pénitencier"
   },
   "production_code": "QABF18",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 708,
   "external_ids": {
     "tvdb_episode": 8653000,
-    "tmdb_episode": 3143787
+    "tmdb_episode": 3143787,
+    "wikidata": "Q108496368"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart's_in_Jail!",

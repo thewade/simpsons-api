@@ -1,12 +1,13 @@
 {
   "id": "s27e15",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 589,
   "titles": {
     "en": "Lisa the Veterinarian",
     "fr-FR": "Lisa vétérinaire",
     "fr-CA": "Lisa, apprentie vétérinaire"
   },
   "production_code": "VABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 589,
   "external_ids": {
     "tvdb_episode": 5278970,
-    "tmdb_episode": 1172007
+    "tmdb_episode": 1172007,
+    "wikidata": "Q23011120"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Lisa_the_Veterinarian",

@@ -1,12 +1,13 @@
 {
   "id": "s33e09",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 715,
   "titles": {
     "en": "Mothers and Other Strangers",
     "fr-FR": "Les Mères et les Autres Étrangers",
     "fr-CA": "Je voudrais voir la mère"
   },
   "production_code": "UABF02",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 715,
   "external_ids": {
     "tvdb_episode": 8766832,
-    "tmdb_episode": 3271556
+    "tmdb_episode": 3271556,
+    "wikidata": "Q109276619"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mothers_and_Other_Strangers",

@@ -1,12 +1,13 @@
 {
   "id": "s33e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 710,
   "titles": {
     "en": "The Wayz We Were",
     "fr-FR": "Comment nous étions",
     "fr-CA": "Chacun son chemin"
   },
   "production_code": "QABF19",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 710,
   "external_ids": {
     "tvdb_episode": 8748723,
-    "tmdb_episode": 3240606
+    "tmdb_episode": 3240606,
+    "wikidata": "Q108726367"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Wayz_We_Were",

@@ -1,12 +1,13 @@
 {
   "id": "s15e10",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 323,
   "titles": {
     "en": "Diatribe of a Mad Housewife",
     "fr-FR": "Tout un roman !",
     "fr-CA": "Le roman-savon de Marge"
   },
   "production_code": "FABF05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 323,
   "external_ids": {
     "tvdb_episode": 55775,
-    "tmdb_episode": 62551
+    "tmdb_episode": 62551,
+    "wikidata": "Q3304132"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2688111.001/tout-un-roman-diatribe-of-a-mad-housewife",

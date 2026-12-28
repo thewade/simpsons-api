@@ -1,12 +1,13 @@
 {
   "id": "s32e22",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 706,
   "titles": {
     "en": "The Last Barfighter",
     "fr-FR": "Le Dernier Combattant de bar",
     "fr-CA": "Le goût de l'eau"
   },
   "production_code": "QABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 706,
   "external_ids": {
     "tvdb_episode": 8295098,
-    "tmdb_episode": 2804134
+    "tmdb_episode": 2804134,
+    "wikidata": "Q106869932"
   },
   "links": {
     "wikipedia": null,

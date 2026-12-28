@@ -1,12 +1,13 @@
 {
   "id": "s26e20",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 572,
   "titles": {
     "en": "Let's Go Fly a Coot",
     "fr-FR": "Les Vieux Coucous",
     "fr-CA": "Fête des pairs"
   },
   "production_code": "TABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 572,
   "external_ids": {
     "tvdb_episode": 5137483,
-    "tmdb_episode": 1050973
+    "tmdb_episode": 1050973,
+    "wikidata": "Q19844539"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_759746.015/les-vieux-coucous",

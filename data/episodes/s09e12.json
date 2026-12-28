@@ -1,12 +1,13 @@
 {
   "id": "s09e12",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 190,
   "titles": {
     "en": "Bart Carny",
     "fr-FR": "Un drôle de manège",
     "fr-CA": "Un drôle de manège"
   },
   "production_code": "5F08",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 190,
   "external_ids": {
     "tvdb_episode": 55642,
-    "tmdb_episode": 62424
+    "tmdb_episode": 62424,
+    "wikidata": "Q2341848"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_985058.001/un-drole-de-manege",

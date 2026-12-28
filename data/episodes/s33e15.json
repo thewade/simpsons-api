@@ -1,12 +1,13 @@
 {
   "id": "s33e15",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 721,
   "titles": {
     "en": "Bart the Cool Kid",
     "fr-FR": "Bart le gamin cool",
     "fr-CA": "Moi, mes souliers ...."
   },
   "production_code": "UABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 721,
   "external_ids": {
     "tvdb_episode": 9028192,
-    "tmdb_episode": 3529697
+    "tmdb_episode": 3529697,
+    "wikidata": "Q111043551"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_the_Cool_Kid",

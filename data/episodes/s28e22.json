@@ -1,12 +1,13 @@
 {
   "id": "s28e22",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 618,
   "titles": {
     "en": "Dogtown",
     "fr-FR": "Une ville de chiens",
     "fr-CA": "Une ville de chiens"
   },
   "production_code": "WABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 618,
   "external_ids": {
     "tvdb_episode": 6028563,
-    "tmdb_episode": 1310684
+    "tmdb_episode": 1310684,
+    "wikidata": "Q30013467"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Dogtown_(The_Simpsons)",

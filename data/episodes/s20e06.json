@@ -1,12 +1,13 @@
 {
   "id": "s20e06",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 426,
   "titles": {
     "en": "Homer and Lisa Exchange Cross Words",
     "fr-FR": "Échange de mots croisés",
     "fr-CA": "Maux croisés"
   },
   "production_code": "KABF19",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 426,
   "external_ids": {
     "tvdb_episode": 406636,
-    "tmdb_episode": 62652
+    "tmdb_episode": 62652,
+    "wikidata": "Q3109722"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4042522.001/echange-de-mots-croises",

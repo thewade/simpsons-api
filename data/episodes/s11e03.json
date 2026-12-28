@@ -1,12 +1,13 @@
 {
   "id": "s11e03",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 229,
   "titles": {
     "en": "Guess Who's Coming to Criticize Dinner?",
     "fr-FR": "La Critique de lard",
     "fr-CA": "Devine qui vient critiquer le dîner"
   },
   "production_code": "AABF21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 229,
   "external_ids": {
     "tvdb_episode": 55681,
-    "tmdb_episode": 62465
+    "tmdb_episode": 62465,
+    "wikidata": "Q2356804"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF21.html",

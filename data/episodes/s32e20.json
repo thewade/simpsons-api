@@ -1,12 +1,13 @@
 {
   "id": "s32e20",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 704,
   "titles": {
     "en": "Mother and Child Reunion",
     "fr-FR": "Retrouvailles mère-fille",
     "fr-CA": "Un tarot de lousse"
   },
   "production_code": "QABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 704,
   "external_ids": {
     "tvdb_episode": 8295096,
-    "tmdb_episode": 2804133
+    "tmdb_episode": 2804133,
+    "wikidata": "Q106559599"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mother_and_Child_Reunion_(The_Simpsons)",

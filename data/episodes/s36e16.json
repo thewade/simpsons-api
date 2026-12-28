@@ -1,11 +1,12 @@
 {
   "id": "s36e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 788,
   "titles": {
     "en": "Stew Lies",
     "fr-FR": "Ragoût de mensonges"
   },
   "production_code": "36ABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -19,10 +20,10 @@
       "country": "FR"
     }
   ],
-  "overall_number": 788,
   "external_ids": {
     "tvdb_episode": 11091018,
-    "tmdb_episode": 6140318
+    "tmdb_episode": 6140318,
+    "wikidata": "Q134359676"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Stew_Lies",

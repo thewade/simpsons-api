@@ -1,12 +1,13 @@
 {
   "id": "s29e20",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 638,
   "titles": {
     "en": "Throw Grampa from the Dane",
     "fr-FR": "À la santé des Danois",
     "fr-CA": "Quelque chose de jauni au Royaume du Danemark"
   },
   "production_code": "XABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 638,
   "external_ids": {
     "tvdb_episode": 6639012,
-    "tmdb_episode": 1472126
+    "tmdb_episode": 1472126,
+    "wikidata": "Q53435809"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_815152.014/a-la-sante-des-danois",

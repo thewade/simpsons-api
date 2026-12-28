@@ -1,12 +1,13 @@
 {
   "id": "s07e06",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 134,
   "titles": {
     "en": "Treehouse of Horror VI",
     "fr-FR": "Simpson Horror Show VI",
     "fr-CA": "Spécial d'Halloween VI"
   },
   "production_code": "3F04",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 134,
   "external_ids": {
     "tvdb_episode": 55586,
-    "tmdb_episode": 62372
+    "tmdb_episode": 62372,
+    "wikidata": "Q2361433"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_529109.001/special-halloween-en-3d",

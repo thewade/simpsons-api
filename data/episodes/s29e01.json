@@ -1,12 +1,13 @@
 {
   "id": "s29e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 619,
   "titles": {
     "en": "The Serfsons",
     "fr-FR": "Les Serfson",
     "fr-CA": "Les Serfson"
   },
   "production_code": "WABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 619,
   "external_ids": {
     "tvdb_episode": 6148887,
-    "tmdb_episode": 1347490
+    "tmdb_episode": 1347490,
+    "wikidata": "Q41525842"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Serfsons",

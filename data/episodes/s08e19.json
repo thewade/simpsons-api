@@ -1,12 +1,13 @@
 {
   "id": "s08e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 172,
   "titles": {
     "en": "Grade School Confidential",
     "fr-FR": "L'Amour pédagogique",
     "fr-CA": "L'amour pédagogique!"
   },
   "production_code": "4F09",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 172,
   "external_ids": {
     "tvdb_episode": 55624,
-    "tmdb_episode": 62393
+    "tmdb_episode": 62393,
+    "wikidata": "Q2615183"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_728882.001/l-amour-pedagogique",

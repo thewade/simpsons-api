@@ -1,12 +1,13 @@
 {
   "id": "s21e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 451,
   "titles": {
     "en": "Once Upon a Time in Springfield",
     "fr-FR": "Il était une fois à Springfield",
     "fr-CA": "Il était une fois, à Springfield"
   },
   "production_code": "LABF20",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 451,
   "external_ids": {
     "tvdb_episode": 1129281,
-    "tmdb_episode": 62673
+    "tmdb_episode": 62673,
+    "wikidata": "Q1366576"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4332636.001/il-etait-une-fois-a-springfield",

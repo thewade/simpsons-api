@@ -1,12 +1,13 @@
 {
   "id": "s23e11",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 497,
   "titles": {
     "en": "The D'oh-cial Network",
     "fr-FR": "Le Rest'oh social",
     "fr-CA": "Le réseau d'oh-cial"
   },
   "production_code": "PABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 497,
   "external_ids": {
     "tvdb_episode": 4240300,
-    "tmdb_episode": 62720
+    "tmdb_episode": 62720,
+    "wikidata": "Q2611941"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4806960.001/le-rest-oh-social",

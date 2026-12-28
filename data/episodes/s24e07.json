@@ -1,12 +1,13 @@
 {
   "id": "s24e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 515,
   "titles": {
     "en": "The Day the Earth Stood Cool",
     "fr-FR": "La Cool Attitude",
     "fr-CA": "Parents biologiques"
   },
   "production_code": "PABF20",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 515,
   "external_ids": {
     "tvdb_episode": 4377344,
-    "tmdb_episode": 62738
+    "tmdb_episode": 62738,
+    "wikidata": "Q1278779"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_706839.015/la-cool-attitude",

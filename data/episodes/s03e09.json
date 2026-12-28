@@ -1,12 +1,13 @@
 {
   "id": "s03e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 44,
   "titles": {
     "en": "Saturdays of Thunder",
     "fr-FR": "Un père dans la course",
     "fr-CA": "Bartmobile"
   },
   "production_code": "8F07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 44,
   "external_ids": {
     "tvdb_episode": 55495,
-    "tmdb_episode": 62280
+    "tmdb_episode": 62280,
+    "wikidata": "Q2499697"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/8F07.html",

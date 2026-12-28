@@ -1,12 +1,13 @@
 {
   "id": "s21e05",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 446,
   "titles": {
     "en": "The Devil Wears Nada",
     "fr-FR": "Le diable s'habille en nada",
     "fr-CA": "Le diable s'habille pas pantoute"
   },
   "production_code": "LABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 446,
   "external_ids": {
     "tvdb_episode": 1129261,
-    "tmdb_episode": 62669
+    "tmdb_episode": 62669,
+    "wikidata": "Q2506124"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Devil_Wears_Nada",

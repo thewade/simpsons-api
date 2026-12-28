@@ -30,7 +30,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 3286781,
-    "tmdb_episode": 62697
+    "tmdb_episode": 62697,
+    "wikidata": "Q3067585"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4617420.001/faux-amis",

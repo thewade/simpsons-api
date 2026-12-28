@@ -1,12 +1,13 @@
 {
   "id": "s01e03",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 3,
   "titles": {
     "en": "Homer's Odyssey",
     "fr-FR": "Un atome de bon sens",
     "fr-CA": "L'Odyssée d'Homer"
   },
   "production_code": "7G03",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Super Écran"
     }
   ],
-  "overall_number": 3,
   "external_ids": {
     "tvdb_episode": 55454,
-    "tmdb_episode": 62226
+    "tmdb_episode": 62226,
+    "wikidata": "Q747687"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7G03.html",

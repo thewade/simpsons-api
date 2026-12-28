@@ -1,11 +1,12 @@
 {
   "id": "s38e11",
-  "external_ids": {
-    "tvdb_episode": 12038460,
-    "tmdb_episode": 8011201
-  },
-  "original_aspect_ratio": "16:9",
   "titles": {
     "en": "Bog"
+  },
+  "original_aspect_ratio": "16:9",
+  "external_ids": {
+    "tvdb_episode": 12038460,
+    "tmdb_episode": 8011201,
+    "wikidata": "Q142572446"
   }
 }

@@ -1,12 +1,13 @@
 {
   "id": "s22e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 477,
   "titles": {
     "en": "The Blue and the Gray",
     "fr-FR": "Le Bleu et le Gris",
     "fr-CA": "Le gris m'donne les bleus"
   },
   "production_code": "NABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 477,
   "external_ids": {
     "tvdb_episode": 3286731,
-    "tmdb_episode": 62700
+    "tmdb_episode": 62700,
+    "wikidata": "Q2580587"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4618276.001/le-bleu-et-le-gris",

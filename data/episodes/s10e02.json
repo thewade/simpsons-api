@@ -1,12 +1,13 @@
 {
   "id": "s10e02",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 205,
   "titles": {
     "en": "The Wizard of Evergreen Terrace",
     "fr-FR": "La Dernière Invention d'Homer",
     "fr-CA": "Le génie de la terrasse Evergreen"
   },
   "production_code": "5F21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 205,
   "external_ids": {
     "tvdb_episode": 55657,
-    "tmdb_episode": 62434
+    "tmdb_episode": 62434,
+    "wikidata": "Q2338421"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F21.html",

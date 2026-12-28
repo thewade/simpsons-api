@@ -1,12 +1,13 @@
 {
   "id": "s09e22",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 200,
   "titles": {
     "en": "Trash of the Titans",
     "fr-FR": "Vive les éboueurs",
     "fr-CA": "Vive les éboueurs"
   },
   "production_code": "5F09",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 200,
   "external_ids": {
     "tvdb_episode": 55652,
-    "tmdb_episode": 62421
+    "tmdb_episode": 62421,
+    "wikidata": "Q1219469"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1041423.001/vive-les-eboueurs",

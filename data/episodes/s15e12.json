@@ -1,12 +1,13 @@
 {
   "id": "s15e12",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 325,
   "titles": {
     "en": "Milhouse Doesn't Live Here Anymore",
     "fr-FR": "Un gros soûl, des gros sous",
     "fr-CA": "Cent heures de solitude"
   },
   "production_code": "FABF07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 325,
   "external_ids": {
     "tvdb_episode": 55777,
-    "tmdb_episode": 62556
+    "tmdb_episode": 62556,
+    "wikidata": "Q3110545"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2703438.001/un-gros-soul-des-gros-sous",

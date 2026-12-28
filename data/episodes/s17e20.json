@@ -1,12 +1,13 @@
 {
   "id": "s17e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 376,
   "titles": {
     "en": "Regarding Margie",
     "fr-FR": "À propos de Marge",
     "fr-CA": "La mémoire dans la Marge"
   },
   "production_code": "HABF13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 376,
   "external_ids": {
     "tvdb_episode": 307097,
-    "tmdb_episode": 62595
+    "tmdb_episode": 62595,
+    "wikidata": "Q2343068"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3251820.001/a-propos-de-marge",

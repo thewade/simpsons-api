@@ -1,12 +1,13 @@
 {
   "id": "s29e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 630,
   "titles": {
     "en": "Homer Is Where the Art Isn't",
     "fr-FR": "Homer est là où n'est pas l'art",
     "fr-CA": "Enchères et en noces"
   },
   "production_code": "XABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 630,
   "external_ids": {
     "tvdb_episode": 6497759,
-    "tmdb_episode": 1423672
+    "tmdb_episode": 1423672,
+    "wikidata": "Q50794398"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_Is_Where_the_Art_Isn't",

@@ -1,12 +1,13 @@
 {
   "id": "s10e11",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 214,
   "titles": {
     "en": "Wild Barts Can't Be Broken",
     "fr-FR": "Sbartacus",
     "fr-CA": "On n'enferme pas les Bart sauvages"
   },
   "production_code": "AABF07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 214,
   "external_ids": {
     "tvdb_episode": 55666,
-    "tmdb_episode": 62436
+    "tmdb_episode": 62436,
+    "wikidata": "Q2624135"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/AABF07.html",

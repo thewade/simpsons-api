@@ -1,12 +1,13 @@
 {
   "id": "s16e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 355,
   "titles": {
     "en": "Home Away from Homer",
     "fr-FR": "Diablesses chez Ned.com",
     "fr-CA": "Je suis loin de toi moron"
   },
   "production_code": "GABF15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 355,
   "external_ids": {
     "tvdb_episode": 55807,
-    "tmdb_episode": 62573
+    "tmdb_episode": 62573,
+    "wikidata": "Q166219"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Home_Away_from_Homer",

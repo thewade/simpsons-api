@@ -1,12 +1,13 @@
 {
   "id": "s25e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 542,
   "titles": {
     "en": "Diggs",
     "fr-FR": "Diggs",
     "fr-CA": "Mon ami Diggs"
   },
   "production_code": "SABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 542,
   "external_ids": {
     "tvdb_episode": 4796787,
-    "tmdb_episode": 972559
+    "tmdb_episode": 972559,
+    "wikidata": "Q15908280"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_716104.015/diggs",

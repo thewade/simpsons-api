@@ -1,12 +1,13 @@
 {
   "id": "s30e18",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 657,
   "titles": {
     "en": "Bart vs. Itchy and Scratchy",
     "fr-FR": "Bart contre Itchy et Scratchy",
     "fr-CA": "Bart contre Itchy et Scratchy"
   },
   "production_code": "YABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 657,
   "external_ids": {
     "tvdb_episode": 7063660,
-    "tmdb_episode": 1737343
+    "tmdb_episode": 1737343,
+    "wikidata": "Q55986862"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_985456.016/bart-contre-itchy-et-scratchy",

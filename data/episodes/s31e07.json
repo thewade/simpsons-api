@@ -1,12 +1,13 @@
 {
   "id": "s31e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 669,
   "titles": {
     "en": "Livin' la Pura Vida",
     "fr-FR": "Vivre la pura vida",
     "fr-CA": "Viva la pura vida"
   },
   "production_code": "ZABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 669,
   "external_ids": {
     "tvdb_episode": 7435277,
-    "tmdb_episode": 1970821
+    "tmdb_episode": 1970821,
+    "wikidata": "Q74566873"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Livin_La_Pura_Vida",

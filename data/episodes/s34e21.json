@@ -1,12 +1,13 @@
 {
   "id": "s34e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 749,
   "titles": {
     "en": "Clown V. Board of Education",
     "fr-FR": "Clown contre ministère de l'Éducation",
     "fr-CA": "Krustyssion scolaire"
   },
   "production_code": "OABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 749,
   "external_ids": {
     "tvdb_episode": 9624917,
-    "tmdb_episode": 4220024
+    "tmdb_episode": 4220024,
+    "wikidata": "Q118384533"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Clown_V._Board_of_Education",

@@ -1,12 +1,13 @@
 {
   "id": "s05e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 89,
   "titles": {
     "en": "Boy-Scoutz 'n the Hood",
     "fr-FR": "Scout un jour, scout toujours",
     "fr-CA": "Scout un jour, scout toujours"
   },
   "production_code": "1F06",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 89,
   "external_ids": {
     "tvdb_episode": 55540,
-    "tmdb_episode": 62314
+    "tmdb_episode": 62314,
+    "wikidata": "Q2443068"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F06.html",

@@ -1,12 +1,13 @@
 {
   "id": "s20e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 432,
   "titles": {
     "en": "No Loan Again, Naturally",
     "fr-FR": "Le malheur est dans le prêt",
     "fr-CA": "Prêt pas prêt, j'y vas"
   },
   "production_code": "LABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 432,
   "external_ids": {
     "tvdb_episode": 420651,
-    "tmdb_episode": 62651
+    "tmdb_episode": 62651,
+    "wikidata": "Q2501075"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4046782.001/le-malheur-est-dans-le-pret",

@@ -1,12 +1,13 @@
 {
   "id": "s08e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 173,
   "titles": {
     "en": "The Canine Mutiny",
     "fr-FR": "Un chien de ma chienne",
     "fr-CA": "Un chien de ma chienne"
   },
   "production_code": "4F16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 173,
   "external_ids": {
     "tvdb_episode": 55625,
-    "tmdb_episode": 62396
+    "tmdb_episode": 62396,
+    "wikidata": "Q2615150"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_774802.001/un-chien-de-ma-chienne",

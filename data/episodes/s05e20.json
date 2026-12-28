@@ -1,12 +1,13 @@
 {
   "id": "s05e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 101,
   "titles": {
     "en": "The Boy Who Knew Too Much",
     "fr-FR": "Le Garçon qui en savait trop",
     "fr-CA": "Le Garçon qui en savait trop"
   },
   "production_code": "1F19",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 101,
   "external_ids": {
     "tvdb_episode": 55552,
-    "tmdb_episode": 62326
+    "tmdb_episode": 62326,
+    "wikidata": "Q731839"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_14192.001/le-garcon-qui-en-savait-trop",

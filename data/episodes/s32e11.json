@@ -1,12 +1,13 @@
 {
   "id": "s32e11",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 695,
   "titles": {
     "en": "The Dad-Feelings Limited",
     "fr-FR": "Envie de paternité",
     "fr-CA": "Cœur de père"
   },
   "production_code": "QABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 695,
   "external_ids": {
     "tvdb_episode": 7948527,
-    "tmdb_episode": 2528752
+    "tmdb_episode": 2528752,
+    "wikidata": "Q104071952"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Dad-Feelings_Limited",

@@ -1,12 +1,13 @@
 {
   "id": "s13e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 290,
   "titles": {
     "en": "The Frying Game",
     "fr-FR": "Une chaise pour deux",
     "fr-CA": "Chaise académie"
   },
   "production_code": "DABF16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 290,
   "external_ids": {
     "tvdb_episode": 55742,
-    "tmdb_episode": 62496
+    "tmdb_episode": 62496,
+    "wikidata": "Q3549386"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Frying_Game",

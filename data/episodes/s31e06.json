@@ -1,12 +1,13 @@
 {
   "id": "s31e06",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 668,
   "titles": {
     "en": "Marge the Lumberjill",
     "fr-FR": "Marge la bûcheronne",
     "fr-CA": "Thérapie de coupe"
   },
   "production_code": "ZABF02",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 668,
   "external_ids": {
     "tvdb_episode": 7407216,
-    "tmdb_episode": 1970820
+    "tmdb_episode": 1970820,
+    "wikidata": "Q72095621"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Marge_the_Lumberjill",

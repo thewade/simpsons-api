@@ -1,12 +1,13 @@
 {
   "id": "s19e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 409,
   "titles": {
     "en": "Eternal Moonshine of the Simpson Mind",
     "fr-FR": "Soupçons",
     "fr-CA": "Des Simpson plein la tête"
   },
   "production_code": "KABF02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 409,
   "external_ids": {
     "tvdb_episode": 343339,
-    "tmdb_episode": 62639
+    "tmdb_episode": 62639,
+    "wikidata": "Q1235319"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Eternal_Moonshine_of_the_Simpson_Mind",

@@ -1,12 +1,13 @@
 {
   "id": "s28e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 609,
   "titles": {
     "en": "The Great Phatsby: Part Two",
     "fr-FR": "Phatsby le Magnifique (Partie 2)",
     "fr-CA": "Gatsburns le magnifique (Partie 2)"
   },
   "production_code": "WABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 609,
   "external_ids": {
     "tvdb_episode": 5907332,
-    "tmdb_episode": 1287482
+    "tmdb_episode": 1287482,
+    "wikidata": "Q50756052"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Phatsby",

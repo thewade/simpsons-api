@@ -1,12 +1,13 @@
 {
   "id": "s13e15",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 284,
   "titles": {
     "en": "Blame It on Lisa",
     "fr-FR": "Aventures au Brésil",
     "fr-CA": "Lisa rêve à Rio"
   },
   "production_code": "DABF10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 284,
   "external_ids": {
     "tvdb_episode": 55736,
-    "tmdb_episode": 62495
+    "tmdb_episode": 62495,
+    "wikidata": "Q2634325"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Blame_It_on_Lisa",

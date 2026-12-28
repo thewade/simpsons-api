@@ -1,12 +1,13 @@
 {
   "id": "s05e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 98,
   "titles": {
     "en": "Bart Gets an Elephant",
     "fr-FR": "Mon pote l'éléphant",
     "fr-CA": "Mon pote l'éléphant"
   },
   "production_code": "1F15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 98,
   "external_ids": {
     "tvdb_episode": 55549,
-    "tmdb_episode": 62323
+    "tmdb_episode": 62323,
+    "wikidata": "Q809221"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2536.001/mon-pote-l-elephant",

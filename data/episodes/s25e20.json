@@ -1,12 +1,13 @@
 {
   "id": "s25e20",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 550,
   "titles": {
     "en": "Brick Like Me",
     "fr-FR": "Embrique-moi",
     "fr-CA": "Une autre brique dans le mur"
   },
   "production_code": "RABF21",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 550,
   "external_ids": {
     "tvdb_episode": 4835127,
-    "tmdb_episode": 973819
+    "tmdb_episode": 973819,
+    "wikidata": "Q16744115"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_725582.014/embrique-moi",

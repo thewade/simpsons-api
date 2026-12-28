@@ -1,12 +1,13 @@
 {
   "id": "s34e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 736,
   "titles": {
     "en": "Step Brother from the Same Planet",
     "fr-FR": "Demi-frère de la même planète",
     "fr-CA": "Les demi-frères ennemis"
   },
   "production_code": "UABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 736,
   "external_ids": {
     "tvdb_episode": 9376509,
-    "tmdb_episode": 3983579
+    "tmdb_episode": 3983579,
+    "wikidata": "Q115357557"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Step_Brother_from_the_Same_Planet",

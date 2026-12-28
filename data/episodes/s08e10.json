@@ -1,12 +1,13 @@
 {
   "id": "s08e10",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 163,
   "titles": {
     "en": "The Springfield Files",
     "fr-FR": "Aux frontières du réel",
     "fr-CA": "Aux frontières du réel, Homer continue"
   },
   "production_code": "3G01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 163,
   "external_ids": {
     "tvdb_episode": 55615,
-    "tmdb_episode": 62392
+    "tmdb_episode": 62392,
+    "wikidata": "Q1210990"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_680859.001/aux-frontieres-du-reel-springfield-files",

@@ -1,12 +1,13 @@
 {
   "id": "s11e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 240,
   "titles": {
     "en": "Alone Again, Natura-Diddily",
     "fr-FR": "Adieu Maude",
     "fr-CA": "Vivre à un"
   },
   "production_code": "BABF10",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 240,
   "external_ids": {
     "tvdb_episode": 55692,
-    "tmdb_episode": 62467
+    "tmdb_episode": 62467,
+    "wikidata": "Q2617074"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1542252.001/adieu-maude-alone-again-natura-diddly",

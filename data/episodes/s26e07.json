@@ -1,12 +1,13 @@
 {
   "id": "s26e07",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 559,
   "titles": {
     "en": "Blazed and Confused",
     "fr-FR": "Drôle de camping",
     "fr-CA": "Le bûcher des vérités"
   },
   "production_code": "TABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 559,
   "external_ids": {
     "tvdb_episode": 4970654,
-    "tmdb_episode": 1017187
+    "tmdb_episode": 1017187,
+    "wikidata": "Q18417288"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_722705.014/drole-de-camping",

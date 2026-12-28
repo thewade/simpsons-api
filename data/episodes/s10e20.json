@@ -1,12 +1,13 @@
 {
   "id": "s10e20",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 223,
   "titles": {
     "en": "The Old Man and the \"C\" Student",
     "fr-FR": "Les vieux sont tombés sur la tête",
     "fr-CA": "Le jeune homme et la mer"
   },
   "production_code": "AABF16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 223,
   "external_ids": {
     "tvdb_episode": 55675,
-    "tmdb_episode": 62440
+    "tmdb_episode": 62440,
+    "wikidata": "Q2355687"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1314614.001/les-vieux-sont-tombes-sur-la-tete",

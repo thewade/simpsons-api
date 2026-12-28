@@ -1,12 +1,13 @@
 {
   "id": "s05e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 95,
   "titles": {
     "en": "Lisa vs. Malibu Stacy",
     "fr-FR": "Lisa s'en va-t-en guerre",
     "fr-CA": "Lisa s'en va-t-en guerre"
   },
   "production_code": "1F12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 95,
   "external_ids": {
     "tvdb_episode": 55546,
-    "tmdb_episode": 62320
+    "tmdb_episode": 62320,
+    "wikidata": "Q2472889"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F12.html",

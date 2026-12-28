@@ -1,12 +1,13 @@
 {
   "id": "s24e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 529,
   "titles": {
     "en": "The Saga of Carl",
     "fr-FR": "La Saga de Carl",
     "fr-CA": "La saga de Carl"
   },
   "production_code": "RABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 529,
   "external_ids": {
     "tvdb_episode": 4457940,
-    "tmdb_episode": 62751
+    "tmdb_episode": 62751,
+    "wikidata": "Q13297208"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_709653.014/la-saga-de-carl",

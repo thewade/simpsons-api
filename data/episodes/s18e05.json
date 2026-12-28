@@ -1,12 +1,13 @@
 {
   "id": "s18e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 383,
   "titles": {
     "en": "G.I. (Annoyed Grunt)",
     "fr-FR": "Homer s'engage",
     "fr-CA": "G.I. d'oh !"
   },
   "production_code": "HABF21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 383,
   "external_ids": {
     "tvdb_episode": 308862,
-    "tmdb_episode": 62606
+    "tmdb_episode": 62606,
+    "wikidata": "Q3107015"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3443611.001/homer-s-engage",

@@ -1,12 +1,13 @@
 {
   "id": "s36e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 770,
   "titles": {
     "en": "The Yellow Lotus",
     "fr-FR": "Le Lotus jaune",
     "fr-CA": "Le Lotus jaune"
   },
   "production_code": "35ABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network_episode_number": 2
     }
   ],
-  "overall_number": 770,
   "external_ids": {
     "tvdb_episode": 10676058,
-    "tmdb_episode": 5505009
+    "tmdb_episode": 5505009,
+    "wikidata": "Q130360268"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Yellow_Lotus",

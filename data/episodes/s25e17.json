@@ -1,12 +1,13 @@
 {
   "id": "s25e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 547,
   "titles": {
     "en": "Luca$",
     "fr-FR": "Luca$",
     "fr-CA": "Luca$"
   },
   "production_code": "SABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 547,
   "external_ids": {
     "tvdb_episode": 4721167,
-    "tmdb_episode": 973921
+    "tmdb_episode": 973921,
+    "wikidata": "Q16029581"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_718039.014/luca",

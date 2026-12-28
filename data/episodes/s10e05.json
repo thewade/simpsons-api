@@ -1,12 +1,13 @@
 {
   "id": "s10e05",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 208,
   "titles": {
     "en": "When You Dish Upon a Star",
     "fr-FR": "Homer fait son cinéma",
     "fr-CA": "Ragots de vedettes"
   },
   "production_code": "5F19",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 208,
   "external_ids": {
     "tvdb_episode": 55660,
-    "tmdb_episode": 62442
+    "tmdb_episode": 62442,
+    "wikidata": "Q2348977"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/5F19.html",

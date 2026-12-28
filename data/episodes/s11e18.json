@@ -1,12 +1,13 @@
 {
   "id": "s11e18",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 244,
   "titles": {
     "en": "Days of Wine and D'oh'ses",
     "fr-FR": "Sobre Barney « Alcooliques Non Anonymes »",
     "fr-CA": "Arrête de boire"
   },
   "production_code": "BABF14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 244,
   "external_ids": {
     "tvdb_episode": 55696,
-    "tmdb_episode": 62455
+    "tmdb_episode": 62455,
+    "wikidata": "Q866629"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/BABF14.html",

@@ -1,12 +1,13 @@
 {
   "id": "s27e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 586,
   "titles": {
     "en": "Much Apu About Something",
     "fr-FR": "Beaucoup d'Apu pour un seul bien",
     "fr-CA": "Apu de souffle"
   },
   "production_code": "VABF05",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 586,
   "external_ids": {
     "tvdb_episode": 5278967,
-    "tmdb_episode": 1157689
+    "tmdb_episode": 1157689,
+    "wikidata": "Q22226950"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Much_Apu_About_Something",

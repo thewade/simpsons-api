@@ -1,12 +1,13 @@
 {
   "id": "s06e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 122,
   "titles": {
     "en": "Lisa's Wedding",
     "fr-FR": "Le Mariage de Lisa",
     "fr-CA": "Le mariage de Lisa"
   },
   "production_code": "2F15",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 122,
   "external_ids": {
     "tvdb_episode": 55573,
-    "tmdb_episode": 62340
+    "tmdb_episode": 62340,
+    "wikidata": "Q221028"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_188688.001/le-mariage-de-lisa",

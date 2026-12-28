@@ -1,12 +1,13 @@
 {
   "id": "s21e08",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 449,
   "titles": {
     "en": "O Brother, Where Bart Thou?",
     "fr-FR": "Le Frère de Bart",
     "fr-CA": "Des roses blanches pour mon frère jaune"
   },
   "production_code": "MABF01",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 449,
   "external_ids": {
     "tvdb_episode": 1129291,
-    "tmdb_episode": 62672
+    "tmdb_episode": 62672,
+    "wikidata": "Q2664009"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4315462.001/le-frere-de-bart",

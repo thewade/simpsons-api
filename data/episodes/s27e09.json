@@ -1,12 +1,13 @@
 {
   "id": "s27e09",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 583,
   "titles": {
     "en": "Barthood",
     "fr-FR": "Enfantin",
     "fr-CA": "Jeunesse d'aujourd'hui"
   },
   "production_code": "VABF02",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 583,
   "external_ids": {
     "tvdb_episode": 5278966,
-    "tmdb_episode": 1132943
+    "tmdb_episode": 1132943,
+    "wikidata": "Q21714660"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Barthood",

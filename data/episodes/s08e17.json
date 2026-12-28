@@ -1,12 +1,13 @@
 {
   "id": "s08e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 170,
   "titles": {
     "en": "My Sister, My Sitter",
     "fr-FR": "À bas la baby-sitter !",
     "fr-CA": "À bas les baby-sitters!"
   },
   "production_code": "4F13",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 170,
   "external_ids": {
     "tvdb_episode": 55622,
-    "tmdb_episode": 62398
+    "tmdb_episode": 62398,
+    "wikidata": "Q2602097"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_765750.001/a-bas-la-baby-sitter",

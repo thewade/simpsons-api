@@ -1,12 +1,13 @@
 {
   "id": "s16e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 354,
   "titles": {
     "en": "Thank God, It's Doomsday",
     "fr-FR": "Le Jugement dernier",
     "fr-CA": "La fin du monde devait être à sept heures"
   },
   "production_code": "GABF14",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 354,
   "external_ids": {
     "tvdb_episode": 55806,
-    "tmdb_episode": 62569
+    "tmdb_episode": 62569,
+    "wikidata": "Q3223811"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2938667.001/le-jugement-dernier-thank-god-it-s-doomsday",

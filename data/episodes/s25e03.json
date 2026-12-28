@@ -1,12 +1,13 @@
 {
   "id": "s25e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 533,
   "titles": {
     "en": "Four Regrettings and a Funeral",
     "fr-FR": "Quatre regrets et un enterrement",
     "fr-CA": "Quatre regrets et un enterrement"
   },
   "production_code": "RABF18",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 533,
   "external_ids": {
     "tvdb_episode": 4678046,
-    "tmdb_episode": 966226
+    "tmdb_episode": 966226,
+    "wikidata": "Q15126953"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_710701.015/4-regrets-et-un-enterrement",

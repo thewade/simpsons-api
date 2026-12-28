@@ -1,12 +1,13 @@
 {
   "id": "s02e19",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 32,
   "titles": {
     "en": "Lisa's Substitute",
     "fr-FR": "Mon prof, ce héros au sourire si doux",
     "fr-CA": "Le béguin de Lisa"
   },
   "production_code": "7F19",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 32,
   "external_ids": {
     "tvdb_episode": 55483,
-    "tmdb_episode": 62249
+    "tmdb_episode": 62249,
+    "wikidata": "Q2496225"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F19.html",

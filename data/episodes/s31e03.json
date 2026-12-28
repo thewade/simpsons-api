@@ -1,12 +1,13 @@
 {
   "id": "s31e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 665,
   "titles": {
     "en": "The Fat Blue Line",
     "fr-FR": "La Grosse Ligne bleue",
     "fr-CA": "Mise en portefeuille"
   },
   "production_code": "YABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 665,
   "external_ids": {
     "tvdb_episode": 7379984,
-    "tmdb_episode": 1942103
+    "tmdb_episode": 1942103,
+    "wikidata": "Q68174021"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Fat_Blue_Line",

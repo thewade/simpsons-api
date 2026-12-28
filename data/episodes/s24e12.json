@@ -1,12 +1,13 @@
 {
   "id": "s24e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 520,
   "titles": {
     "en": "Love is a Many-Splintered Thing",
     "fr-FR": "Les Aléas de l'amour",
     "fr-CA": "L'amour est dans le champ"
   },
   "production_code": "RABF07",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 520,
   "external_ids": {
     "tvdb_episode": 4377351,
-    "tmdb_episode": 62745
+    "tmdb_episode": 62745,
+    "wikidata": "Q3468306"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_707798.015/les-aleas-de-l-amour",

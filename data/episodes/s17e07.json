@@ -1,12 +1,13 @@
 {
   "id": "s17e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 363,
   "titles": {
     "en": "The Last of the Red Hat Mamas",
     "fr-FR": "Un casse sans casse",
     "fr-CA": "La dernière des tites mères rouges"
   },
   "production_code": "GABF22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 363,
   "external_ids": {
     "tvdb_episode": 302868,
-    "tmdb_episode": 62596
+    "tmdb_episode": 62596,
+    "wikidata": "Q2380185"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3196916.001/un-casse-sans-casse",

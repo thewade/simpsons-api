@@ -1,12 +1,13 @@
 {
   "id": "s02e15",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 28,
   "titles": {
     "en": "Oh Brother, Where Art Thou?",
     "fr-FR": "Fluctuat Homergitur",
     "fr-CA": "Le frère prodigue"
   },
   "production_code": "7F16",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 28,
   "external_ids": {
     "tvdb_episode": 55479,
-    "tmdb_episode": 62257
+    "tmdb_episode": 62257,
+    "wikidata": "Q2635318"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F16.html",

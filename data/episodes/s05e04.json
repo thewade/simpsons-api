@@ -1,12 +1,13 @@
 {
   "id": "s05e04",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 85,
   "titles": {
     "en": "Rosebud",
     "fr-FR": "Rosebud",
     "fr-CA": "Bobo"
   },
   "production_code": "1F01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 85,
   "external_ids": {
     "tvdb_episode": 55536,
-    "tmdb_episode": 62310
+    "tmdb_episode": 62310,
+    "wikidata": "Q2578690"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/1F01.html",

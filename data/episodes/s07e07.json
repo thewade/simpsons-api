@@ -1,12 +1,13 @@
 {
   "id": "s07e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 135,
   "titles": {
     "en": "King-Size Homer",
     "fr-FR": "Un super big Homer",
     "fr-CA": "Le gros Homer"
   },
   "production_code": "3F05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 135,
   "external_ids": {
     "tvdb_episode": 55587,
-    "tmdb_episode": 62358
+    "tmdb_episode": 62358,
+    "wikidata": "Q942495"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_510311.001/un-super-big-homer",

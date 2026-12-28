@@ -1,12 +1,13 @@
 {
   "id": "s19e08",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 408,
   "titles": {
     "en": "Funeral for a Fiend",
     "fr-FR": "Funérailles pour un félon",
     "fr-CA": "Incinérations malveillantes"
   },
   "production_code": "KABF01",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 408,
   "external_ids": {
     "tvdb_episode": 341084,
-    "tmdb_episode": 62641
+    "tmdb_episode": 62641,
+    "wikidata": "Q3090994"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3714282.001/funerailles-pour-un-felon",

@@ -1,12 +1,13 @@
 {
   "id": "s23e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 499,
   "titles": {
     "en": "The Daughter Also Rises",
     "fr-FR": "Premier amour",
     "fr-CA": "La jeune fille et la mère"
   },
   "production_code": "PABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 499,
   "external_ids": {
     "tvdb_episode": 4245847,
-    "tmdb_episode": 62723
+    "tmdb_episode": 62723,
+    "wikidata": "Q2330772"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4807916.001/premier-amour",

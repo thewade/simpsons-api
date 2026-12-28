@@ -1,12 +1,13 @@
 {
   "id": "s27e22",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 596,
   "titles": {
     "en": "Orange Is the New Yellow",
     "fr-FR": "L'orange est le nouveau jaune",
     "fr-CA": "Unité Meuf"
   },
   "production_code": "VABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 596,
   "external_ids": {
     "tvdb_episode": 5396957,
-    "tmdb_episode": 1189952
+    "tmdb_episode": 1189952,
+    "wikidata": "Q24197391"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Orange_Is_the_New_Yellow",

@@ -1,12 +1,13 @@
 {
   "id": "s31e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 679,
   "titles": {
     "en": "Highway to Well",
     "fr-FR": "Droit au puits",
     "fr-CA": "Ent'deux joints"
   },
   "production_code": "ZABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 679,
   "external_ids": {
     "tvdb_episode": 7593158,
-    "tmdb_episode": 2188240
+    "tmdb_episode": 2188240,
+    "wikidata": "Q87768952"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Highway_to_Well",

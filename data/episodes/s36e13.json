@@ -1,12 +1,13 @@
 {
   "id": "s36e13",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 784,
   "titles": {
     "en": "The Last Man Expanding",
     "fr-FR": "Le Dernier à enfler",
     "fr-CA": "Le dernier des gros tas"
   },
   "production_code": "36ABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network_episode_number": 13
     }
   ],
-  "overall_number": 784,
   "external_ids": {
     "tvdb_episode": 11063510,
-    "tmdb_episode": 6072205
+    "tmdb_episode": 6072205,
+    "wikidata": "Q133815843"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Last_Man_Expanding",

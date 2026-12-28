@@ -1,12 +1,13 @@
 {
   "id": "s07e24",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 152,
   "titles": {
     "en": "Homerpalooza",
     "fr-FR": "Homer le rocker",
     "fr-CA": "Homer super cool"
   },
   "production_code": "3F21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 152,
   "external_ids": {
     "tvdb_episode": 55604,
-    "tmdb_episode": 62371
+    "tmdb_episode": 62371,
+    "wikidata": "Q602839"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_615746.001/homer-le-rocker",

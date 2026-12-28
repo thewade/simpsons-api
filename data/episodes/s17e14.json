@@ -1,12 +1,13 @@
 {
   "id": "s17e14",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 370,
   "titles": {
     "en": "Bart Has Two Mommies",
     "fr-FR": "Bart a deux mamans",
     "fr-CA": "Voyage au fond des mères"
   },
   "production_code": "HABF07",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 370,
   "external_ids": {
     "tvdb_episode": 302875,
-    "tmdb_episode": 62598
+    "tmdb_episode": 62598,
+    "wikidata": "Q2885890"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3226119.001/bart-a-deux-mamans",

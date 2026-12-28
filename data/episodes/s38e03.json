@@ -1,10 +1,11 @@
 {
   "id": "s38e03",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 812,
   "titles": {
     "en": "Treehouse of Horror Presents: The Revengening"
   },
   "production_code": "37ABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -13,10 +14,10 @@
       "network": "FOX"
     }
   ],
-  "overall_number": 812,
   "external_ids": {
     "tvdb_episode": 12004754,
-    "tmdb_episode": 7871627
+    "tmdb_episode": 7871627,
+    "wikidata": "Q141775755"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_Presents:_The_Revengening"

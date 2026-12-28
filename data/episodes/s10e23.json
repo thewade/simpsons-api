@@ -1,12 +1,13 @@
 {
   "id": "s10e23",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 226,
   "titles": {
     "en": "Thirty Minutes over Tokyo",
     "fr-FR": "Le Pire du Soleil-Levant",
     "fr-CA": "D'oh-gun"
   },
   "production_code": "AABF20",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 226,
   "external_ids": {
     "tvdb_episode": 55678,
-    "tmdb_episode": 62437
+    "tmdb_episode": 62437,
+    "wikidata": "Q285180"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1346827.001/le-pire-du-soleil-levant",

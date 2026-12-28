@@ -1,12 +1,13 @@
 {
   "id": "s31e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 676,
   "titles": {
     "en": "Bart the Bad Guy",
     "fr-FR": "Bart le méchant",
     "fr-CA": "À Thor et à travers"
   },
   "production_code": "ZABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 676,
   "external_ids": {
     "tvdb_episode": 7540186,
-    "tmdb_episode": 2162537
+    "tmdb_episode": 2162537,
+    "wikidata": "Q86735513"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bart_the_Bad_Guy",

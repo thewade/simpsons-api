@@ -1,12 +1,13 @@
 {
   "id": "s12e01",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 249,
   "titles": {
     "en": "Treehouse of Horror XI",
     "fr-FR": "Simpson Horror Show XI",
     "fr-CA": "Spécial d’Halloween XI"
   },
   "production_code": "BABF21",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 249,
   "external_ids": {
     "tvdb_episode": 55701,
-    "tmdb_episode": 62474
+    "tmdb_episode": 62474,
+    "wikidata": "Q2587038"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_1861252.001/simpson-horor-show-xi-treehouse-of-horror-11",

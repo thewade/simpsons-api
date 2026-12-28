@@ -1,12 +1,13 @@
 {
   "id": "s06e21",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 124,
   "titles": {
     "en": "The PTA Disbands",
     "fr-FR": "Il faut Bart le fer tant qu'il est chaud",
     "fr-CA": "Le dispersement de l'association des parents"
   },
   "production_code": "2F19",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 124,
   "external_ids": {
     "tvdb_episode": 55575,
-    "tmdb_episode": 62352
+    "tmdb_episode": 62352,
+    "wikidata": "Q2749118"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/2F19.html",

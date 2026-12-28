@@ -1,12 +1,13 @@
 {
   "id": "s13e17",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 286,
   "titles": {
     "en": "Gump Roast",
     "fr-FR": "Tout sur Homer",
     "fr-CA": "Le déclin de l'empire Simpson"
   },
   "production_code": "DABF12",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -31,10 +32,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 286,
   "external_ids": {
     "tvdb_episode": 55738,
-    "tmdb_episode": 62507
+    "tmdb_episode": 62507,
+    "wikidata": "Q2917935"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Gump_Roast",

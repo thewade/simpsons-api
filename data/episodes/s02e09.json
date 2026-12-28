@@ -1,12 +1,13 @@
 {
   "id": "s02e09",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 22,
   "titles": {
     "en": "Itchy & Scratchy & Marge",
     "fr-FR": "Tous à la manif",
     "fr-CA": "Marge à l’attaque"
   },
   "production_code": "7F09",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 22,
   "external_ids": {
     "tvdb_episode": 55473,
-    "tmdb_episode": 62253
+    "tmdb_episode": 62253,
+    "wikidata": "Q2659329"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/7F09.html",

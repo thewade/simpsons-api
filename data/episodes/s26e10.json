@@ -1,12 +1,13 @@
 {
   "id": "s26e10",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 562,
   "titles": {
     "en": "The Man Who Came to Be Dinner",
     "fr-FR": "L'Homme qui vint pour être le dîner",
     "fr-CA": "La trouille du cosmos"
   },
   "production_code": "RABF15",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 562,
   "external_ids": {
     "tvdb_episode": 4970658,
-    "tmdb_episode": 1013213
+    "tmdb_episode": 1013213,
+    "wikidata": "Q18643669"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_724660.015/l-homme-qui-vint-pour-etre-le-diner",

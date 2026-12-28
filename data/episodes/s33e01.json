@@ -1,12 +1,13 @@
 {
   "id": "s33e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 707,
   "titles": {
     "en": "The Star of the Backstage",
     "fr-FR": "La Star des coulisses",
     "fr-CA": "J'aurais voulu être un régisseur"
   },
   "production_code": "QABF17",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 707,
   "external_ids": {
     "tvdb_episode": 8576051,
-    "tmdb_episode": 2914234
+    "tmdb_episode": 2914234,
+    "wikidata": "Q107177466"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Star_of_the_Backstage",

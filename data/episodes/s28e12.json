@@ -1,12 +1,13 @@
 {
   "id": "s28e12",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 608,
   "titles": {
     "en": "The Great Phatsby: Part One",
     "fr-FR": "Phatsby le Magnifique (Partie 1)",
     "fr-CA": "Gatsburns le magnifique (Partie 1)"
   },
   "production_code": "WABF04",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 608,
   "external_ids": {
     "tvdb_episode": 5907330,
-    "tmdb_episode": 1254286
+    "tmdb_episode": 1254286,
+    "wikidata": "Q50756044"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Phatsby",

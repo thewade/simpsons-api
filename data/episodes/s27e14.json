@@ -1,12 +1,13 @@
 {
   "id": "s27e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 588,
   "titles": {
     "en": "Gal of Constant Sorrow",
     "fr-FR": "Chagrin constant",
     "fr-CA": "Une guitare dans le garde-robe"
   },
   "production_code": "VABF06",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 588,
   "external_ids": {
     "tvdb_episode": 5278968,
-    "tmdb_episode": 1161120
+    "tmdb_episode": 1161120,
+    "wikidata": "Q22954716"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Gal_of_Constant_Sorrow",

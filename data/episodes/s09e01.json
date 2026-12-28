@@ -1,12 +1,13 @@
 {
   "id": "s09e01",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 179,
   "titles": {
     "en": "The City of New York vs. Homer Simpson",
     "fr-FR": "Homer contre New York",
     "fr-CA": "Homer contre New York"
   },
   "production_code": "4F22",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 179,
   "external_ids": {
     "tvdb_episode": 55631,
-    "tmdb_episode": 62420
+    "tmdb_episode": 62420,
+    "wikidata": "Q1626047"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/4F22.html",

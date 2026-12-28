@@ -1,12 +1,13 @@
 {
   "id": "s14e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 298,
   "titles": {
     "en": "Special Edna",
     "fr-FR": "Pour l'amour d'Edna",
     "fr-CA": "L'Éruption de l'Edna"
   },
   "production_code": "EABF02",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -32,10 +33,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 298,
   "external_ids": {
     "tvdb_episode": 55750,
-    "tmdb_episode": 62537
+    "tmdb_episode": 62537,
+    "wikidata": "Q3400430"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_2424228.001/pour-l-amour-d-edna-special-edna",

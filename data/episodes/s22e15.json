@@ -1,12 +1,13 @@
 {
   "id": "s22e15",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 479,
   "titles": {
     "en": "The Scorpion's Tale",
     "fr-FR": "Les Langues du scorpion",
     "fr-CA": "Le bonheur est dans le pré"
   },
   "production_code": "NABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 479,
   "external_ids": {
     "tvdb_episode": 3286791,
-    "tmdb_episode": 62709
+    "tmdb_episode": 62709,
+    "wikidata": "Q2583394"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_4619843.001/les-langues-du-scorpion",

@@ -1,12 +1,13 @@
 {
   "id": "s07e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 141,
   "titles": {
     "en": "Two Bad Neighbors",
     "fr-FR": "Deux mauvais voisins",
     "fr-CA": "Deux mauvais voisins"
   },
   "production_code": "3F09",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 141,
   "external_ids": {
     "tvdb_episode": 55593,
-    "tmdb_episode": 62376
+    "tmdb_episode": 62376,
+    "wikidata": "Q2981595"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_532080.001/deux-mauvais-voisins",

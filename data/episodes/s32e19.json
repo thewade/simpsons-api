@@ -1,12 +1,13 @@
 {
   "id": "s32e19",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 703,
   "titles": {
     "en": "Panic on the Streets of Springfield",
     "fr-FR": "Panique dans les rues de Springfield",
     "fr-CA": "Mistral grano"
   },
   "production_code": "QABF12",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 703,
   "external_ids": {
     "tvdb_episode": 8175280,
-    "tmdb_episode": 2753204
+    "tmdb_episode": 2753204,
+    "wikidata": "Q105549241"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Panic_on_the_Streets_of_Springfield",

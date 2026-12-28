@@ -1,12 +1,13 @@
 {
   "id": "s35e11",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 761,
   "titles": {
     "en": "Frinkenstein's Monster",
     "fr-FR": "Le Monstre de Frinkenstein",
     "fr-CA": "Le monstre de Frinkenstein"
   },
   "production_code": "35ABF03",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 761,
   "external_ids": {
     "tvdb_episode": 10285822,
-    "tmdb_episode": 4960585
+    "tmdb_episode": 4960585,
+    "wikidata": "Q123908064"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Frinkenstein's_Monster",

@@ -1,12 +1,13 @@
 {
   "id": "s35e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 764,
   "titles": {
     "en": "Night of the Living Wage",
     "fr-FR": "La Nuit du salaire minimum vital",
     "fr-CA": "Libérée et livrée"
   },
   "production_code": "35ABF07",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 764,
   "external_ids": {
     "tvdb_episode": 10400294,
-    "tmdb_episode": 5196481
+    "tmdb_episode": 5196481,
+    "wikidata": "Q125451335"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Night_of_the_Living_Wage",

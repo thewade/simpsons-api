@@ -1,10 +1,11 @@
 {
   "id": "s38e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 813,
   "titles": {
     "en": "Treehouse of Horror XXXVII"
   },
   "production_code": "37ABF14",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -13,10 +14,10 @@
       "network": "FOX"
     }
   ],
-  "overall_number": 813,
   "external_ids": {
     "tvdb_episode": 12004755,
-    "tmdb_episode": 7871624
+    "tmdb_episode": 7871624,
+    "wikidata": "Q141878488"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_XXXVII"

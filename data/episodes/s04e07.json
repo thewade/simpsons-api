@@ -1,12 +1,13 @@
 {
   "id": "s04e07",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 66,
   "titles": {
     "en": "Marge Gets a Job",
     "fr-FR": "Marge a trouvé un boulot",
     "fr-CA": "Marge se trouve un emploi"
   },
   "production_code": "9F05",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 66,
   "external_ids": {
     "tvdb_episode": 55517,
-    "tmdb_episode": 62295
+    "tmdb_episode": 62295,
+    "wikidata": "Q2504367"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F05.html",

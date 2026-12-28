@@ -1,12 +1,13 @@
 {
   "id": "s29e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 620,
   "titles": {
     "en": "Springfield Splendor",
     "fr-FR": "Springfield Splendor",
     "fr-CA": "Bonsoir tristesse"
   },
   "production_code": "WABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 620,
   "external_ids": {
     "tvdb_episode": 6272275,
-    "tmdb_episode": 1347491
+    "tmdb_episode": 1347491,
+    "wikidata": "Q41794406"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Springfield_Splendor",

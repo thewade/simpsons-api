@@ -1,12 +1,13 @@
 {
   "id": "s32e16",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 700,
   "titles": {
     "en": "Manger Things",
     "fr-FR": "Phénomènes paranormaux",
     "fr-CA": "Le moron de Noël"
   },
   "production_code": "QABF09",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 700,
   "external_ids": {
     "tvdb_episode": 8041337,
-    "tmdb_episode": 2528757
+    "tmdb_episode": 2528757,
+    "wikidata": "Q105235047"
   },
   "links": {
     "wikipedia": null,

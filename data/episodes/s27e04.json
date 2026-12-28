@@ -1,12 +1,13 @@
 {
   "id": "s27e04",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 578,
   "titles": {
     "en": "Halloween of Horror",
     "fr-FR": "Halloween d'horreur",
     "fr-CA": "Terreur sur la personne"
   },
   "production_code": "TABF22",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 578,
   "external_ids": {
     "tvdb_episode": 5278964,
-    "tmdb_episode": 1130983
+    "tmdb_episode": 1130983,
+    "wikidata": "Q21114813"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Halloween_of_Horror",

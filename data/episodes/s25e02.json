@@ -1,12 +1,13 @@
 {
   "id": "s25e02",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 532,
   "titles": {
     "en": "Treehouse of Horror XXIV",
     "fr-FR": "Simpson Horror Show XXIV",
     "fr-CA": "Spécial d'Halloween XXIV"
   },
   "production_code": "RABF16",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 532,
   "external_ids": {
     "tvdb_episode": 4661174,
-    "tmdb_episode": 62755
+    "tmdb_episode": 62755,
+    "wikidata": "Q15052017"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_710701.014/simpson-horror-show-xxiv",

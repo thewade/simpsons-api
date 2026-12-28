@@ -1,12 +1,13 @@
 {
   "id": "s25e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 531,
   "titles": {
     "en": "Homerland",
     "fr-FR": "Homerland",
     "fr-CA": "Homerland"
   },
   "production_code": "RABF20",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -33,10 +34,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 531,
   "external_ids": {
     "tvdb_episode": 4601102,
-    "tmdb_episode": 62754
+    "tmdb_episode": 62754,
+    "wikidata": "Q14943741"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/SA_709653.016/homerland",

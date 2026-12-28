@@ -1,12 +1,13 @@
 {
   "id": "s21e01",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 442,
   "titles": {
     "en": "Homer the Whopper",
     "fr-FR": "Super Homer",
     "fr-CA": "Gros jambon"
   },
   "production_code": "LABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 442,
   "external_ids": {
     "tvdb_episode": 420660,
-    "tmdb_episode": 62667
+    "tmdb_episode": 62667,
+    "wikidata": "Q2505494"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Homer_the_Whopper",

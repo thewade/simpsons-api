@@ -1,12 +1,13 @@
 {
   "id": "s18e16",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 394,
   "titles": {
     "en": "Homerazzi",
     "fr-FR": "Homerazzi",
     "fr-CA": "Homerazzi"
   },
   "production_code": "JABF06",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 394,
   "external_ids": {
     "tvdb_episode": 313753,
-    "tmdb_episode": 62623
+    "tmdb_episode": 62623,
+    "wikidata": "Q3139685"
   },
   "links": {
     "ina": "https://catalogue.ina.fr/doc/TV-RADIO/TV_3448706.001/homerazzi",

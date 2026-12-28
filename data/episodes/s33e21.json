@@ -1,12 +1,13 @@
 {
   "id": "s33e21",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 727,
   "titles": {
     "en": "Meat Is Murder",
     "fr-FR": "Viande = Meurtre",
     "fr-CA": "Moi, j'm la vengeance"
   },
   "production_code": "UABF13",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -27,10 +28,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 727,
   "external_ids": {
     "tvdb_episode": 9040324,
-    "tmdb_episode": 3680069
+    "tmdb_episode": 3680069,
+    "wikidata": "Q111043552"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Meat_Is_Murder_(The_Simpsons)",

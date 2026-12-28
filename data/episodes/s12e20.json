@@ -34,7 +34,8 @@
   ],
   "external_ids": {
     "tvdb_episode": 55720,
-    "tmdb_episode": 62492
+    "tmdb_episode": 62492,
+    "wikidata": "Q980661"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/CABF16.html",

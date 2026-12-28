@@ -1,12 +1,13 @@
 {
   "id": "s28e17",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 613,
   "titles": {
     "en": "22 for 30",
     "fr-FR": "22 pour 30",
     "fr-CA": "Les Ti-counes du sport"
   },
   "production_code": "WABF10",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 613,
   "external_ids": {
     "tvdb_episode": 5971116,
-    "tmdb_episode": 1260638
+    "tmdb_episode": 1260638,
+    "wikidata": "Q28954092"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/22_for_30",

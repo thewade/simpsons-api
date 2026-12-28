@@ -1,12 +1,13 @@
 {
   "id": "s04e13",
-  "original_aspect_ratio": "4:3",
+  "overall_number": 72,
   "titles": {
     "en": "Selma's Choice",
     "fr-FR": "Le Choix de Selma",
     "fr-CA": "Le Choix de Selma"
   },
   "production_code": "9F11",
+  "original_aspect_ratio": "4:3",
   "releases": [
     {
       "language": "en",
@@ -25,10 +26,10 @@
       "network": "TQS"
     }
   ],
-  "overall_number": 72,
   "external_ids": {
     "tvdb_episode": 55523,
-    "tmdb_episode": 62298
+    "tmdb_episode": 62298,
+    "wikidata": "Q2742480"
   },
   "links": {
     "simpsons_archive": "https://www.simpsonsarchive.com/episodes/9F11.html",

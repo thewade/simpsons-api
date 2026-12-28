@@ -1,12 +1,13 @@
 {
   "id": "s28e15",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 611,
   "titles": {
     "en": "The Cad and the Hat",
     "fr-FR": "Le Chapeau magique",
     "fr-CA": "Chapeau cloche et tête à claques"
   },
   "production_code": "WABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 611,
   "external_ids": {
     "tvdb_episode": 5942171,
-    "tmdb_episode": 1273070
+    "tmdb_episode": 1273070,
+    "wikidata": "Q28807827"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/The_Cad_and_the_Hat",

@@ -1,6 +1,9 @@
 {
   "id": "sdpe04",
-  "original_aspect_ratio": "16:9",
+  "overall_numbers": [
+    806,
+    807
+  ],
   "titles": {
     "en": "Extreme Makeover: Homer Edition",
     "fr-FR": "Les Simpson : Extreme Makeover : Homer Edition"
@@ -9,6 +12,7 @@
     "36ABF20",
     "36ABF21"
   ],
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -23,13 +27,10 @@
       "network": "Disney+"
     }
   ],
-  "overall_numbers": [
-    806,
-    807
-  ],
   "external_ids": {
     "tvdb_episode": 11849270,
-    "tmdb_movie": 1716513
+    "tmdb_movie": 1716513,
+    "wikidata": "Q140292582"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Extreme_Makeover:_Homer_Edition",

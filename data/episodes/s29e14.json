@@ -1,12 +1,13 @@
 {
   "id": "s29e14",
-  "original_aspect_ratio": "16:9",
+  "overall_number": 632,
   "titles": {
     "en": "Fears of a Clown",
     "fr-FR": "La Peur du clown",
     "fr-CA": "L'Insoutenable Anxiété d'un clown"
   },
   "production_code": "XABF08",
+  "original_aspect_ratio": "16:9",
   "releases": [
     {
       "language": "en",
@@ -26,10 +27,10 @@
       "network": "Télétoon"
     }
   ],
-  "overall_number": 632,
   "external_ids": {
     "tvdb_episode": 6544900,
-    "tmdb_episode": 1460466
+    "tmdb_episode": 1460466,
+    "wikidata": "Q51270234"
   },
   "links": {
     "wikipedia": "https://en.wikipedia.org/wiki/Fears_of_a_Clown",
